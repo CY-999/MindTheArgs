@@ -1,6 +1,6 @@
 <h1 align="center">Mind the Args: <br>Learning When to Call Tools and What to Ask</h1>
 
-<p align="center"><strong>面向可靠工具调用的决策感知强化学习与反事实参数澄清</strong></p>
+<p align="center"><strong>可靠工具调用中的决策感知强化学习与反事实监督</strong></p>
 
 <p align="center">
   <a href="#method">方法</a> · <a href="#main-results">主实验</a> · <a href="#ablation-studies">消融</a> · <a href="#generalization">泛化</a> · <a href="#getting-started">复现</a> · <a href="#related-work">相关工作</a>
@@ -52,11 +52,9 @@ A_i=Z_G(D_i)+0.25\,Z_G(D_i F_i).
 <details>
 <summary>策略更新与训练设置</summary>
 
-$G$ 包含同一请求的 4 条采样，$\sigma_G$ 使用总体标准差。其余两类任务沿用 $A_i=Z_G(F_i+C_i)$，其中 $C_i$ 为原始调用正确性奖励。将序列优势广播到生成位置，屏蔽输入。以 $\rho_{it}$ 表示新策略与采样策略在位置 $t$ 上的概率比，[PPO 更新](mindtheargs/grpo/train.py)最大化逐 Token 目标
+每组 $G$ 包含同一请求的 4 条采样，组内标准化使用总体标准差 $\sigma_G$。工具调用和工具返回后作答两类任务沿用 $A_i=Z_G(F_i+C_i)$，其中 $C_i$ 为原始调用正确性奖励。
 
-```math
-\min\left(\rho_{it} A_i,\ \mathrm{clip}(\rho_{it},0.8,1.2)A_i\right).
-```
+将序列优势广播到生成位置，屏蔽输入。以 $\rho_{it}$ 表示新策略与采样策略在位置 $t$ 上的概率比。[PPO 更新](mindtheargs/grpo/train.py)最大化逐 Token 目标 $\min(\rho_{it} A_i,\,\mathrm{clip}(\rho_{it},0.8,1.2)A_i)$。
 
 两种执行策略均以 [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) 为底座，使用 rank 32 的 LoRA、Adam、学习率 $4\times10^{-5}$、种子 42，按[相同顺序](splits/toolrl.json)训练 320 个请求。每步 32 个请求，采样温度为 1，生成上限为 1,024 Token。零优势轨迹跳过反向计算，仍计入原批次分母。主实验对比两条[训练曲线](results/training/grpo.csv)上第 10 步的检查点。
 
@@ -215,7 +213,7 @@ python3 -m mindtheargs report
 
 留出集剩余的 53 次误调用中，31 次涉及多次调用。以活动搜索工具 `Events_3_FindEvents` 为例，缺少城市时，完整方法的 DA-PDA 为 **12/13**，缺少活动类型时却只有 **1/29**。后者的 [28 次失败](results/paired/events.csv)全部同时查询了 `Music` 与 `Theater`，恰好枚举了该字段的两个合法值。多调用绕过了只处理单次调用的 CAD。
 
-当缺失的是用户偏好，查遍所有候选值也无法确定用户想要哪一个。当缺失的是外部事实，一次查询却可能省去一轮对话。如何结合信息来源、调用代价与操作后果，在追问用户和主动获取信息之间做选择，是这一结果提出的下一步问题。
+枚举所有选项无法确定用户偏好，查询外部事实却可能省去一轮对话。智能体应当如何权衡信息来源、调用成本与操作后果，在追问用户和主动获取信息之间做出选择？
 
 ## Related Work
 
