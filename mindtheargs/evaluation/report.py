@@ -186,6 +186,45 @@ def training() -> dict:
     return stats
 
 
+def observations() -> dict:
+    """Separate measured credit from the two terms defined by the estimator.
+
+    The event slice joins incomplete-side calls to the paired outcome by ID.
+    It describes executor behavior before the single-call eligibility check.
+    """
+    credit = rows("training/credit")
+    events = rows("paired/events")
+    outcomes = {
+        r["id"]: r
+        for r in rows("paired/holdout")
+        if r["tool"] == "Events_3_FindEvents" and r["cad"] == "1" and r["policy"] == "da-grpo"
+    }
+    assert len(events) == len(outcomes)
+    for r in events:
+        item = outcomes[r["id"]]
+        assert (item["field"], item["aware_pda"]) == (r["omitted"], r["da_pda"])
+    return {
+        "credit": {
+            "groups": len(credit),
+            "trajectories": sum(len(r["responses"].split()) for r in credit),
+            "decision_pass": sum(sum(map(int, r["decision_rewards"].split())) for r in credit),
+            "format_pass": sum(sum(map(int, r["format_rewards"].split())) for r in credit),
+            "decision_nonzero": total(credit, "decision_nonzero"),
+            "format_nonzero": total(credit, "format_nonzero"),
+        },
+        "events": {
+            field: {
+                "pairs": len(data),
+                "aware_pda": total(data, "da_pda"),
+                "both_types": sum(
+                    set(r["event_types"].split("|")) == {"Music", "Theater"} for r in data
+                ),
+            }
+            for field, data in group(events, lambda r: r["omitted"]).items()
+        },
+    }
+
+
 def report() -> dict:
     return dict(
         holdout=paired("holdout"),
@@ -193,22 +232,57 @@ def report() -> dict:
         ablations=ablations(),
         **transfer(),
         training=training(),
+        observations=observations(),
         efficiency=rows("paired/efficiency"),
     )
 
 
+def print_tables(result: dict) -> None:
+    """Use the same column order and denominators as the main results table."""
+    columns = {
+        "false_call": "FCR",
+        "clarify": "Clarify",
+        "em": "EM",
+        "aware": "DA-EM",
+        "pda": "PDA",
+        "aware_pda": "DA-PDA",
+    }
+    for split in ("holdout", "diagnostic"):
+        items = result[split]["methods"]
+        n = items[METHODS[0]]["n"]
+        print(f"When2Call {split} · {n} pairs · {result[split]['tools']} tools (%)")
+        print(f"{'Method':<18}" + "".join(f"{label:>9}" for label in columns.values()))
+        for name, item in items.items():
+            scores = item["percent"]
+            print(f"{name:<18}" + "".join(f"{scores[k]:9.2f}" for k in columns))
+        print()
+
+    print("CAD ablations · diagnostic DA-PDA (successes at zero -> calibrated threshold)")
+    runs = result["ablations"]
+    for key, raw in runs.items():
+        if key.endswith(" raw"):
+            name = key.removesuffix(" raw")
+            cal = runs[name + " cal"]
+            a, b = raw["counts"]["aware_pda"], cal["counts"]["aware_pda"]
+            print(f"{name:<10} {a:3} -> {b} / {cal['n']}")
+
+    print("\nTransfer · DA-GRPO -> DA-GRPO + CAD")
+    system = result["system1"]["all"]
+    before, after = system[METHODS[1]], system[METHODS[3]]
+    print(
+        f"System 1 false calls   {before['false_calls']} -> {after['false_calls']} / {before['missing']}"
+    )
+    ast = result["bfcl"]["ast_average"]
+    print(f"BFCL AST average       {ast['policy']:.4f}% -> {ast['combined']:.4f}%")
+    print("\nUse report --json for per-slice metrics, transitions, credit and timing.")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--json", action="store_true")
+    parser.add_argument("--json", action="store_true", help="Print the full machine-readable report")
+    args = parser.parse_args()
     result = report()
-    if parser.parse_args().json:
+    if args.json:
         print(json.dumps(result, indent=2))
     else:
-        for split in ("holdout", "diagnostic"):
-            print(split, *KEYS, sep="\t")
-            for name, item in result[split]["methods"].items():
-                print(name, *(f"{x:.2f}" for x in item["percent"].values()), sep="\t")
-        for key in ("training", "bfcl", "system1", "efficiency"):
-            print(key, json.dumps(result[key], indent=2))
-        for model, item in result["ablations"].items():
-            print(model, "DA-PDA", item["counts"]["aware_pda"], "/", item["n"])
+        print_tables(result)

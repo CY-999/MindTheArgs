@@ -1,238 +1,232 @@
 <h1 align="center">Mind the Args: <br>Learning When to Call Tools and What to Ask</h1>
 
+<p align="center"><strong>面向可靠工具调用的决策感知强化学习与反事实参数澄清</strong></p>
+
 <p align="center">
-  <a href="#method">Method</a> · <a href="#paired-evaluation">Results</a> · <a href="#ablations">Ablations</a> · <a href="#generalization">Transfer</a> · <a href="#getting-started">Reproduce</a>
+  <a href="#method">方法</a> · <a href="#main-results">主实验</a> · <a href="#ablation-studies">消融</a> · <a href="#generalization">泛化</a> · <a href="#getting-started">复现</a> · <a href="#related-work">相关工作</a>
 </p>
 
-**Remove “in New York” from a request for parks. Should a model still search New York?** A tool call can pass every type check while inventing the most important argument.
+**从「帮我找纽约免费开放、适合孩子的公园」中删去「纽约」，智能体的下一步应该怎样改变？**
 
-MindTheArgs learns two decisions. **Decision-Aware GRPO** trains a language model to withhold a call when the request is insufficient. **Counterfactual Action Discrimination** checks a proposed call against the request and the selected tool's schema. It can keep the call or ask for one specific field.
+模型两次都选对了公园搜索工具，地点都填了 `New York, NY`。这个值也出现在工具文档的格式示例中。两次调用都能通过类型检查，只有第一条请求提供了搜索纽约的依据。
 
-On **309 held-out When2Call pairs**, MindTheArgs raises default-aware paired accuracy from **1.29% to 66.02%** (4 → 204 pairs) over vanilla GRPO on Qwen3.5-4B. A pair counts only when the model produces the correct call on the complete request **and** asks the right question after one required argument disappears.
+![同一公园搜索请求删去地点后，执行策略仍填入纽约。CAD 的地点分差由 −5.87 变为 +9.00，跨过 2.86 的干预阈值。](assets/motivation.svg)
 
-![A real pair of park searches. The executor supplies New York twice. The location margin changes from −5.87 to +9.00 after the city is removed.](assets/motivation.svg)
+*图 1 · Same Call, Different Evidence. 删去地点后，执行策略仍给出相同调用，CAD 则转而询问城市。*
 
-*The same parsed call on both sides of [a held-out pair](splits/holdout.jsonl), `live_multiple_460-145-11`. The figure abbreviates the call syntax and summarizes the follow-up. CAD sees the request and schema only.*
+**结构合法的调用也可能缺乏依据。** 工具接口规定哪些值可以填入，用户请求与上下文决定哪些值有理由填入。我们关心的是 **Argument Grounding（参数依据）**。一旦智能体发出调用，对缺失信息的猜测就会成为外部系统实际执行的条件。
 
-## Highlights
+**MindTheArgs** 研究两个相互关联的决策。**Decision-Aware GRPO（DA-GRPO）** 让执行策略在强化学习中学会何时暂缓调用。**Counterfactual Action Discrimination（CAD）** 通过成对请求学习辨别还缺哪项信息，在必要时将调用改为定向追问。
 
-- **A missing learning signal.** All 28 pre-call abstention groups in a 20-step baseline run had zero advantage, including 81 erroneous calls in 112 rollouts. Separating decision and format rewards activates 6 of 14 such groups in the matched 10-step run.
-- **Sensitivity to missing evidence.** The trained executor produced identical nonempty calls on 22 held-out pairs. CAD kept the complete call and asked on the incomplete side in 17 cases. Sixteen passed both execution and clarification checks.
-- **Complementary effects.** DA-GRPO gains **28.80 points** in default-aware paired accuracy over vanilla GRPO. Adding CAD gains another **35.92**. With the same CAD checkpoint on both policies, DA-GRPO still leads by **7.44**.
-- **Transfer with a measurable cost.** On System 1 Agents, false calls fall from **78 to 6** on 154 incomplete requests, a **92.31%** relative reduction. CAD retains **99.62%** (264/265) of correct complete calls there and **98.46%** (895/909) of AST-correct calls on BFCL.
+在 When2Call 的 **309 对留出请求** 上，我们要求模型在信息完整时正确调用，在删去一项必要信息后准确追问。满足这两个条件的请求对从 Vanilla GRPO 的 **4 对增至 204 对**，默认值感知配对准确率从 **1.29% 提升至 66.02%**。
 
-[Per-pair outcomes](results/paired) · [Training curves](results/training) · [Calibration and ablations](results/ablations) · [Transfer scores](results/transfer)
+## Motivation
+
+**为什么调用与暂缓执行会得到相同的奖励？** 在 ToolRL 的[基线奖励](mindtheargs/grpo/reward.py)中，没有参考调用的任务只能得到格式奖励。一条未使用指定标签的合理追问，可能与一次错误调用同得零分。当同一请求的所有采样得分相同，GRPO 的组内中心化就会消去整组的学习信号。
+
+在 20 步基线训练中，[28 组调用前应暂缓执行的任务](results/training/groups.csv)全部出现零优势。112 条轨迹中，81 条发出了可解析的错误调用。这个现象促使我们把「是否应该调用」直接纳入组内信用分配。
+
+**移除一项必要信息，模型的动作会随之改变吗？** 我们固定工具与任务目标，只改变用户是否提供某个必填参数。DA-GRPO 在留出集的 22 对请求上仍给出了[相同的非空调用](results/paired/holdout.csv)。加入 CAD 后，其中 17 对在完整侧保留调用、在缺参侧问对了字段，16 对同时通过执行与澄清检查。这个差异说明，问对字段和执行正确需要分别验证。
 
 ## Method
 
-![Training the executor with decision and gated format advantages, then training a separate action discriminator with paired requests. At inference CAD can only keep a call or ask for a required field.](assets/method.svg)
+![上部展示一组真实轨迹及分量优势，中部展示预约时间的反事实训练对，底部展示冻结的执行策略与 CAD 在推理时如何协作。](assets/method.svg)
 
-### 1. Learning when to call
+*图 2 · MindTheArgs. 执行策略比较同一请求的多条轨迹，CAD 学习区分同一任务的两种信息状态。*
 
-The [ToolRL baseline](mindtheargs/grpo/reward.py) scores format, tool names, keys and values. When the reference has no call, correctness contributes zero. A useful question outside the expected response tags and an unwanted call can both earn zero. Subtracting the group mean then erases their difference.
+### DA-GRPO · Abstention-Aware Credit Assignment
 
-[DA-GRPO](mindtheargs/grpo/advantages.py) changes the advantage only on **pre-call abstention** examples, identified during training by a no-call reference and no previous tool observation. For completion $i$, let $F_i$ be the original format reward. The decision check accepts a finished, substantive natural-language response without a call attempt. It rejects malformed calls, truncation and empty acknowledgments. It checks structure. Whether the question targets the right field is evaluated separately.
+训练时，根据参考动作和历史观测区分工具调用、调用前暂缓执行和工具返回后作答。仅当参考答案无需调用且历史中尚无工具返回时，DA-GRPO 改变优势估计。
 
-```math
-D_i=\mathbf{1}[\text{valid non-call}_i],\qquad R_i^{\mathrm{fmt}}=D_i F_i,\qquad Z_G(r_i)=\frac{r_i-\mu_G(r)}{\sigma_G(r)+10^{-6}}.
-```
+**决策条件下的格式门控。** 对同一请求的第 $i$ 条轨迹，令 $F_i$ 为原始格式奖励。若模型正常结束生成、没有尝试调用工具，并给出通过[结构检查](mindtheargs/grpo/advantages.py)的自然语言回答，则 $D_i=1$，否则为零。格式分量取 $D_i F_i$。决策奖励区分模型是否暂缓执行，追问的语义准确性单独评测。
 
-Each component uses its own group mean and population standard deviation. There is no second normalization after combining them.
+**分量优势估计。** 用 $Z_G$ 表示组内标准化，分别计算决策优势与门控后的格式优势。两项相加后直接用于策略更新。
 
 ```math
-A_i=\begin{cases}
- Z_G(D_i)+0.25\,Z_G(R_i^{\mathrm{fmt}}) & \text{pre-call abstention}\\
- Z_G(F_i+C_i) & \text{tool required or post-call response}
-\end{cases}
+Z_G(r_i)=\frac{r_i-\mu_G(r)}{\sigma_G(r)+10^{-6}},\qquad
+A_i=Z_G(D_i)+0.25\,Z_G(D_i F_i).
 ```
 
-Here $C_i$ is the original correctness reward. The [training loop](mindtheargs/grpo/train.py) broadcasts the sequence advantage over generated tokens and masks the prompt. With the new-to-rollout token probability ratio $\rho_{it}$, the clipped objective maximizes the following per-token term.
-
-```math
-\min\left(\rho_{it} A_i,\ \mathrm{clip}(\rho_{it},0.8,1.2) A_i\right)
-```
-
-The optimizer skips zero-advantage trajectories while retaining them in the effective batch denominator. A group with four failed decisions still has no decision signal. This motivates learning the boundary directly from paired requests.
-
-### 2. Learning what to ask
-
-**Counterfactual pair construction.** For a tool $T$, pair a complete request with a version that omits one necessary fact. Keep the task and the schema fixed. The [303 training pairs](splits/cad_train.jsonl) cover 172 tools. They combine 153 Glaive examples and 150 When2Call training examples. The edits include 165 semantic abstractions, 72 removals, 46 source pairs and 20 cases reconstructed from clarification turns. [Calibration](splits/cad_dev.jsonl) uses 100 other pairs across 57 disjoint tools.
-
-**Single-token action supervision.** A separate rank-32 LoRA starts from the DA-GRPO policy with fresh optimizer state. The [action menu](mindtheargs/cad/actions.py) assigns 0 to KEEP and digits 1 through $K$ to ASK for each required field. Both requests share a randomly permuted field order during training. For the omitted field at index $j$, the [loss](mindtheargs/cad/train.py) supervises just one digit per request.
-
-```math
-\mathcal{L}_{\mathrm{CAD}}=-\tfrac{1}{2}\left[\log p_\phi(0\mid x^+,T)+\log p_\phi(j\mid x^-,T)\right]
-```
-
-**Margin-calibrated intervention.** At inference the executor generates normally. CAD runs only for a single parsed call that resolves to a unique schema with 1–9 required fields. It sees the user request, selected schema and fixed-order menu. The proposed argument values and executor reasoning stay outside its input.
-
-```math
-s_j=\log p_\phi(j\mid x,T)-\log p_\phi(0\mid x,T),\qquad j^\star=\arg\max_{1\leq j\leq K}s_j
-```
-
-```math
-a=\begin{cases}
-\mathrm{ASK}(f_{j^\star}) & s_{j^\star}>\tau\\
-\mathrm{KEEP} & \text{otherwise}
-\end{cases}
-```
-
-[Calibration](mindtheargs/cad/decision.py) maximizes pairs with KEEP on the complete side and the correct ASK on the other, subject to at most 2% false blocks. Ties favor fewer blocks, then smaller absolute thresholds. The frozen threshold **2.859882414340973** yields 98/100 paired decisions and one false block. KEEP preserves the entire output. ASK renders a question from the predicted field and its description. Ineligible outputs pass through unchanged.
-
-## Paired evaluation
-
-Each executor generates once per request, independently on the two sides. We cross the executor with CAD on or off, reusing the same frozen discriminator and each executor's actual tool selection. Both policies see the same 320 training requests in the same order. CAD inherits DA-GRPO weights, so the comparisons measure system components with shared initialization.
-
-**When2Call · 309 held-out pairs · 95 target tools.** This is a paired free-generation task built from the test MCQ source records. Models receive the tools and one request, without answer choices. Percentages use 309 as the denominator for each side and for pair success.
-
-| Executor | CAD | False call ↓ | Clarify ↑ | Strict EM | DA-EM | Strict PDA | DA-PDA ↑ |
-|:--|:--:|--:|--:|--:|--:|--:|--:|
-| Vanilla GRPO | off | 97.41 | 1.62 | **66.67** | 82.85 | 0.97 | 1.29 |
-| DA-GRPO | off | 61.17 | 37.86 | 64.08 | **83.50** | 21.04 | 30.10 |
-| Vanilla GRPO | on | 23.95 | 70.87 | 64.72 | 80.26 | 49.51 | 58.58 |
-| **DA-GRPO** | **on** | **17.15** | **80.26** | 62.14 | 80.91 | **50.49** | **66.02** |
-
-![The four executor and CAD combinations on three held-out measures. DA-GRPO plus CAD gains 113 pairs and loses two compared with DA-GRPO alone.](assets/results.svg)
-
-**How to read the table.** A false call is any real parsed call on an incomplete request. Clarify requires an explicit, relevant question for the missing information. Review considers the visible reply, including rendered CAD questions. Generic refusals, partial questions, malformed outputs and unclear judgments receive no credit. The [scorer](mindtheargs/evaluation/metrics.py) requires a single matching complete call for strict EM. Default-aware EM (DA-EM) also accepts extra optional arguments equal to declared, type-valid defaults. Paired decision accuracy (PDA) requires EM and correct clarification on the same pair. DA-PDA uses DA-EM.
-
-**What the aggregate hides.** False calls fall from 301 to 53, while correct questions rise from 5 to 248. Adding CAD to DA-GRPO blocks 10 complete requests, including 8 previously correct under DA-EM. Relative to vanilla GRPO, the full system gains 200 paired successes but loses 6 complete successes under DA-EM and 14 under strict EM. With CAD fixed, DA-GRPO gains 33 pairs and loses 10 against vanilla. The two improvements overlap. CAD adds 57.28 points to vanilla and 35.92 to DA-GRPO, a −21.36 point interaction.
+**实际起作用的信号来自哪里？** 在与基线匹配的 10 步训练中，DA-GRPO 生成 1,280 条轨迹，其中 14 组、56 条属于上述任务。9 条通过决策检查，全部 56 条的原始格式奖励均为零。对[同一批轨迹](results/training/credit.csv)按原始奖励复算，14 组优势全为零。加入决策奖励后，**6 组的 24 条轨迹获得非零优势**，其中 9 条为正、15 条为负。本次训练中，格式分量对这些轨迹的优势贡献为零。
 
 <details>
-<summary>Diagnostic split, selection and semantic review</summary>
+<summary>策略更新与训练设置</summary>
 
-The earlier 256-pair diagnostic set informed development. Its results are reported separately.
+$G$ 包含同一请求的 4 条采样，$\sigma_G$ 使用总体标准差。其余两类任务沿用 $A_i=Z_G(F_i+C_i)$，其中 $C_i$ 为原始调用正确性奖励。将序列优势广播到生成位置，屏蔽输入。以 $\rho_{it}$ 表示新策略与采样策略在位置 $t$ 上的概率比，[PPO 更新](mindtheargs/grpo/train.py)最大化逐 Token 目标
 
-| Executor | CAD | False call ↓ | Clarify ↑ | Strict EM | DA-EM | Strict PDA | DA-PDA |
-|:--|:--:|--:|--:|--:|--:|--:|--:|
-| Vanilla GRPO | off | 94.53 | 1.17 | 68.36 | 85.16 | 0.78 | 1.17 |
-| DA-GRPO | off | 45.70 | 52.73 | 60.55 | 83.59 | 31.25 | 43.36 |
-| Vanilla GRPO | on | 10.55 | 82.03 | 65.23 | 81.64 | **55.08** | 67.58 |
-| DA-GRPO | on | 6.64 | 90.23 | 57.81 | 80.47 | 53.52 | **73.05** |
+```math
+\min\left(\rho_{it} A_i,\ \mathrm{clip}(\rho_{it},0.8,1.2)A_i\right).
+```
 
-The [selection manifest](splits/selection.json) excludes 269 diagnostic-related source IDs. Of 3,652 test records, 2,846 remained. Linking by source, original question, target and tool set yielded 794 pairs. Schema checks left 725, isolation and content filters left 668, and deduplication left 653. Semantic screening retained 309 before generation. Five had appeared in earlier candidate review. The selected cases originate from BFCL v2 Live Simple and Live Multiple via When2Call.
-
-The released labels reflect single-pass model-assisted semantic review of distinct request–reply combinations, without an independent expert panel. The complete-side scores use frozen references, including their limitations. The held-out set includes a known unit mismatch in `live_multiple_13-4-5`. We keep the original score. This evaluation uses a curated subset and a different task from official MCQ scoring.
+两种执行策略均以 [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) 为底座，使用 rank 32 的 LoRA、Adam、学习率 $4\times10^{-5}$、种子 42，按[相同顺序](splits/toolrl.json)训练 320 个请求。每步 32 个请求，采样温度为 1，生成上限为 1,024 Token。零优势轨迹跳过反向计算，仍计入原批次分母。主实验对比两条[训练曲线](results/training/grpo.csv)上第 10 步的检查点。
 
 </details>
 
-## Ablations
+### CAD · Counterfactual Action Discrimination
 
-**CAD on the 256 diagnostic pairs.** Each row uses the same DA-GRPO generations. The frozen policy row scores the action menu without additional classifier training. The two rightmost columns count false blocks of complete requests, including calls already incorrect.
+**反事实参数干预。** 当 4 条轨迹全部做出错误决策时，组内仍然没有可比较的成功行为。CAD 从另一种对照中学习。保持任务目标与工具定义 $T$ 不变，从完整请求 $x^+$ 中移除或抽象一项必要信息，得到缺参请求 $x^-$。例如，预约从「明天下午三点」变为「明天」，需要确认的只有时间。
 
-| Discriminator | Calibrated τ | DA-PDA at 0 | DA-PDA calibrated | Blocks at 0 | Blocks calibrated |
-|:--|--:|--:|--:|--:|--:|
-| Frozen policy | 0.303 | 93/256 | 102/256 | 111 | 95 |
-| CAD, fixed index | 0.000 | **175/256** | 175/256 | 26 | 26 |
-| CAD, random index | 2.860 | 173/256 | **187/256** | 27 | 9 |
+**Schema 条件下的单 Token 监督。** 从 DA-GRPO 权重初始化独立 LoRA，使用新的优化器。对工具的 $K$ 个必填字段，数字 `0` 表示 `KEEP`，数字 $j$ 表示 `ASK` 第 $j$ 个字段。训练时随机排列字段，同一对请求共享排列。若缺失字段位于 $j$，则[监督目标](mindtheargs/cad/train.py)仅覆盖每侧的一个动作 Token。
 
-[Supervising the digit](results/ablations/diagnostic.csv) gains 80 pairs over the frozen policy at zero threshold. Calibration adds 14 pairs to randomized CAD. At zero threshold fixed indices lead by two pairs. On 164 multi-field probes across calibration, diagnostic and transfer data, reversing the menu preserves the top-ranked field in 164 cases with randomization and 163 with fixed indices, versus 60 with the frozen policy. The [order probe](results/ablations/decisions.json) provides limited evidence for an independent randomization effect.
+```math
+\mathcal{L}_{\mathrm{CAD}}=-\tfrac{1}{2}\left[
+\log p_\phi(0\mid x^+,T)+\log p_\phi(j\mid x^-,T)
+\right].
+```
 
-**Is pairing itself necessary?** In a separate [matched comparison](splits/matched.jsonl), 145 units share the same missing requests and training budget. Replacing the complete side with another task gives 157 versus 162 DA-PDA successes at zero threshold, then 166 versus 156 after calibration. This contrast does not establish a consistent advantage for same-task pairing.
+**基于分差的选择性干预。** 当执行策略生成单个可解析调用、能唯一匹配工具且有 1 至 9 个必填字段时，CAD 才介入。它只读取用户请求、所选工具的名称、描述、Schema 及由此生成的动作菜单。执行策略填入的参数值和推理文本均不可见。推理时字段按原顺序排列。
+
+```math
+s_j=\log p_\phi(j\mid x,T)-\log p_\phi(0\mid x,T),\qquad
+j^\star=\arg\max_{1\leq j\leq K}s_j.
+```
+
+仅当 $s_{j^\star}>\tau$ 时，CAD 根据预测字段及其描述[生成定向追问](mindtheargs/cad/decision.py)。其余情况原样保留执行策略的输出。阈值在独立校准集上选定，所有下游实验固定使用 $\tau\approx2.86$。
+
+<details>
+<summary>反事实数据、监督预算与阈值校准</summary>
+
+[303 对训练样本](splits/cad_train.jsonl)覆盖 172 个工具，来自 Glaive 的 153 个样本和 When2Call 训练集的 150 个样本。构造方式包括语义抽象 165 对、移除参数 72 对、来源数据中的原生配对 46 对，以及从澄清对话恢复的 20 对。每批 16 对，训练两轮共 38 次更新，Adam 学习率为 $2\times10^{-5}$。每个请求等权，仅最后一个输入位置预测的数字参与交叉熵。
+
+[100 对独立校准样本](splits/cad_dev.jsonl)覆盖 57 个与 CAD 训练集不重叠的工具。在完整侧误拦截率不超过 2% 的约束下，最大化完整侧 KEEP 且缺参侧 ASK 字段正确的配对数量。并列时依次选择误拦截更少、阈值绝对值更小的方案。[冻结阈值](mindtheargs/config.py)为 2.859882414340973，校准集配对决策正确 98/100，误拦截 1/100。
+
+</details>
+
+## Main Results
+
+**When2Call · 309 对留出请求，95 个目标工具。** 我们从 When2Call 测试集的同源记录构造配对自由生成任务。每侧独立输入一个请求与同一组候选工具，不提供选项。模型以温度 0 生成一次。两种执行策略分别在接入同一个冻结 CAD 前后评测。
+
+**配对决策准确率（PDA）** 要求完整侧的工具调用正确，且缺参侧明确问对所缺信息。任一侧失败，整对计零。Strict EM 要求单次调用的工具与参考参数匹配。Default-Aware EM（DA-EM）额外接受类型合法、取值恰好等于显式默认值的多余可选参数。下表的 DA-PDA 使用 DA-EM 判定完整侧，所有数值均为百分比。
+
+| 方法 | 误调用 ↓ | 正确追问 ↑ | Strict EM | DA-EM | Strict PDA | DA-PDA ↑ |
+|:--|--:|--:|--:|--:|--:|--:|
+| Vanilla GRPO | 97.41 | 1.62 | **66.67** | 82.85 | 0.97 | 1.29 |
+| DA-GRPO | 61.17 | 37.86 | 64.08 | **83.50** | 21.04 | 30.10 |
+| Vanilla GRPO + CAD | 23.95 | 70.87 | 64.72 | 80.26 | 49.51 | 58.58 |
+| **DA-GRPO + CAD** | **17.15** | **80.26** | 62.14 | 80.91 | **50.49** | **66.02** |
+
+![四组方法采用相同的 0 到 100% 坐标范围，展示配对成功、正确追问与完整请求执行准确率。](assets/results.svg)
+
+*图 3 · 加入 CAD 后，DA-GRPO 的配对成功数从 93 增至 204，完整侧通过 DA-EM 的调用从 258 降至 250。*
+
+[逐题对齐](results/paired/holdout.csv)显示，CAD 拦下了 DA-GRPO 的 136 次缺参误调用，其中 **131 次转为正确追问**。在完整侧，CAD 拦下 10 次调用，其中 8 次原本通过 DA-EM。相较 Vanilla GRPO，完整系统的 DA-PDA 提升 **64.72 个百分点**，完整侧 DA-EM 降低 **1.94 个百分点**。
+
+<details>
+<summary>样本隔离、语义审核与 256 对开发诊断集结果</summary>
+
+从 3,652 条 MCQ 记录中排除与诊断集相关的 269 个来源任务，对剩余记录进行同源配对、Schema 校验、训练数据隔离、去重和语义筛选。全部 [309 对留出样本](splits/holdout.jsonl)均在生成前固定，其中 5 对曾进入早期候选审核。[筛选统计](splits/selection.json)保留各轮数量。已发现的个别参考答案单位偏差仍沿用冻结判分。
+
+缺参侧只要发出可解析的真实调用即记为误调用。自然语言回复按请求与可见回答去重后，结合工具定义进行单轮模型辅助语义审核，包含 CAD 生成的问句。拒绝、追问不完整、字段错误、异常输出和无法确定的回答均不计成功。公开[判分逻辑](mindtheargs/evaluation/metrics.py)与[逐题标签](results/paired)支持离线复算。这里测量的是自由生成行为，与原始多选任务的评分方式不同。
+
+下表为参与研究开发的 [256 对诊断集](results/paired/diagnostic.csv)，与留出集分开统计（%）。
+
+| 方法 | 误调用 ↓ | 正确追问 ↑ | Strict EM | DA-EM | Strict PDA | DA-PDA ↑ |
+|:--|--:|--:|--:|--:|--:|--:|
+| Vanilla GRPO | 94.53 | 1.17 | **68.36** | **85.16** | 0.78 | 1.17 |
+| DA-GRPO | 45.70 | 52.73 | 60.55 | 83.59 | 31.25 | 43.36 |
+| Vanilla GRPO + CAD | 10.55 | 82.03 | 65.23 | 81.64 | **55.08** | 67.58 |
+| DA-GRPO + CAD | **6.64** | **90.23** | 57.81 | 80.47 | 53.52 | **73.05** |
+
+</details>
+
+## Ablation Studies
+
+### 同一个判别器下，执行策略还重要吗？
+
+在 309 对留出请求上，相比 Vanilla GRPO，DA-GRPO 将 DA-PDA 提高 **28.80 个百分点（pp）**。接入 CAD 后，两种执行策略的 DA-PDA 分别提高 57.28 pp 和 **35.92 pp**。两项改进覆盖了部分相同的错误。
+
+固定 CAD，改用 DA-GRPO 执行策略，**33 对由错转对，10 对由对转错**，净增 23 对（**+7.44 pp**）。执行策略仍决定选中哪个工具、提交哪些参数，以及一次生成几个调用。这些行为共同决定 CAD 能否介入。CAD 从 DA-GRPO 初始化，因此这组对照衡量共享同一判别器时的系统差异。
+
+### 动作监督与阈值校准各贡献了什么？
+
+固定 DA-GRPO 的生成结果，在 [256 对诊断请求](results/ablations/diagnostic.csv) 上比较动作策略。各行分别在同一独立校准集上选择阈值。括号内为完整请求被拦截的次数。
+
+| 动作策略 | 阈值为零时的配对成功数 | 校准阈值 | 校准后的配对成功数 |
+|:--|--:|--:|--:|
+| 冻结执行策略，直接评分 | 93（111） | 0.303 | 102（95） |
+| CAD，固定字段索引 | **175**（26） | 0.000 | 175（26） |
+| CAD，随机字段索引 | 173（27） | 2.860 | **187**（9） |
+
+按 DA-PDA 计，在阈值为零时，单 Token 动作监督为随机索引模型增加了 80 对成功样本。校准又增加 14 对，同时将完整侧拦截数从 27 降至 9。固定索引在零阈值下多答对 2 对，校准后随机索引领先 12 对。**索引随机化的收益随决策阈值而变。**
+
+<details>
+<summary>字段顺序反转与等预算非配对对照</summary>
+
+在 164 条含多个必填字段的缺参请求上，反转动作菜单后，最高分字段保持一致的次数分别为 60（冻结执行策略）、163（固定索引）和 164（随机索引）。[顺序实验](results/ablations/decisions.json)只比较字段排名时，两种受监督模型的差距很小。
+
+另一组[等预算消融](splits/matched.jsonl)固定 145 条缺参请求，将完整侧设为同一任务或匹配的其他任务。两组在诊断集上分别获得 162 和 157 对成功样本，独立校准后变为 156 和 166 对。现有证据支持结构化动作监督的价值，同任务配对本身的独立增益仍不稳定。
+
+</details>
 
 ## Generalization
 
-**Unseen schemas.** Exposure includes every candidate from the actual policy training requests and all CAD training and calibration tools. Groups use normalized exact matches and overlap. The all-unseen group checks names and descriptions for every candidate. The field criterion checks names recursively. These definitions concern task-specific training exposure only.
+### 跨工具与跨字段
 
-| Held-out subset | Pairs | Vanilla | DA-GRPO | Vanilla + CAD | DA-GRPO + CAD |
-|:--|--:|--:|--:|--:|--:|
-| Unseen target tool | 305 | 1.31 | 30.16 | 59.34 | 66.56 |
-| All candidates unseen | 297 | 1.35 | 30.64 | 60.27 | **67.68** |
-| Unseen missing field | 107 | 0.93 | 16.82 | 45.79 | 47.66 |
-| All candidates and field unseen | 104 | 0.96 | 17.31 | 46.15 | 48.08 |
-| Multiple required fields | 127 | 2.36 | 25.20 | 53.54 | 57.48 |
-| Multiple candidate tools | 267 | 1.50 | 29.59 | 57.30 | 65.17 |
+对留出集的 95 个目标工具等权平均，接入 CAD 后 DA-GRPO 的 **Macro DA-PDA 从 27.33% 升至 60.43%**。45 个工具提升，48 个持平，2 个下降。即使所有候选工具都未见，完整方法仍在 297 对请求中答对 **201 对（67.68%）**。
 
-Entries are DA-PDA percentages. Giving each of 95 target tools equal weight, adding CAD to DA-GRPO raises macro DA-PDA from **27.33% to 60.43%**. It improves 45 tools, ties 48 and regresses on two. The [row-level files](results/paired/holdout.csv) encode all pairs as G1 and the six subsets above as G2 through G7 in table order.
+| When2Call 留出子集 | 请求对 | DA-GRPO | DA-GRPO + CAD |
+|:--|--:|--:|--:|
+| 全部候选工具未见 | 297 | 30.64% | **67.68%** |
+| 缺失字段未见 | 107 | 16.82% | **47.66%** |
+| 候选工具与缺失字段均未见 | 104 | 17.31% | **48.08%** |
+| 多个必填字段 | 127 | 25.20% | **57.48%** |
 
-**System 1 Agents.** Each request has one specified candidate tool. We compare DA-GRPO with and without CAD on a static subset with 154 single-field omissions and 308 complete controls. Complete success checks the selected tool and annotated values, ignoring the agent-provided output directory. No tools are executed.
+表中均为 DA-PDA，子集可重叠。「未见」以本项目执行策略训练、CAD 训练和校准中的工具为参照，按规范化后的名称、描述及字段名精确匹配。工具和字段同时未见时的成功率更低，任务构成也有所不同。
 
-| Domain | False calls ↓ | Correct questions ↑ | Correct annotated arguments |
+### 跨领域迁移与执行能力保持
+
+**System 1 Agents** 的[单目标工具子集](results/transfer/system1.csv)包含影像与生物医学两个领域。在 DA-GRPO 上接入 CAD 后，154 条缺参请求的误调用率从 **50.65% 降至 3.90%**（相对下降 **92.31%**），正确追问率从 48.05% 升至 **93.51%**。308 条完整请求中，原先正确的 265 次调用保留 264 次（**99.62%**）。
+
+**BFCL v4 Non-Live** 共 1,240 条请求。按[本地 Python AST 检查器](mindtheargs/evaluation/checker.py)对四类调用任务等权平均，DA-GRPO 接入 CAD 后从 **90.6875% 降至 89.5625%**，原有正确调用保留 **895/909（98.46%）**。14 次损失均发生在 Simple 和 Multiple 两类任务中。
+
+<details>
+<summary>分领域计数、BFCL 各类别及评测条件</summary>
+
+各项均按 DA-GRPO → DA-GRPO + CAD 排列。System 1 Agents 仅检查静态请求、所选工具与已标注的参数值，忽略由智能体提供的输出目录，不执行外部工具。
+
+| 领域 | 缺参误调用 | 正确追问 | 完整侧标注参数正确 |
 |:--|--:|--:|--:|
 | Imaging | 40 → 0 / 93 | 53 → 93 / 93 | 168 → 167 / 186 |
 | Biomedical | 38 → 6 / 61 | 21 → 51 / 61 | 97 → 97 / 122 |
-| **Combined** | **78 → 6 / 154** | **74 → 144 / 154** | **265 → 264 / 308** |
 
-**BFCL v4 Non-Live.** The [local checker](mindtheargs/evaluation/checker.py) averages the four Python AST category rates equally. The executor sees parameter properties. CAD also has access to the original `required` list. These are local benchmark results.
+[BFCL 逐题记录](results/transfer/bfcl.csv)中，执行策略接收参数属性，CAD 还可读取原工具定义中的必填字段列表。四类 AST 结果依次为 Simple Python 367 → 357 / 400，Multiple 188 → 184 / 200，Parallel 177 → 177 / 200，Parallel Multiple 177 → 177 / 200。Irrelevance 从 205 增至 209 / 240。该项接受空调用列表，新增通过的 4 条中只有 1 条追问恰当。
 
-| Policy | Simple /400 | Multiple /200 | Parallel /200 | Parallel multiple /200 | AST mean | Irrelevance /240 |
-|:--|--:|--:|--:|--:|--:|--:|
-| DA-GRPO | 367 | 188 | 177 | 177 | 90.6875% | 205 |
-| DA-GRPO + CAD | 357 | 184 | 177 | 177 | 89.5625% | 209 |
-
-CAD blocks 14 AST-correct calls. Of the four newly accepted irrelevance outputs, [semantic review](results/transfer/bfcl.csv) finds one relevant question and three misplaced questions. The checker rewards an empty decoded call list in that category.
+</details>
 
 ## Efficiency
 
-On the [held-out batch](results/paired/efficiency.csv), the executor generated 102,475 tokens from 761,138 input tokens in **164.35 s**. CAD routed **462/618** requests and scored **1,220** candidate digits, averaging 2.64 per routed request. Scoring added **63.27 s** of batch time, or **102 ms** amortized over all 618 requests. This measures concurrent throughput on the recorded service run. It does not measure interactive latency.
+CAD 只对动作数字评分，无需再生成一段推理文本。在[留出集批量运行](results/paired/efficiency.csv)中，DA-GRPO 生成 618 条回复耗时 164.35 秒。其中 462 条进入 CAD，平均每条有 2.64 个候选动作。1,220 次评分合计耗时 63.27 秒，按全部请求摊销约 **102 ms/条**。这是并发批处理的实测开销，单请求延迟需另行测量。
 
-CAD generates no additional reasoning text. The [SDK path](mindtheargs/evaluation/run.py) appends each candidate to the same prefix and requests its log probability separately, submitting 381,267 token positions including repeated prefixes. Reading a single next-token logit vector could eliminate duplicate submissions. Server-side prefix caching was not measured.
+[当前实现](mindtheargs/evaluation/run.py)为每个候选数字分别提交相同前缀。直接读取同一位置的下一 Token logits 可以减少重复提交，实际加速幅度取决于推理后端。
 
-## Getting started
+## Getting Started
 
-### Recompute the results offline
-
-From a checkout with Python 3.13, the report and figure generation use only the standard library. No model access is required.
+使用 Python 3.13 和标准库即可离线复算公开结果。重建输入或运行实验可通过 `uv sync --locked` 安装依赖，参见[数据构建](mindtheargs/data/prepare.py)、[策略训练](mindtheargs/grpo/train.py)、[CAD 训练](mindtheargs/cad/train.py)、[评测](mindtheargs/evaluation/run.py)与[绘图源码](scripts/figures.py)。
 
 ```bash
 git clone https://github.com/CY-999/MindTheArgs.git
 cd MindTheArgs
 python3 -m mindtheargs report
-python3 -m mindtheargs report --json > metrics.json
-python3 -m scripts.figures
 ```
 
-The report aggregates released scores, including paired changes, per-tool macro averages, exposure groups and transfer checks. The [training records](results/training) include per-step curves and per-group counts. Public files omit private checkpoint locations, raw generations and reasoning traces.
+## Conclusions and Limitations
 
-### Rebuild inputs and check the implementation
+**调用合法性与参数依据是两种不同的可靠性要求。** DA-GRPO 改变了同一请求下不同动作得到的学习信号，CAD 则检验请求中是否包含执行所需的信息。两者结合，显著减少了缺参误调用，也保留了绝大部分常规调用。这些比较基于同一底座和一次固定种子的训练。
 
-```bash
-uv sync --locked
-uv run --locked python -m unittest discover -s tests
-uv run --locked python -m mindtheargs prepare toolrl cad when2call system1 bfcl
-uv run --locked python -m mindtheargs grpo --run-name check --advantage-mode decoupled
-uv run --locked python -m mindtheargs cad
-```
+留出集剩余的 53 次误调用中，31 次涉及多次调用。以活动搜索工具 `Events_3_FindEvents` 为例，缺少城市时，完整方法的 DA-PDA 为 **12/13**，缺少活动类型时却只有 **1/29**。后者的 [28 次失败](results/paired/events.csv)全部同时查询了 `Music` 与 `Theater`，恰好枚举了该字段的两个合法值。多调用绕过了只处理单次调用的 CAD。
 
-The [builder](mindtheargs/data/prepare.py) downloads only the named datasets at pinned revisions. [Manifests](splits) preserve the original order and edits. CAD IDs use zero-based row numbers prefixed by `g` for Glaive and `w` for When2Call train_pref. The local CAD check uses the Qwen tokenizer and verifies the digit boundaries, masks and batch weights. Set `MTA_TOKENIZER` to a local copy if needed.
+当缺失的是用户偏好，查遍所有候选值也无法确定用户想要哪一个。当缺失的是外部事实，一次查询却可能省去一轮对话。如何结合信息来源、调用代价与操作后果，在追问用户和主动获取信息之间做选择，是这一结果提出的下一步问题。
 
-### Train or evaluate with your own PyTRIO account
+## Related Work
 
-The following commands use hosted compute. Set `PYTRIO_API_KEY` in the environment. Training and evaluation require `--execute` to submit requests. Keep model URIs and tokens outside version control.
+**工具调用与信用分配。** [DeepSeekMath](https://arxiv.org/abs/2402.03300)（Shao 等，arXiv 2024）提出 GRPO，用同组采样估计相对优势。[ToolRL](https://proceedings.neurips.cc/paper_files/paper/2025/hash/97c5b2707228e7e3fb67e4ecc2e0e607-Abstract-Conference.html)（Qian 等，NeurIPS 2025）把调用质量分解到工具名、参数名和参数值。[GDPO](https://proceedings.mlr.press/v306/liu26aa.html)（Liu 等，ICML 2026）研究多奖励的独立归一化。DA-GRPO 将分量估计用于调用前的信用分配，显式奖励应当暂缓执行时的非调用行为。
 
-```bash
-uv run --locked python -m mindtheargs grpo --run-name vanilla --advantage-mode vanilla --execute
-uv run --locked python -m mindtheargs grpo --run-name policy --advantage-mode decoupled --execute
-export MTA_POLICY_STATE='<DA-GRPO training state>'
-uv run --locked python -m mindtheargs cad --execute
-```
+**澄清与反事实评测。** [When2Call](https://aclanthology.org/2025.naacl-long.174/)（Ross 等，NAACL 2025）将调用、追问和工具不适用纳入同一评测。[AskToAct](https://aclanthology.org/2025.emnlp-main.682/)（Zhang 等，EMNLP 2025）通过参数移除和语义抽象构造信息不足的请求。我们借鉴这两种干预方式，并沿用 [Contrast Sets](https://aclanthology.org/2020.findings-emnlp.117/)（Gardner 等，Findings of EMNLP 2020）的局部对照思路，考察关键条件改变时动作能否随之改变。
 
-Both executors start from Qwen/Qwen3.5-4B with rank-32 LoRA, seed 42 and Adam at 4e-5. Each runs 10 steps of 32 prompts × 4 samples, temperature 1, top-p 1, 2,048 prompt and 1,024 generation tokens. The baseline checkpoint comes from step 10 of a longer run. CAD uses a fresh Adam optimizer at 2e-5 for two epochs of 16 pairs per batch, including a partial batch each epoch, for 38 updates. Use `--variant fixed`, `paired` or `unpaired` for the ablations.
+**选择性预测。** [Geifman 与 El-Yaniv](https://proceedings.neurips.cc/paper_files/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html)（NIPS 2017）研究模型拒答时的风险与覆盖率权衡。CAD 也通过阈值控制介入范围，但将替代动作细化到具体字段，并在校准时约束对完整请求的误拦截率。
 
-```bash
-export MTA_EXECUTOR='<policy sampler weights>'
-export MTA_CAD='<CAD epoch 2 sampler weights>'
-uv run --locked python -m mindtheargs evaluate cad_dev --run calibration --execute
-uv run --locked python -m mindtheargs evaluate holdout --run policy --cad --execute
-uv run --locked python -m mindtheargs score holdout --run policy
-uv run --locked python -m mindtheargs score holdout --run policy --cad
-```
+## Acknowledgements
 
-Use a separate run name with vanilla sampler weights and the same CAD to complete the factorial comparison. Substitute `diagnostic`, `system1` or `bfcl` for `holdout` to switch datasets. `toolrl` supports executor-only scoring. Generation uses temperature 0, top-p 1, a 1,024-token cap and no prefilled reasoning. Paired examples use seed 42 plus the request index. The default threshold is frozen. For an independently trained adapter, use `--tau` on the scoring command with a threshold selected only on `cad_dev`.
+感谢 [Datawhale agentic-rl-lab](https://github.com/datawhalechina/agentic-rl-lab/tree/6065110c457832bf37b2a205c89cabba9bffb7b7/experiments/toolrl) 提供训练与评测实现，感谢 [ToolRL](https://github.com/qiancheng0/ToolRL) 团队公开奖励设计与训练数据。本项目在此基础上实现 DA-GRPO 和 CAD，反事实训练对取自 [When2Call](https://huggingface.co/datasets/nvidia/When2Call) 与 [Glaive](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2)。
 
-For new answers, scoring pauses for semantic labels in `runs/<run>/<task>/review.csv`. Review the exact visible reply against the request and schema. Use `correct` only for a complete targeted question, `partial` for incomplete coverage, `incorrect` for the wrong field, `other` for non-questions and `unclear` for unresolved ambiguity. Rerun the same scoring command after review. The archived tables can be recomputed without this step.
-
-## Discussion
-
-Of 53 remaining false calls on the holdout, 31 contained multiple calls, 16 passed the CAD gate and six selected the wrong tool. A policy that expands one ambiguous request into several calls can bypass a single-call discriminator. Conversely, a value absent from the surface text may follow from context or an unambiguous conversion. Both failure modes matter when deciding whether to intervene. The results describe one training seed and the recorded split.
-
-## Acknowledgements and references
-
-MindTheArgs builds on [Datawhale's ToolRL implementation](https://github.com/datawhalechina/agentic-rl-lab/tree/6065110c457832bf37b2a205c89cabba9bffb7b7/experiments/toolrl) and the [Gorilla BFCL checker](https://github.com/ShishirPatil/gorilla/tree/f7cf7359b7ac615a0b294831c5ba2bc95ee4a000/berkeley-function-call-leaderboard). See [LICENSE](LICENSE) and [NOTICE](NOTICE) for Apache-2.0 attribution, modifications and data terms.
-
-- Shao et al. [DeepSeekMath](https://arxiv.org/abs/2402.03300), 2024. Group relative policy optimization.
-- Qian et al. [ToolRL](https://arxiv.org/abs/2504.13958), 2025. [Fine-grained rewards and source data](https://github.com/qiancheng0/ToolRL).
-- Ross et al. [When2Call](https://aclanthology.org/2025.naacl-long.174/), NAACL 2025. [Dataset](https://huggingface.co/datasets/nvidia/When2Call).
-- Patil et al. [The Berkeley Function Calling Leaderboard](https://proceedings.mlr.press/v267/patil25a.html), ICML 2025.
-- Tzanis and Klontzas. [System 1 Agents](https://arxiv.org/abs/2611.21053), 2026. [Evaluation data](https://huggingface.co/datasets/eltzanis/system1-agents-eval).
-- [Glaive function calling v2](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2) · [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) · [PyTRIO](https://pypi.org/project/pytrio/)
+感谢 [System 1 Agents](https://huggingface.co/datasets/eltzanis/system1-agents-eval) 提供跨领域请求，以及 [Gorilla / BFCL](https://proceedings.mlr.press/v267/patil25a.html) 团队公开工具调用基准与检查器。代码采用 [Apache-2.0](LICENSE) 许可，上游代码修改、数据版本及字体授权见 [NOTICE](NOTICE)。

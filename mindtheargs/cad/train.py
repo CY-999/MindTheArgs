@@ -1,4 +1,8 @@
-"""Counterfactual action supervision and matched-budget variants."""
+"""Single-token CAD supervision on pairs of requests sharing a tool schema.
+
+Set MTA_POLICY_STATE to the DA-GRPO training state for a new run. The default
+mode checks the menu and label alignment locally using the Qwen tokenizer.
+"""
 
 import argparse
 import csv
@@ -40,7 +44,11 @@ def pool(mode: str) -> list[dict]:
 def batches(
     actions: Actions, rows: list[dict], check: bool = False, *, fixed: bool = False
 ) -> Iterator[tuple[int, bool, list[trio.Datum]]]:
-    """Permute ASK labels once per pair, then shift each sequence exactly once."""
+    """Share one ASK permutation per pair. Only the action digit receives loss.
+
+    For B pairs, each of the 2B trajectories has weight 1/(2B), including
+    the smaller batch at the end of each epoch.
+    """
     rng = random.Random(SEED)
     rows = rows.copy()
     for epoch in range(1, EPOCHS + 1):
@@ -135,8 +143,8 @@ def train(actions: Actions, rows: list[dict], *, tag: str = "cad", fixed: bool =
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--execute", action="store_true")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--execute", action="store_true", help="Start a paid CAD training run")
     parser.add_argument("--variant", choices=["random", "fixed", "paired", "unpaired"], default="random")
     args = parser.parse_args()
     fixed = args.variant == "fixed"

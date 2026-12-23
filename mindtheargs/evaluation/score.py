@@ -1,4 +1,8 @@
-"""Score saved generations. New clarifications require a review keyed by ID and exact answer."""
+"""Score saved generations with or without CAD. Label new replies in review.csv and rerun.
+
+Use correct only for a complete, targeted question. Mark incomplete coverage
+partial, a wrong field incorrect, non-questions other and ambiguous replies unclear.
+"""
 
 import argparse
 import csv
@@ -181,6 +185,11 @@ if __name__ == "__main__":
     parser.add_argument("task", choices=(*PAIRED, "system1", "bfcl", "toolrl"))
     parser.add_argument("--run", required=True)
     parser.add_argument("--cad", action="store_true")
-    parser.add_argument("--tau", type=float, default=THRESHOLD)
+    parser.add_argument(
+        "--tau",
+        type=float,
+        default=THRESHOLD,
+        help=f"Use the frozen CAD threshold ({THRESHOLD}) or a value selected on cad_dev.",
+    )
     args = parser.parse_args()
     score(args.task, RUNS / args.run / args.task, args.tau if args.cad else None)

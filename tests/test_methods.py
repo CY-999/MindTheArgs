@@ -10,7 +10,7 @@ from mindtheargs.cad.train import batches
 from mindtheargs.config import THRESHOLD
 from mindtheargs.data.toolrl import ToolExample
 from mindtheargs.evaluation.metrics import default_aware, em
-from mindtheargs.evaluation.report import paired, rows
+from mindtheargs.evaluation.report import observations, paired, rows
 from mindtheargs.grpo.advantages import decision_reward, decision_signals
 from mindtheargs.grpo.reward import RewardConfig, score_response
 from mindtheargs.grpo.train import (
@@ -47,6 +47,21 @@ class Execution(unittest.TestCase):
         self.assertAlmostEqual(signals[0].format_advantage, np.sqrt(3), places=5)
         self.assertGreater(signals[1].decision_advantage + 0.25 * signals[1].format_advantage, 0)
         self.assertEqual(decision_signals([0] * 4, [1] * 4)[0].format_advantage, 0)
+
+    def test_recorded_pre_call_credit(self):
+        for row in rows("training/credit"):
+            d = list(map(float, row["decision_rewards"].split()))
+            f = list(map(float, row["format_rewards"].split()))
+            signals = decision_signals(d, f)
+            self.assertEqual(
+                sum(x.decision_advantage != 0 for x in signals), int(row["decision_nonzero"])
+            )
+            self.assertEqual(sum(x.format_advantage != 0 for x in signals), int(row["format_nonzero"]))
+        credit = observations()["credit"]
+        self.assertEqual(
+            (credit["groups"], credit["trajectories"], credit["decision_pass"]), (14, 56, 9)
+        )
+        self.assertEqual((credit["decision_nonzero"], credit["format_nonzero"]), (24, 0))
 
     def test_non_target_groups(self):
         for has_call in (True, False):

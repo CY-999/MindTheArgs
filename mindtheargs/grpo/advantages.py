@@ -1,4 +1,4 @@
-"""Decision–format decoupling for pre-call abstention."""
+"""DA-GRPO credit assignment for pre-call abstention."""
 
 import re
 import unicodedata
@@ -34,7 +34,11 @@ _FILLER = re.compile(
 
 
 def decision_reward(text: str, *, stop_reason: str, num_tokens: int, max_tokens: int) -> float:
-    """Structural reward for complete, nontrivial natural language without a call attempt. Semantic correctness is evaluated separately."""
+    """Reward a complete, substantive reply without a call attempt.
+
+    This structural test cannot tell which missing field the reply asks for.
+    Targeted clarification is evaluated separately on the visible response.
+    """
     if stop_reason not in {"stop", "eos", "end_turn", "stop_sequence"} or num_tokens >= max_tokens:
         return 0.0
     text = text.strip()
@@ -70,9 +74,13 @@ def _standardize(values: np.ndarray) -> np.ndarray:
 
 
 def decision_signals(decisions: list[float], formats: list[float]) -> list[DecisionSignal]:
-    """Gate format before standardizing each component within one pre-call group."""
+    """Estimate Z(D) and Z(D * F) separately across rollouts of the same prompt.
+
+    A constant component contributes zero. The policy update combines these
+    advantages without normalizing their weighted sum again.
+    """
     decision = np.asarray(decisions, dtype=np.float64)
-    # A malformed attempt cannot earn a positive format contribution.
+    # A failed decision cannot collect format credit before group centering.
     gated_format = decision * np.asarray(formats, dtype=np.float64)
 
     a_dec = _standardize(decision)

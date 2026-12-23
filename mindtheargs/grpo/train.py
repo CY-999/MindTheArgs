@@ -112,7 +112,7 @@ def compute_group_advantages(
     format_adv_weight: float = 0.25,
     max_tokens: int = 1024,
 ) -> None:
-    """Broadcast a single sequence advantage. Only pre-call abstention groups change under DA-GRPO."""
+    """Assign one advantage per sequence. Only pre-call abstention uses decoupled credit."""
     if advantage_mode not in {"vanilla", "decoupled"}:
         raise ValueError(f"Unknown advantage_mode: {advantage_mode}")
     if advantage_mode == "vanilla":
@@ -347,7 +347,12 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--data", type=Path, default=FIXED_TRAIN)
     parser.add_argument("--no-shuffle", action="store_true")
-    parser.add_argument("--advantage-mode", choices=["vanilla", "decoupled"], default="vanilla")
+    parser.add_argument(
+        "--advantage-mode",
+        choices=["vanilla", "decoupled"],
+        default="vanilla",
+        help="Use the ToolRL baseline (vanilla) or DA-GRPO (decoupled).",
+    )
     parser.add_argument("--format-adv-weight", type=float, default=0.25)
     parser.add_argument("--max-train-samples", type=int, default=320)
     parser.add_argument("--base-model", default=MODEL)

@@ -1,0 +1,15 @@
+step,id,decision_rewards,format_rewards,decision_nonzero,format_nonzero,responses
+1,2244,0 0 1 1,0 0 0 0,4,0,call call valid valid
+2,2430,0 0 0 1,0 0 0 0,4,0,call call call valid
+3,3480,0 0 0 0,0 0 0 0,0,0,call call call call
+3,2341,0 0 1 0,0 0 0 0,4,0,call call valid call
+3,2617,0 0 0 0,0 0 0 0,0,0,call call call call
+5,1076,0 1 0 0,0 0 0 0,4,0,invalid valid call invalid
+5,2841,0 0 0 0,0 0 0 0,0,0,call call call call
+6,3543,0 0 0 0,0 0 0 0,0,0,call call call call
+6,3718,1 0 0 0,0 0 0 0,4,0,valid invalid call call
+6,1442,1 0 1 1,0 0 0 0,4,0,valid invalid valid valid
+7,3888,0 0 0 0,0 0 0 0,0,0,invalid invalid invalid invalid
+8,2604,0 0 0 0,0 0 0 0,0,0,invalid call call invalid
+8,1675,0 0 0 0,0 0 0 0,0,0,invalid call call call
+10,1582,0 0 0 0,0 0 0 0,0,0,call call call call

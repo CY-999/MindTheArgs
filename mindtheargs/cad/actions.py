@@ -1,4 +1,4 @@
-"""Single-token KEEP / ASK menu. The classifier sees the selected schema without proposed argument values."""
+"""Schema-conditioned action menu. CAD sees the request and selected tool, never proposed values."""
 
 import json
 
@@ -24,6 +24,7 @@ class Actions:
         return self.tok.encode(text, add_special_tokens=False)
 
     def prompt(self, question: str, tool: dict, fields: list[str], check: bool = False) -> list[int]:
+        """Digit 0 keeps the call. Digit j asks for fields[j-1] in this menu's order."""
         if not 1 <= len(fields) <= 9 or len(set(fields)) != len(fields):
             raise ValueError(fields)
         menu = "\n".join(f"{j}: ASK for {k}" for j, k in enumerate(fields, 1))

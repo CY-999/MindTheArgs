@@ -31,3 +31,8 @@ select = ["E4", "E7", "E9", "F", "I", "B023"]
 [tool.ruff.lint.per-file-ignores]
 # Preserve exact type comparisons from the local BFCL checker.
 "mindtheargs/evaluation/checker.py" = ["E721"]
+
+[dependency-groups]
+dev = [
+    "fonttools==4.69.1",
+]

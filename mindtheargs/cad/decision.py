@@ -1,4 +1,4 @@
-"""Eligibility, margin calibration and deterministic field-specific clarification."""
+"""Margin-calibrated intervention and deterministic field-specific clarification."""
 
 import math
 import re
@@ -102,7 +102,7 @@ def ask(field: str, spec: dict) -> str:
 
 
 def decide(fields: list[str], logprobs: list[float]) -> dict:
-    """Compare every ASK digit with KEEP at index zero. A tie at the threshold keeps the call."""
+    """Rank ASK digits by log odds against KEEP. Normalizing over the menu cancels in the difference."""
     if not fields or not all(map(math.isfinite, logprobs)):
         raise ValueError("Empty menu or nonfinite log probabilities")
     margins = {k: v - logprobs[0] for k, v in zip(fields, logprobs[1:], strict=True)}

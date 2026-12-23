@@ -1,4 +1,9 @@
-"""Generate once per executor. Score CAD separately on the actual routed tool."""
+"""Generate once per executor and score CAD on the selected tool.
+
+Use a separate --run name for each executor. Set MTA_EXECUTOR and, for --cad,
+MTA_CAD to sampler weights. The cad_dev split needs only MTA_CAD and selects
+the intervention threshold. Without --execute the command counts requests locally.
+"""
 
 import argparse
 import asyncio

@@ -8,7 +8,7 @@ Datawhale's agentic-rl-lab, distributed under the Apache License, Version 2.0.
 https://github.com/datawhalechina/agentic-rl-lab/tree/6065110c457832bf37b2a205c89cabba9bffb7b7/experiments/toolrl
 
 The training loop, reward, prompt protocol, data conversion and BFCL evaluation
-have been reorganized as a Python package with English documentation, local
+have been reorganized as a Python package with local
 metrics, a shared evaluation entry point and a fixed-order data loader.
 MindTheArgs adds the decision-aware advantage estimator, counterfactual
 action supervision, calibrated routing, paired evaluation and analysis.
@@ -50,3 +50,10 @@ Berkeley Function Calling Leaderboard v4 Non-Live by the Gorilla / BFCL team.
 The downloader references the pinned upstream task and possible-answer files.
 Model weights, full source files for datasets, raw completions and hosted
 training artifacts are excluded.
+
+The illustrations use original vector drawings and outlined Comic Neue Bold
+lettering. Comic Neue is copyright 2014 The Comic Neue Project Authors.
+The unmodified font in assets/fonts is distributed under the SIL Open Font
+License 1.1, included in assets/fonts/OFL.txt.
+https://github.com/crozynski/comicneue
+https://github.com/google/fonts/tree/main/ofl/comicneue
