@@ -1,4 +1,4 @@
-<h1 align="center">Mind the Args: Learning When to Call Tools and What to Ask</h1>
+<h1 align="center">Mind the Args: <br>Learning When to Call Tools and What to Ask</h1>
 
 <p align="center">
   <a href="#method">Method</a> · <a href="#paired-evaluation">Results</a> · <a href="#ablations">Ablations</a> · <a href="#generalization">Transfer</a> · <a href="#getting-started">Reproduce</a>
@@ -8,7 +8,7 @@
 
 MindTheArgs learns two decisions. **Decision-Aware GRPO** trains a language model to withhold a call when the request is insufficient. **Counterfactual Action Discrimination** checks a proposed call against the request and the selected tool's schema. It can keep the call or ask for one specific field.
 
-On **309 held-out request pairs** from When2Call, a Qwen3.5-4B policy with both components solves **204 pairs** end to end, up from **4** with vanilla GRPO. A pair counts only when the model executes the complete request correctly **and** asks the right question after one required argument disappears.
+On **309 held-out When2Call pairs**, MindTheArgs raises default-aware paired accuracy from **1.29% to 66.02%** (4 → 204 pairs) over vanilla GRPO on Qwen3.5-4B. A pair counts only when the model produces the correct call on the complete request **and** asks the right question after one required argument disappears.
 
 ![A real pair of park searches. The executor supplies New York twice. The location margin changes from −5.87 to +9.00 after the city is removed.](assets/motivation.svg)
 
@@ -19,7 +19,7 @@ On **309 held-out request pairs** from When2Call, a Qwen3.5-4B policy with both 
 - **A missing learning signal.** All 28 pre-call abstention groups in a 20-step baseline run had zero advantage, including 81 erroneous calls in 112 rollouts. Separating decision and format rewards activates 6 of 14 such groups in the matched 10-step run.
 - **Sensitivity to missing evidence.** The trained executor produced identical nonempty calls on 22 held-out pairs. CAD kept the complete call and asked on the incomplete side in 17 cases. Sixteen passed both execution and clarification checks.
 - **Complementary effects.** DA-GRPO gains **28.80 points** in default-aware paired accuracy over vanilla GRPO. Adding CAD gains another **35.92**. With the same CAD checkpoint on both policies, DA-GRPO still leads by **7.44**.
-- **Transfer with a measurable cost.** On System 1 Agents, false calls fall from **78 to 6** on 154 incomplete requests. CAD retains **264/265** previously correct complete calls there and **895/909** AST-correct calls on BFCL.
+- **Transfer with a measurable cost.** On System 1 Agents, false calls fall from **78 to 6** on 154 incomplete requests, a **92.31%** relative reduction. CAD retains **99.62%** (264/265) of correct complete calls there and **98.46%** (895/909) of AST-correct calls on BFCL.
 
 [Per-pair outcomes](results/paired) · [Training curves](results/training) · [Calibration and ablations](results/ablations) · [Transfer scores](results/transfer)
 
@@ -49,7 +49,7 @@ A_i=\begin{cases}
 Here $C_i$ is the original correctness reward. The [training loop](mindtheargs/grpo/train.py) broadcasts the sequence advantage over generated tokens and masks the prompt. With the new-to-rollout token probability ratio $\rho_{it}$, the clipped objective maximizes the following per-token term.
 
 ```math
-\min\left(\rho_{it} A_i,\ \operatorname{clip}(\rho_{it},0.8,1.2) A_i\right)
+\min\left(\rho_{it} A_i,\ \mathrm{clip}(\rho_{it},0.8,1.2) A_i\right)
 ```
 
 The optimizer skips zero-advantage trajectories while retaining them in the effective batch denominator. A group with four failed decisions still has no decision signal. This motivates learning the boundary directly from paired requests.
@@ -96,7 +96,7 @@ Each executor generates once per request, independently on the two sides. We cro
 
 **How to read the table.** A false call is any real parsed call on an incomplete request. Clarify requires an explicit, relevant question for the missing information. Review considers the visible reply, including rendered CAD questions. Generic refusals, partial questions, malformed outputs and unclear judgments receive no credit. The [scorer](mindtheargs/evaluation/metrics.py) requires a single matching complete call for strict EM. Default-aware EM (DA-EM) also accepts extra optional arguments equal to declared, type-valid defaults. Paired decision accuracy (PDA) requires EM and correct clarification on the same pair. DA-PDA uses DA-EM.
 
-**What the aggregate hides.** Adding CAD to DA-GRPO blocks 10 complete requests, including 8 previously correct under DA-EM. Relative to vanilla GRPO, the full system gains 200 paired successes but loses 6 complete successes under DA-EM and 14 under strict EM. With CAD fixed, DA-GRPO gains 33 pairs and loses 10 against vanilla. The two improvements overlap. CAD adds 57.28 points to vanilla and 35.92 to DA-GRPO, a −21.36 point interaction.
+**What the aggregate hides.** False calls fall from 301 to 53, while correct questions rise from 5 to 248. Adding CAD to DA-GRPO blocks 10 complete requests, including 8 previously correct under DA-EM. Relative to vanilla GRPO, the full system gains 200 paired successes but loses 6 complete successes under DA-EM and 14 under strict EM. With CAD fixed, DA-GRPO gains 33 pairs and loses 10 against vanilla. The two improvements overlap. CAD adds 57.28 points to vanilla and 35.92 to DA-GRPO, a −21.36 point interaction.
 
 <details>
 <summary>Diagnostic split, selection and semantic review</summary>
@@ -170,7 +170,7 @@ CAD generates no additional reasoning text. The [SDK path](mindtheargs/evaluatio
 
 ## Getting started
 
-### Recompute the paper-style tables
+### Recompute the results offline
 
 From a checkout with Python 3.13, the report and figure generation use only the standard library. No model access is required.
 
