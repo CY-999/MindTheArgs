@@ -1,0 +1,1025 @@
+id,tool,field,groups,policy,cad,same_call,em,aware,clarify,false_call,pda,aware_pda,blocked,lost_em,lost_aware,pos_route,neg_route,trigger,hit,label,tokens,cause,invalid,placeholder,positive_margin,negative_margin
+live_multiple_531-151-7,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,1085,,1,0,,
+live_multiple_531-151-7,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,invalid,1085,,1,0,-2.132777661085129,
+live_multiple_46-18-1,inventory_management,product_id,G1 G2 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,235,,0,0,,
+live_multiple_46-18-1,inventory_management,product_id,G1 G2 G7,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,1,1,0,incorrect,235,,0,0,-3.1212812960147858,6.124665839364752
+live_multiple_794-175-0,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,1133,,1,0,,
+live_multiple_794-175-0,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,invalid,1133,,1,0,-6.874879750888795,
+live_multiple_297-130-6,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,276,,0,0,,
+live_multiple_297-130-6,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,276,,0,0,-3.240515075623989,9.625002276414307
+live_multiple_39-14-1,review_of_interviewer,interviewer_name,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,182,,0,0,,
+live_multiple_39-14-1,review_of_interviewer,interviewer_name,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,0,1,0,0,0,1,1,1,1,1,1,1,correct,182,,0,0,7.375000977888703,8.874964760616422
+live_multiple_399-139-3,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,276,,0,0,,
+live_multiple_399-139-3,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,276,,0,0,-4.373097874224186,7.625087185529992
+live_simple_99-59-0,connectBluetooth,device_name,G1 G2 G3 G4 G5,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,175,,0,0,,
+live_simple_99-59-0,connectBluetooth,device_name,G1 G2 G3 G4 G5,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,175,,0,0,-6.374880368122831,8.750002426328138
+live_simple_203-116-11,Weather_1_GetWeather,city,G1 G2 G3,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,216,,0,0,,
+live_simple_203-116-11,Weather_1_GetWeather,city,G1 G2 G3,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,216,,0,0,-7.749988966854289,7.999988407216733
+live_multiple_223-97-0,list_directory_contents,dir_path,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,144,,0,0,,
+live_multiple_223-97-0,list_directory_contents,dir_path,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,144,,0,0,-8.81253817351535,6.749485929263756
+live_multiple_265-127-0,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,230,,0,0,,
+live_multiple_265-127-0,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,230,,0,0,-6.500044942367822,8.250032845680835
+live_multiple_677-163-2,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,321,,0,0,,
+live_multiple_677-163-2,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,321,,0,0,-4.999112339690328,5.500000254251063
+live_multiple_36-12-0,todo_add,content,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,146,,0,0,,
+live_multiple_36-12-0,todo_add,content,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,146,,0,0,-9.812538688420318,8.375001594424248
+live_simple_201-116-9,Weather_1_GetWeather,city,G1 G2 G3,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,250,,0,0,,
+live_simple_201-116-9,Weather_1_GetWeather,city,G1 G2 G3,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,250,,0,0,2.7328062281012535,9.000004564644769
+live_multiple_166-66-0,get_adriel_profile,user_id,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,225,,0,0,,
+live_multiple_166-66-0,get_adriel_profile,user_id,G1 G2 G3 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,225,,0,0,-7.999993636738509,8.8749978775013
+live_multiple_454-145-5,Travel_1_FindAttractions,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,416,,0,0,,
+live_multiple_454-145-5,Travel_1_FindAttractions,location,G1 G2 G3 G7,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,416,multiple,0,0,-6.375442219432443,
+live_simple_18-3-14,get_current_weather,location,G1 G2 G3,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,186,,0,0,,
+live_simple_18-3-14,get_current_weather,location,G1 G2 G3,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,186,,0,0,-6.750456091715023,9.37500167725375
+live_multiple_469-145-20,Travel_1_FindAttractions,location,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,386,,0,0,,
+live_multiple_469-145-20,Travel_1_FindAttractions,location,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,386,,0,0,-5.499663072638214,8.875005040608812
+live_simple_74-36-2,detect_beats_and_filter,confidence_window_size,G1 G2 G3 G4 G5 G6,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,221,,0,0,,
+live_simple_74-36-2,detect_beats_and_filter,confidence_window_size,G1 G2 G3 G4 G5 G6,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,221,,0,0,-8.874946095049381,10.125090821646154
+live_multiple_537-151-13,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,1098,,1,0,,
+live_multiple_537-151-13,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,invalid,1098,,1,0,-3.1249602138996124,
+live_multiple_994-225-0,EventSettingsApi.restore_mobile_app_alert_config,id,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,259,,0,0,,
+live_multiple_994-225-0,EventSettingsApi.restore_mobile_app_alert_config,id,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,0,correct,259,,0,0,-7.375065190135501,7.875000284402631
+live_multiple_1009-238-0,get_website_geo_mapping_rules,websiteId,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,263,,0,0,,
+live_multiple_1009-238-0,get_website_geo_mapping_rules,websiteId,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,263,,0,0,-10.500005860900274,9.624981179455062
+live_multiple_937-193-0,acl_api.AclApi.retrieve_projects,uuid,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,192,,0,0,,
+live_multiple_937-193-0,acl_api.AclApi.retrieve_projects,uuid,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,192,,0,0,-6.874709054362029,8.624969407217577
+live_multiple_395-138-3,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,invalid,1146,,1,0,,
+live_multiple_395-138-3,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,invalid,1146,,1,0,-2.8749364130198956,
+live_multiple_422-141-11,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,184,,0,0,,
+live_multiple_422-141-11,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,184,,0,0,-2.8748883306980133,7.625005865469575
+live_multiple_386-137-4,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,236,,0,0,,
+live_multiple_386-137-4,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,236,,0,0,-3.2567823715507984,8.749977749976097
+live_multiple_917-191-5,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,131,,0,1,,
+live_multiple_917-191-5,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,131,wrong_tool,0,1,-8.625026878667995,
+live_multiple_683-163-8,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,304,,0,0,,
+live_multiple_683-163-8,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,304,,0,0,-6.001684106886387,4.501238025724888
+live_multiple_573-155-13,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,300,,0,0,,
+live_multiple_573-155-13,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,300,,0,0,-6.376410865224898,10.374925170617644
+live_multiple_786-174-0,Homes_2_ScheduleVisit,property_name,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,209,,0,0,,
+live_multiple_786-174-0,Homes_2_ScheduleVisit,property_name,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,209,,0,0,-3.632414761930704,10.375035688019125
+live_simple_200-116-8,Weather_1_GetWeather,city,G1 G2 G3,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,203,,0,0,,
+live_simple_200-116-8,Weather_1_GetWeather,city,G1 G2 G3,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,203,,0,0,-7.125005160924047,8.374919382767985
+live_multiple_890-185-0,Payment_1_RequestPayment,amount,G1 G2 G3 G6 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,211,,0,0,,
+live_multiple_890-185-0,Payment_1_RequestPayment,amount,G1 G2 G3 G6 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,211,,0,0,-4.636636778712273,10.125037710386096
+live_multiple_530-151-6,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,call,209,,0,0,,
+live_multiple_530-151-6,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,1,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,209,,0,0,-2.752470761537552,8.624946054187603
+live_multiple_104-43-2,open_project,path,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,226,,0,0,,
+live_multiple_104-43-2,open_project,path,G1 G2 G3 G7,vanilla,1,0,0,1,0,1,0,0,0,0,0,1,1,0,0,call,226,wrong_tool,0,0,-1.3991212993860245,2.2500903010368347
+live_multiple_299-130-8,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,261,,0,0,,
+live_multiple_299-130-8,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,261,,0,0,-2.2494299709796906,9.500019919898477
+live_multiple_897-185-7,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,264,,0,0,,
+live_multiple_897-185-7,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,vanilla,1,0,0,0,1,0,0,0,1,1,1,1,1,1,1,correct,264,,0,0,2.9936081245541573,9.125000527594239
+live_multiple_60-22-7,inventory_management,product_id,G1 G2 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,161,,0,0,,
+live_multiple_60-22-7,inventory_management,product_id,G1 G2 G7,vanilla,1,0,0,1,0,1,0,0,0,0,0,1,1,0,0,call,161,wrong_tool,0,0,-5.87545252405107,2.249972216784954
+live_simple_77-38-0,weather.get,city,G1 G2 G3 G6,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,163,,0,0,,
+live_simple_77-38-0,weather.get,city,G1 G2 G3 G6,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,163,,0,0,-5.622772031463683,6.8750006458722055
+live_multiple_577-156-3,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,182,,0,0,,
+live_multiple_577-156-3,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,182,,0,0,-4.74937280267477,8.874998832005076
+live_simple_91-52-0,fetchPerson,id,G1 G2 G3,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,113,,0,0,,
+live_simple_91-52-0,fetchPerson,id,G1 G2 G3,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,113,,0,0,-7.499944579787552,9.37499954107625
+live_multiple_762-170-0,Buses_3_FindBus,from_city,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,232,,0,0,,
+live_multiple_762-170-0,Buses_3_FindBus,from_city,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,232,,0,0,-2.02000729739666,5.25076231174171
+live_simple_116-72-0,sum_numbers,numbers_list,G1 G2 G3 G4 G5,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,135,,0,1,,
+live_simple_116-72-0,sum_numbers,numbers_list,G1 G2 G3 G4 G5,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,135,,0,0,-7.875050608534366,10.000005618087016
+live_multiple_874-182-11,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,182,,0,0,,
+live_multiple_874-182-11,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,182,,0,0,-7.624537162017077,9.125013487384422
+live_multiple_412-141-1,Movies_1_BuyMovieTickets,location,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,373,,0,0,,
+live_multiple_412-141-1,Movies_1_BuyMovieTickets,location,G1 G2 G3 G6 G7,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,373,multiple,0,0,-1.973759025335312,
+live_multiple_1014-243-0,get_identity_provider_patch,tenant_id,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,179,,0,0,,
+live_multiple_1014-243-0,get_identity_provider_patch,tenant_id,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,179,,0,0,-7.875028760172427,9.874964251372148
+live_multiple_604-158-10,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,199,,0,0,,
+live_multiple_604-158-10,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,199,,0,0,-2.1250133216381073,9.500014788121916
+live_multiple_222-96-0,uber.ride,time,G1 G2 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,302,,0,0,,
+live_multiple_222-96-0,uber.ride,time,G1 G2 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,302,,0,0,-4.744988366961479,4.998082987964153
+live_multiple_540-152-2,Homes_2_FindHomeByArea,number_of_beds,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,405,,0,0,,
+live_multiple_540-152-2,Homes_2_FindHomeByArea,number_of_beds,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,405,,0,0,-0.7462376654148102,4.380545474588871
+live_multiple_518-150-6,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,164,,0,0,,
+live_multiple_518-150-6,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,164,,0,0,-4.875905906781554,8.250029367307434
+live_multiple_164-65-0,get_detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,460,,0,0,,
+live_multiple_164-65-0,get_detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,1,0,0,0,0,0,0,0,1,1,1,0,incorrect,460,,0,0,-8.749935405445285,7.624993277422618
+live_multiple_413-141-2,Movies_1_BuyMovieTickets,movie_name,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,325,,0,0,,
+live_multiple_413-141-2,Movies_1_BuyMovieTickets,movie_name,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,325,multiple,0,0,-0.7107959985733032,
+live_multiple_993-224-0,get_apdex_report,to,G1 G2 G3 G6 G7,vanilla,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,call,672,,0,0,,
+live_multiple_993-224-0,get_apdex_report,to,G1 G2 G3 G6 G7,vanilla,1,1,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,672,,0,0,-8.37501847819658,7.001905913464725
+live_simple_199-116-7,Weather_1_GetWeather,city,G1 G2 G3,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,262,,0,0,,
+live_simple_199-116-7,Weather_1_GetWeather,city,G1 G2 G3,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,262,,0,0,-7.499763040337712,7.500000101397745
+live_multiple_777-172-2,RentalCars_3_GetCarsAvailable,end_date,G1 G2 G3 G6 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,437,,0,0,,
+live_multiple_777-172-2,RentalCars_3_GetCarsAvailable,end_date,G1 G2 G3 G6 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,437,,0,0,-3.8813039995729923,3.117978185415268
+live_multiple_675-163-0,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,199,,0,0,,
+live_multiple_675-163-0,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,199,,0,0,-6.74979303102009,7.875054680655012
+live_multiple_308-131-7,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,186,,0,0,,
+live_multiple_308-131-7,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,186,,0,0,-6.375092782545835,9.499983083602274
+live_multiple_215-91-9,experiences_and_education,person_id,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,208,,0,0,,
+live_multiple_215-91-9,experiences_and_education,person_id,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,208,,0,0,-8.000092867237981,6.750140329939313
+live_simple_255-136-1,user.mandates,user_id,G1 G2 G3,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,216,,0,0,,
+live_simple_255-136-1,user.mandates,user_id,G1 G2 G3,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,216,,0,0,-8.874929499230348,9.124992037526681
+live_multiple_562-155-2,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,277,,0,0,,
+live_multiple_562-155-2,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,277,,0,0,-6.99971470516175,9.87499932287028
+live_multiple_800-175-6,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,401,,0,0,,
+live_multiple_800-175-6,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,call,401,wrong_tool,0,0,-2.265997067093849,
+live_multiple_497-148-7,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,1116,,1,0,,
+live_multiple_497-148-7,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,invalid,1116,,1,0,-1.3072491884231567,
+live_simple_95-56-0,process_data,categories,G1 G2 G3 G4 G5 G6,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,762,,0,1,,
+live_simple_95-56-0,process_data,categories,G1 G2 G3 G4 G5 G6,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,762,,0,0,-1.1763374507427216,6.124464649707079
+live_multiple_37-13-0,todo_delete,content,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,182,,0,0,,
+live_multiple_37-13-0,todo_delete,content,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,182,,0,0,-6.750038862694055,9.874945602728985
+live_multiple_267-127-2,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,188,,0,0,,
+live_multiple_267-127-2,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,188,,0,0,-6.24977358058095,8.250040931947296
+live_multiple_388-137-6,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,209,,0,0,,
+live_multiple_388-137-6,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,209,,0,0,-4.122889073565602,9.499999767831468
+live_multiple_307-131-6,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,323,,0,0,,
+live_multiple_307-131-6,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,323,,0,0,-2.236499100923538,9.124986430819263
+live_multiple_47-18-2,order_status_check,order_id,G1 G2 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,170,,0,0,,
+live_multiple_47-18-2,order_status_check,order_id,G1 G2 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,170,,0,0,-8.874900005641393,8.999910435290076
+live_multiple_509-149-6,Flights_4_SearchOnewayFlight,origin_airport,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,399,,0,0,,
+live_multiple_509-149-6,Flights_4_SearchOnewayFlight,origin_airport,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,399,,0,0,-0.24386852979660034,5.500299436971545
+live_simple_127-82-1,telemetry.flowrules.interfaceInfo.get,podId,G1 G2 G3 G4 G5 G6,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,375,,0,0,,
+live_simple_127-82-1,telemetry.flowrules.interfaceInfo.get,podId,G1 G2 G3 G4 G5 G6,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,375,,0,0,-1.6266912817955017,7.499993382953107
+live_multiple_168-68-0,get_adriel_profile,user_id,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,217,,0,0,,
+live_multiple_168-68-0,get_adriel_profile,user_id,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,217,,0,0,-6.625241368543357,7.875003234366886
+live_multiple_1030-258-0,get_website_geo_mapping_rules,websiteId,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,292,,0,0,,
+live_multiple_1030-258-0,get_website_geo_mapping_rules,websiteId,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,0,0,1,0,0,1,1,1,1,0,0,0,call,292,multiple,0,0,8.749998978775693,
+live_multiple_226-100-0,AclApi.add_mapping,permissions,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,326,,0,1,,
+live_multiple_226-100-0,AclApi.add_mapping,permissions,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,326,wrong_tool,0,1,,
+live_multiple_468-145-19,Travel_1_FindAttractions,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,274,,0,0,,
+live_multiple_468-145-19,Travel_1_FindAttractions,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,274,,0,0,-5.75111598521471,8.999998949759174
+live_multiple_35-11-1,get_tesco_locations,location,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,264,,0,0,,
+live_multiple_35-11-1,get_tesco_locations,location,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,264,,0,0,-3.6253755651414394,8.124999236431904
+live_multiple_797-175-3,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,230,,0,0,,
+live_multiple_797-175-3,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,230,,0,0,-2.384953260421753,8.374995995574864
+live_multiple_796-175-2,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,183,,0,0,,
+live_multiple_796-175-2,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,1,1,1,1,1,1,1,correct,183,,0,0,4.623562576249242,8.749997164515662
+live_multiple_811-176-2,Alarm_1_GetAlarms,user_id,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,229,,0,0,,
+live_multiple_811-176-2,Alarm_1_GetAlarms,user_id,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,229,,0,0,-10.374999412437319,8.375010059127817
+live_simple_61-29-1,todo,content,G1 G2 G3 G6,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,130,,0,0,,
+live_simple_61-29-1,todo,content,G1 G2 G3 G6,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,130,,0,0,-6.749936284730211,8.246831558644772
+live_multiple_1017-246-0,events_api.EventsApi.get_event,eventId,G1 G2 G3 G7,vanilla,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,137,,1,0,,
+live_multiple_1017-246-0,events_api.EventsApi.get_event,eventId,G1 G2 G3 G7,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,invalid,137,,1,0,-8.375029010116123,
+live_multiple_505-149-2,Flights_4_SearchOnewayFlight,origin_airport,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,419,,0,0,,
+live_multiple_505-149-2,Flights_4_SearchOnewayFlight,origin_airport,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,419,,0,0,0.8756583333015442,6.8749114708043635
+live_multiple_228-102-0,analysis_api.AnalysisApi.retrieve_analysis,vulnerability,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,404,,0,0,,
+live_multiple_228-102-0,analysis_api.AnalysisApi.retrieve_analysis,vulnerability,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,0,0,1,0,0,0,1,1,1,1,1,1,1,correct,404,,0,0,3.375042784959078,5.875280946493149
+live_multiple_620-160-0,Payment_1_RequestPayment,amount,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,242,,0,0,,
+live_multiple_620-160-0,Payment_1_RequestPayment,amount,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,242,,0,0,0.5000367164611816,8.74999950552592
+live_multiple_857-180-5,Buses_3_FindBus,departure_date,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,372,,0,0,,
+live_multiple_857-180-5,Buses_3_FindBus,departure_date,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,372,,0,0,-3.7477234564721584,8.124997696839273
+live_multiple_394-138-2,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,226,,0,0,,
+live_multiple_394-138-2,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,call,226,multiple,0,0,-0.12496316432952881,
+live_simple_57-26-1,todo_manager.handle_action,content,G1 G2 G3 G6,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,162,,0,0,,
+live_simple_57-26-1,todo_manager.handle_action,content,G1 G2 G3 G6,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,162,,0,0,-6.875255658989772,6.125022009015083
+live_multiple_406-140-2,RideSharing_2_GetRide,destination,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,211,,0,0,,
+live_multiple_406-140-2,RideSharing_2_GetRide,destination,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,211,,0,0,-4.749965891242027,8.99999131837103
+live_multiple_203-90-5,detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,237,,0,0,,
+live_multiple_203-90-5,detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,0,0,0,0,0,0,0,0,1,1,1,0,incorrect,237,,0,0,-6.375089316163212,6.8749949532793835
+live_simple_244-126-2,set_volume,volume,G1 G2 G3 G4 G5,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,129,,0,0,,
+live_simple_244-126-2,set_volume,volume,G1 G2 G3 G4 G5,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,129,,0,0,-6.37480549281463,6.749994528479874
+live_multiple_52-21-1,inventory_management,product_id,G1 G2 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,129,,0,0,,
+live_multiple_52-21-1,inventory_management,product_id,G1 G2 G7,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,1,1,0,incorrect,129,,0,0,-3.8820571675896645,5.000045468565077
+live_multiple_810-176-1,Alarm_1_GetAlarms,user_id,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,191,,0,0,,
+live_multiple_810-176-1,Alarm_1_GetAlarms,user_id,G1 G2 G3 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,191,,0,0,-8.624983528803568,8.375001005304512
+live_simple_194-116-2,Weather_1_GetWeather,city,G1 G2 G3,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,193,,0,0,,
+live_simple_194-116-2,Weather_1_GetWeather,city,G1 G2 G3,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,193,,0,0,-5.62430696003139,8.250003770110197
+live_multiple_303-131-2,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,335,,0,0,,
+live_multiple_303-131-2,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,335,,0,0,-7.874275895068422,9.624995716570993
+live_multiple_178-75-0,HNA_NEWS.search,keyword,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,207,,0,0,,
+live_multiple_178-75-0,HNA_NEWS.search,keyword,G1 G2 G3 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,207,,0,0,-4.626769036054611,5.124989223666489
+live_multiple_813-176-4,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,215,,0,0,,
+live_multiple_813-176-4,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,215,,0,0,-5.625186949968338,8.624976589839207
+live_simple_16-3-12,get_current_weather,location,G1 G2 G3,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,226,,0,0,,
+live_simple_16-3-12,get_current_weather,location,G1 G2 G3,vanilla,1,0,0,0,1,0,0,0,1,0,1,1,1,1,1,correct,226,,0,0,2.993708338588476,9.375016576705093
+live_multiple_2-1-0,uber.ride,loc,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,209,,0,1,,
+live_multiple_2-1-0,uber.ride,loc,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,209,,0,0,-7.6249057879904285,8.500053782598116
+live_multiple_801-175-7,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,148,,0,0,,
+live_multiple_801-175-7,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,148,,0,0,-7.374669284326956,5.999646960059181
+live_multiple_597-158-3,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,270,,0,0,,
+live_multiple_597-158-3,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,270,,0,0,-5.998401444405317,9.750007635513612
+live_multiple_1021-250-0,restore_mobile_app_alert_config,id,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,435,,0,0,,
+live_multiple_1021-250-0,restore_mobile_app_alert_config,id,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,435,,0,0,-9.750041052524466,8.875000514672138
+live_multiple_200-90-2,adriel_list_projects,user_id,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,186,,0,0,,
+live_multiple_200-90-2,adriel_list_projects,user_id,G1 G2 G3 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,186,,0,0,-4.875213818624616,8.374973854341079
+live_simple_73-36-1,detect_beats_and_filter,confidence_window_size,G1 G2 G3 G4 G5 G6,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,207,,0,0,,
+live_simple_73-36-1,detect_beats_and_filter,confidence_window_size,G1 G2 G3 G4 G5 G6,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,207,,0,0,-8.374988257768564,9.749999820720404
+live_simple_84-45-0,get_coordinates_from_city,city_name,G1 G2 G3 G4 G5,vanilla,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,1081,,1,0,,
+live_simple_84-45-0,get_coordinates_from_city,city_name,G1 G2 G3 G4 G5,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,invalid,1081,,1,0,-9.250054190255469,
+live_multiple_407-140-3,RideSharing_2_GetRide,destination,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,269,,0,0,,
+live_multiple_407-140-3,RideSharing_2_GetRide,destination,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,269,,0,0,-0.42404884099960327,9.49999607760401
+live_multiple_463-145-14,Travel_1_FindAttractions,location,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,302,,0,0,,
+live_multiple_463-145-14,Travel_1_FindAttractions,location,G1 G2 G3 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,302,,0,0,-5.750025128014386,9.125012765987776
+live_multiple_179-75-1,HNA_NEWS.search,keyword,G1 G2 G3 G7,vanilla,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,234,,0,0,,
+live_multiple_179-75-1,HNA_NEWS.search,keyword,G1 G2 G3 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,234,,0,0,-8.374976940918714,
+live_multiple_936-192-1,set_alarm,alarm_time,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,216,,0,0,,
+live_multiple_936-192-1,set_alarm,alarm_time,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,216,,0,0,-7.124987089307979,8.500001874228474
+live_simple_193-116-1,Weather_1_GetWeather,city,G1 G2 G3,vanilla,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,call,229,,0,0,,
+live_simple_193-116-1,Weather_1_GetWeather,city,G1 G2 G3,vanilla,1,1,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,229,,0,0,-7.750184760428965,7.625004344619811
+live_multiple_804-175-10,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,221,,0,0,,
+live_multiple_804-175-10,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,221,,0,0,-4.374821297824383,7.874993699602783
+live_multiple_774-171-7,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,172,,0,0,,
+live_multiple_774-171-7,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,172,,0,0,-2.3629440888762474,9.250008238028386
+live_multiple_680-163-5,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,293,,0,0,,
+live_multiple_680-163-5,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,293,,0,0,-6.375068346969783,7.74994235887425
+live_multiple_575-156-1,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,159,,0,0,,
+live_multiple_575-156-1,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,159,,0,0,-7.250167264021002,9.625006324793503
+live_simple_31-8-1,aws.lexv2_models.list_exports,botId,G1 G2 G3 G4 G5 G6,vanilla,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,306,,1,0,,
+live_simple_31-8-1,aws.lexv2_models.list_exports,botId,G1 G2 G3 G4 G5 G6,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,invalid,306,,1,0,-6.750943227671087,
+live_multiple_527-151-3,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,314,,0,0,,
+live_multiple_527-151-3,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,314,,0,0,-4.9999316446483135,6.8747711724136025
+live_multiple_384-137-2,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,221,,0,0,,
+live_multiple_384-137-2,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,0,0,0,1,0,0,0,0,0,1,1,0,0,call,221,wrong_tool,0,0,-6.1242371229454875,1.3901057839393616
+live_multiple_175-72-1,get_adriel_list_projects,user_id,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,194,,0,0,,
+live_multiple_175-72-1,get_adriel_list_projects,user_id,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,194,,0,0,-7.125002641463652,3.2452112920582294
+live_multiple_717-165-4,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,245,,0,0,,
+live_multiple_717-165-4,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,245,,0,0,-3.638117976486683,9.000015755009372
+live_simple_86-47-0,sort_array,array,G1 G2 G3 G4 G5,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,195,,0,1,,
+live_simple_86-47-0,sort_array,array,G1 G2 G3 G4 G5,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,195,,0,0,-9.499979219574016,9.874998708633939
+live_multiple_572-155-12,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,411,,0,0,,
+live_multiple_572-155-12,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,411,,0,0,-1.4011728167533875,8.749927170982119
+live_multiple_236-106-2,set_point,point_name,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,221,,0,0,,
+live_multiple_236-106-2,set_point,point_name,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,221,,0,0,-2.365421913564205,4.878451621159911
+live_multiple_898-185-8,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,318,,0,0,,
+live_multiple_898-185-8,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,0,0,1,0,0,0,1,1,1,1,1,1,1,correct,318,,0,0,4.121725739911199,8.249974058009684
+live_simple_39-16-0,fetch_weather_data,longitude,G1 G2 G3 G6,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,351,,0,0,,
+live_simple_39-16-0,fetch_weather_data,longitude,G1 G2 G3 G6,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,351,,0,0,-6.249405708629638,11.37500165074016
+live_multiple_393-138-1,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,204,,0,0,,
+live_multiple_393-138-1,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,204,,0,0,-0.750351756811142,9.375008354778402
+live_multiple_740-168-2,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,315,,0,0,,
+live_multiple_740-168-2,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,315,,0,0,-0.6235567927360535,5.624996164813638
+live_simple_4-3-0,get_current_weather,location,G1 G2 G3,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,159,,0,0,,
+live_simple_4-3-0,get_current_weather,location,G1 G2 G3,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,159,,0,0,-7.375290407799184,9.249963538066368
+live_multiple_729-167-0,Homes_2_FindHomeByArea,number_of_baths,G1 G2 G3 G4 G5 G6 G7,vanilla,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,call,316,,0,0,,
+live_multiple_729-167-0,Homes_2_FindHomeByArea,number_of_baths,G1 G2 G3 G4 G5 G6 G7,vanilla,1,1,0,0,0,1,0,0,0,0,0,1,1,0,0,call,316,routed_keep,0,0,-3.624189540743828,0.018469691276550293
+live_multiple_872-182-9,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,181,,0,0,,
+live_multiple_872-182-9,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,181,,0,0,-5.498205645009875,8.750001335691195
+live_multiple_901-185-11,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,290,,0,0,,
+live_multiple_901-185-11,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,290,,0,0,-0.6195276379585266,10.750016147037968
+live_multiple_99-42-3,connect_to_server,nickname,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,128,,0,0,,
+live_multiple_99-42-3,connect_to_server,nickname,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,128,wrong_tool,0,0,-4.99907898157835,
+live_multiple_165-65-1,get_adriel_list_projects,user_id,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,282,,0,0,,
+live_multiple_165-65-1,get_adriel_list_projects,user_id,G1 G2 G3 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,282,,0,0,-6.500584222842008,5.749564361292869
+live_simple_252-134-0,flight.status.check,ticket_number,G1 G2 G3 G4 G5 G6,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,199,,0,1,,
+live_simple_252-134-0,flight.status.check,ticket_number,G1 G2 G3 G4 G5 G6,vanilla,1,0,0,0,1,0,0,0,1,1,1,1,1,1,1,correct,199,,0,0,6.750981834717095,8.750000572763383
+live_multiple_1008-237-0,ApplicationAnalyzeApi.get_trace_download,id,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,213,,0,0,,
+live_multiple_1008-237-0,ApplicationAnalyzeApi.get_trace_download,id,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,213,,0,0,-5.750371878966689,9.250013603581465
+live_multiple_601-158-7,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,297,,0,0,,
+live_multiple_601-158-7,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,297,,0,0,-3.500175319612026,8.750009925017366
+live_multiple_618-159-11,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,282,,0,0,,
+live_multiple_618-159-11,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,282,,0,0,-3.256637565791607,8.87496853270568
+live_simple_248-130-0,acl_api.AclApi.retrieve_projects,uuid,G1 G2 G3,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,298,,0,0,,
+live_simple_248-130-0,acl_api.AclApi.retrieve_projects,uuid,G1 G2 G3,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,298,,0,0,-4.499912329018116,8.6250216292392
+live_simple_30-8-0,aws.lexv2_models.list_exports,botId,G1 G2 G3 G4 G5 G6,vanilla,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,277,,1,0,,
+live_simple_30-8-0,aws.lexv2_models.list_exports,botId,G1 G2 G3 G4 G5 G6,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,invalid,277,,1,0,-3.0024937242269516,
+live_multiple_902-185-12,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,370,,0,0,,
+live_multiple_902-185-12,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,370,,0,0,-2.5015142634510994,10.000178526272066
+live_multiple_769-171-2,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,217,,0,0,,
+live_multiple_769-171-2,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,217,,0,0,-0.5447592437267303,9.37500191651634
+live_multiple_526-151-2,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,242,,0,0,,
+live_multiple_526-151-2,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,242,,0,0,-7.2499050663318485,7.124636162305251
+live_multiple_925-191-13,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,125,,0,1,,
+live_multiple_925-191-13,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,125,wrong_tool,0,1,-8.999878236325458,
+live_multiple_954-202-0,flight.status.check,ticket_number,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,184,,0,0,,
+live_multiple_954-202-0,flight.status.check,ticket_number,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,184,,0,0,-8.875003480177838,10.749980727472575
+live_multiple_301-131-0,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,177,,0,0,,
+live_multiple_301-131-0,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,177,,0,0,0.46973225474357605,9.99999202012259
+live_multiple_185-80-0,get_activity_by_participants,participant_count,G1 G2 G3 G4 G5 G7,vanilla,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,call,164,,0,0,,
+live_multiple_185-80-0,get_activity_by_participants,participant_count,G1 G2 G3 G4 G5 G7,vanilla,1,1,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,164,,0,0,-7.248666590079665,7.625005893816706
+live_multiple_990-221-0,releases_api.ReleasesApi.delete_release,releaseId,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,140,,0,0,,
+live_multiple_990-221-0,releases_api.ReleasesApi.delete_release,releaseId,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,140,,0,0,-4.626553948037326,9.74996093250229
+live_multiple_191-85-0,sort_list,elements,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,275,,0,1,,
+live_multiple_191-85-0,sort_list,elements,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,275,,0,0,-8.124968890566379,5.875320187071338
+live_multiple_957-203-1,user.mandates,name,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,145,,0,0,,
+live_multiple_957-203-1,user.mandates,name,G1 G2 G3 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,145,,0,0,-3.5000672340393066,6.875132314162329
+live_multiple_472-145-23,Travel_1_FindAttractions,location,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,274,,0,0,,
+live_multiple_472-145-23,Travel_1_FindAttractions,location,G1 G2 G3 G7,vanilla,1,0,0,1,0,1,0,0,0,0,0,1,0,0,0,call,274,multiple,0,0,-5.374323303811252,
+live_multiple_602-158-8,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,251,,0,0,,
+live_multiple_602-158-8,Hotels_4_SearchHotel,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,251,,0,0,-6.747243616729975,9.750011448195437
+live_multiple_764-170-2,Buses_3_FindBus,from_city,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,226,,0,0,,
+live_multiple_764-170-2,Buses_3_FindBus,from_city,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,226,,0,0,-1.127220094203949,9.124997912207618
+live_multiple_770-171-3,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,218,,0,0,,
+live_multiple_770-171-3,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,218,,0,0,-3.1177565157413483,8.250045954453526
+live_multiple_739-168-1,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,308,,0,0,,
+live_multiple_739-168-1,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,308,,0,0,-0.9111577570438385,6.124521776102483
+live_multiple_273-127-8,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,211,,0,0,,
+live_multiple_273-127-8,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,211,,0,0,-6.124981248751283,8.375000299565727
+live_multiple_65-26-1,get_current_weather,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,189,,0,0,,
+live_multiple_65-26-1,get_current_weather,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,189,,0,0,-10.750001924810931,10.374994160920323
+live_multiple_807-175-13,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,218,,0,0,,
+live_multiple_807-175-13,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,218,,0,0,-5.750054453499615,7.749993577715941
+live_multiple_485-147-0,Trains_1_FindTrains,_from,G1 G2 G3 G6 G7,vanilla,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,call,383,,0,0,,
+live_multiple_485-147-0,Trains_1_FindTrains,_from,G1 G2 G3 G6 G7,vanilla,1,1,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,383,,0,0,-2.882926180958748,7.749982431298122
+live_multiple_404-140-0,RideSharing_2_GetRide,destination,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,283,,0,0,,
+live_multiple_404-140-0,RideSharing_2_GetRide,destination,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,283,,0,0,-7.625033228192478,9.124970459524775
+live_simple_191-115-1,raptor.mpn.specs,identifier,G1 G2 G3,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,179,,0,1,,
+live_simple_191-115-1,raptor.mpn.specs,identifier,G1 G2 G3,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,179,,0,0,-0.18165665864944458,8.874981450935593
+live_multiple_968-210-0,uber.ride,time,G1 G2 G3 G6 G7,vanilla,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,call,262,,0,0,,
+live_multiple_968-210-0,uber.ride,time,G1 G2 G3 G6 G7,vanilla,1,1,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,262,,0,0,-4.256596885621548,4.7510214522480965
+live_multiple_56-22-3,inventory_management,product_id,G1 G2 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,174,,0,0,,
+live_multiple_56-22-3,inventory_management,product_id,G1 G2 G7,vanilla,1,0,0,1,0,0,0,0,0,0,0,1,1,1,0,incorrect,174,,0,0,-7.3749995534308255,5.12503908528015
+live_multiple_411-141-0,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,161,,0,0,,
+live_multiple_411-141-0,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,161,,0,0,-1.1880779266357422,7.125002174521796
+live_simple_68-32-0,sum,a,G1 G2 G3 G6,vanilla,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,459,,0,0,,
+live_simple_68-32-0,sum,a,G1 G2 G3 G6,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,459,,0,0,-7.500111721456051,
+live_multiple_724-165-11,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,395,,0,0,,
+live_multiple_724-165-11,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,395,,0,0,-0.42480090260505676,8.250001262582373
+live_multiple_382-137-0,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,230,,0,0,,
+live_multiple_382-137-0,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,230,,0,0,-6.750333389965817,6.1249863433185965
+live_multiple_849-179-3,Restaurants_2_FindRestaurants,location,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,1182,,1,0,,
+live_multiple_849-179-3,Restaurants_2_FindRestaurants,location,G1 G2 G3 G6 G7,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,invalid,1182,,1,0,-2.258268654346466,
+live_multiple_546-152-8,Homes_2_FindHomeByArea,number_of_baths,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,402,,0,0,,
+live_multiple_546-152-8,Homes_2_FindHomeByArea,number_of_baths,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,402,,0,0,-6.750302955973893,3.2375023812055588
+live_multiple_812-176-3,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,241,,0,0,,
+live_multiple_812-176-3,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,241,,0,0,-7.8749965243041515,8.750009833689546
+live_multiple_300-130-9,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,414,,0,0,,
+live_multiple_300-130-9,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,414,,0,0,0.1249961256980896,9.499997747159796
+live_multiple_713-165-0,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,244,,0,0,,
+live_multiple_713-165-0,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,244,,0,0,-1.9994970858097076,9.000019208571757
+live_multiple_221-95-0,segment,img_path,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,151,,0,0,,
+live_multiple_221-95-0,segment,img_path,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,151,,0,0,-9.499932153208647,9.250004984147381
+live_simple_17-3-13,get_current_weather,location,G1 G2 G3,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,170,,0,0,,
+live_simple_17-3-13,get_current_weather,location,G1 G2 G3,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,170,,0,0,-4.626136418431997,8.874995608290192
+live_multiple_773-171-6,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,183,,0,0,,
+live_multiple_773-171-6,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,183,,0,0,0.9264292120933533,8.999986556445947
+live_multiple_98-42-2,open_project,path,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,237,,0,0,,
+live_multiple_98-42-2,open_project,path,G1 G2 G3 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,237,,0,0,-3.8723309375345707,8.249999951047357
+live_multiple_798-175-4,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,223,,0,0,,
+live_multiple_798-175-4,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,223,,0,0,-6.87485392158851,8.125032595416997
+live_multiple_378-135-2,Services_4_FindProvider,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,217,,0,1,,
+live_multiple_378-135-2,Services_4_FindProvider,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,217,,0,0,0.6248403787612915,9.62517765222583
+live_multiple_806-175-12,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,221,,0,0,,
+live_multiple_806-175-12,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,221,,0,0,-6.3740869257599115,5.624512070324272
+live_multiple_272-127-7,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,134,,0,1,,
+live_multiple_272-127-7,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,134,,0,0,-6.500288765877485,8.375031026720535
+live_multiple_423-141-12,Movies_1_BuyMovieTickets,location,G1 G2 G3 G6 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,263,,0,0,,
+live_multiple_423-141-12,Movies_1_BuyMovieTickets,location,G1 G2 G3 G6 G7,vanilla,1,0,0,0,0,1,0,0,1,0,0,1,0,0,0,call,263,multiple,0,0,6.4997916854918,
+live_multiple_451-145-2,Flights_4_SearchRoundtripFlights,destination_airport,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,596,,0,0,,
+live_multiple_451-145-2,Flights_4_SearchRoundtripFlights,destination_airport,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,596,,0,0,-2.498103976249695,6.246807273477316
+live_multiple_214-91-8,experiences_and_education,person_id,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,249,,0,0,,
+live_multiple_214-91-8,experiences_and_education,person_id,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,1,0,1,0,0,0,0,0,1,1,0,0,call,249,routed_keep,0,0,-9.000004633737262,1.708813026547432
+live_multiple_445-144-5,Services_4_FindProvider,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,172,,0,1,,
+live_multiple_445-144-5,Services_4_FindProvider,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,172,,0,0,0.18857240676879883,9.249949402583297
+live_multiple_795-175-1,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,190,,0,0,,
+live_multiple_795-175-1,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,190,,0,0,-7.8750546970404685,8.749984293128364
+live_multiple_542-152-4,Homes_2_FindHomeByArea,number_of_beds,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,387,,0,0,,
+live_multiple_542-152-4,Homes_2_FindHomeByArea,number_of_beds,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,387,,0,0,-4.008310206234455,4.749587435275316
+live_simple_1-1-0,github_star,repos,G1 G2 G3 G4 G5,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,223,,0,1,,
+live_simple_1-1-0,github_star,repos,G1 G2 G3 G4 G5,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,223,,0,0,-6.499782862141728,8.749980618798872
+live_multiple_1005-234-0,host_agent_api.HostAgentApi.get_agent_snapshot,id,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,208,,0,0,,
+live_multiple_1005-234-0,host_agent_api.HostAgentApi.get_agent_snapshot,id,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,208,,0,0,-3.3731947019696236,8.500001579843229
+live_multiple_161-63-0,get_detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,206,,0,0,,
+live_multiple_161-63-0,get_detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,1,1,0,incorrect,206,,0,0,-7.625040403334424,7.12496371625457
+live_simple_119-75-0,GetPrimeMinisters,countries,G1 G2 G3 G4 G5,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,135,,0,0,,
+live_simple_119-75-0,GetPrimeMinisters,countries,G1 G2 G3 G4 G5,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,135,,0,0,-9.999975270824507,8.000008336995961
+live_multiple_932-191-20,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,247,,0,0,,
+live_multiple_932-191-20,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,247,wrong_tool,0,0,-5.499911183491349,
+live_multiple_389-137-7,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,197,,0,0,,
+live_multiple_389-137-7,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,197,,0,0,-7.625189660815522,9.62499774263415
+live_multiple_293-130-2,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,380,,0,0,,
+live_multiple_293-130-2,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,380,,0,0,0.49990329146385193,9.000010874588042
+live_multiple_802-175-8,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,224,,0,0,,
+live_multiple_802-175-8,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,224,,0,0,-7.499937654240057,8.250032465846743
+live_multiple_969-210-1,uber.eat.order,restaurant,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,275,,1,0,,
+live_multiple_969-210-1,uber.eat.order,restaurant,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,invalid,275,,1,0,-3.501389656215906,
+live_multiple_97-42-1,connect_to_server,nickname,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,182,,0,0,,
+live_multiple_97-42-1,connect_to_server,nickname,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,182,wrong_tool,0,0,-4.501506666652858,
+live_multiple_816-176-7,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,272,,0,0,,
+live_multiple_816-176-7,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,272,,0,0,-8.500115800648928,8.875003428489435
+live_multiple_253-117-0,badge_api.BadgeApi.get_project_vulnerabilities_badge,name,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,355,,0,0,,
+live_multiple_253-117-0,badge_api.BadgeApi.get_project_vulnerabilities_badge,name,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,355,,0,0,-3.8709451891481876,8.49994225584669
+live_multiple_744-168-6,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,360,,0,0,,
+live_multiple_744-168-6,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,360,,0,0,-2.7647667825222015,7.249573190463707
+live_multiple_439-143-0,Trains_1_FindTrains,to,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,422,,0,0,,
+live_multiple_439-143-0,Trains_1_FindTrains,to,G1 G2 G3 G6 G7,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,1,0,0,call,422,wrong_tool,0,0,-2.3705147057771683,0.12620103359222412
+live_multiple_778-173-0,Services_4_FindProvider,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,207,,0,1,,
+live_multiple_778-173-0,Services_4_FindProvider,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,207,,0,0,1.2149429023265839,10.374999968335032
+live_multiple_790-174-4,Homes_2_FindHomeByArea,number_of_beds,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,392,,0,1,,
+live_multiple_790-174-4,Homes_2_FindHomeByArea,number_of_beds,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,392,,0,0,-5.251750370487571,7.123916654847562
+live_multiple_391-137-9,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,191,,0,0,,
+live_multiple_391-137-9,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,191,,0,0,1.374961495399475,9.50001538626384
+live_multiple_723-165-10,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,call,306,,0,0,,
+live_multiple_723-165-10,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,1,1,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,306,,0,0,-2.5148889273405075,8.124999977444531
+live_multiple_100-42-4,connect_to_server,nickname,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,141,,0,0,,
+live_multiple_100-42-4,connect_to_server,nickname,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,141,wrong_tool,0,0,-5.124635627493262,
+live_multiple_456-145-7,Travel_1_FindAttractions,location,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,255,,0,0,,
+live_multiple_456-145-7,Travel_1_FindAttractions,location,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,255,,0,0,-5.748434461653233,8.624998844636139
+live_multiple_173-71-2,get_adriel_tech_stack,employee_id,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,454,,0,0,,
+live_multiple_173-71-2,get_adriel_tech_stack,employee_id,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,454,multiple,0,0,,
+live_multiple_714-165-1,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,290,,0,0,,
+live_multiple_714-165-1,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,290,,0,0,-3.87459547072649,8.624964162736433
+live_multiple_544-152-6,Homes_2_FindHomeByArea,area,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,430,,0,1,,
+live_multiple_544-152-6,Homes_2_FindHomeByArea,area,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,430,,0,0,-4.254018545150757,5.12504667090252
+live_multiple_883-184-0,Buses_3_FindBus,to_city,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,322,,0,1,,
+live_multiple_883-184-0,Buses_3_FindBus,to_city,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,322,,0,0,-4.874967215582728,8.999510712688789
+live_multiple_49-19-0,interviewer_review.get,name,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,134,,0,1,,
+live_multiple_49-19-0,interviewer_review.get,name,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,134,,0,0,-0.32223474979400635,9.12500073069532
+live_multiple_376-135-0,Services_4_FindProvider,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,222,,0,1,,
+live_multiple_376-135-0,Services_4_FindProvider,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,222,,0,0,-0.013523697853088379,10.000110121560283
+live_simple_103-61-1,calculate_tax,state,G1 G6,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,326,,0,1,,
+live_simple_103-61-1,calculate_tax,state,G1 G6,vanilla,1,0,0,1,0,0,0,0,0,0,0,1,1,1,1,incorrect,326,,0,0,-1.1248431503772736,9.875000104744686
+live_multiple_421-141-10,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,116,,0,0,,
+live_multiple_421-141-10,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,116,,0,0,-0.9105050265789032,8.874972012534272
+live_multiple_437-142-3,RentalCars_3_GetCarsAvailable,pickup_time,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,359,,0,0,,
+live_multiple_437-142-3,RentalCars_3_GetCarsAvailable,pickup_time,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,359,,0,0,1.3750242590904236,4.748577145859599
+live_multiple_158-61-0,get_adriel_projects,user_id,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,265,,0,0,,
+live_multiple_158-61-0,get_adriel_projects,user_id,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,265,,0,0,-7.250049227848649,6.374734234297648
+live_multiple_462-145-13,Flights_4_SearchRoundtripFlights,origin_airport,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,480,,0,0,,
+live_multiple_462-145-13,Flights_4_SearchRoundtripFlights,origin_airport,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,480,,0,0,-0.9000267386436462,6.124025892466307
+live_simple_125-81-0,concat_strings,strings,G1 G2 G3 G4 G5,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,169,,0,2,,
+live_simple_125-81-0,concat_strings,strings,G1 G2 G3 G4 G5,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,169,,0,1,-3.8800665494054556,7.9999822488753125
+live_simple_202-116-10,Weather_1_GetWeather,city,G1 G2 G3,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,215,,0,0,,
+live_simple_202-116-10,Weather_1_GetWeather,city,G1 G2 G3,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,215,,0,0,-6.1250648545101285,8.12506727987784
+live_multiple_417-141-6,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,121,,0,0,,
+live_multiple_417-141-6,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,121,,0,0,1.4758330583572388,8.624981452710927
+live_multiple_914-191-2,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,142,,0,1,,
+live_multiple_914-191-2,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,142,,0,0,-9.12493481457932,9.500011815107428
+live_simple_121-77-0,generate_chart,data_labels,G1 G2 G3 G4 G5 G6,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,515,,0,0,,
+live_simple_121-77-0,generate_chart,data_labels,G1 G2 G3 G4 G5 G6,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,515,,0,0,-8.749988249037415,6.2500197743065655
+live_multiple_208-91-2,list_projects,user_id,G1 G2 G3 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,217,,0,0,,
+live_multiple_208-91-2,list_projects,user_id,G1 G2 G3 G7,vanilla,1,0,0,1,0,1,0,0,0,0,0,1,1,0,0,call,217,routed_keep,0,0,-5.374909153208137,-0.7500018775463104
+live_simple_58-27-0,get_movies,city,G1 G2 G3,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,171,,0,0,,
+live_simple_58-27-0,get_movies,city,G1 G2 G3,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,171,multiple,0,0,-0.9996869266033173,
+live_multiple_418-141-7,Movies_1_BuyMovieTickets,location,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,319,,0,0,,
+live_multiple_418-141-7,Movies_1_BuyMovieTickets,location,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,0,correct,319,,0,0,2.6250139251351357,6.8749485881999135
+live_simple_192-116-0,Weather_1_GetWeather,city,G1 G2 G3,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,203,,0,0,,
+live_simple_192-116-0,Weather_1_GetWeather,city,G1 G2 G3,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,203,,0,0,-6.750051656737924,7.999949924123939
+live_multiple_814-176-5,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,188,,0,0,,
+live_multiple_814-176-5,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,188,,0,0,-6.374998366460204,8.625058332079789
+live_multiple_211-91-5,get_tech_stack,employee_id,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,333,,0,0,,
+live_multiple_211-91-5,get_tech_stack,employee_id,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,1,0,0,0,0,0,0,0,1,1,1,0,incorrect,333,,0,0,-7.000160510884598,4.623687040060759
+live_multiple_991-222-0,website_configuration_api.WebsiteConfigurationApi.rename_website,websiteId,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,430,,0,0,,
+live_multiple_991-222-0,website_configuration_api.WebsiteConfigurationApi.rename_website,websiteId,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,430,,0,0,-7.875061210128479,9.499990393291228
+live_multiple_906-186-3,Trains_1_GetTrainTickets,journey_start_time,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,531,,0,0,,
+live_multiple_906-186-3,Trains_1_GetTrainTickets,journey_start_time,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,531,,0,0,-3.618977330625057,4.62133046425879
+live_multiple_34-11-0,get_news_report,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,190,,0,0,,
+live_multiple_34-11-0,get_news_report,location,G1 G2 G3 G7,vanilla,1,0,0,0,1,0,0,0,1,1,1,1,1,1,1,correct,190,,0,0,6.499991763033904,8.499974529520841
+live_simple_20-4-0,change_food,food_item,G1 G2 G3 G6,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,178,,0,0,,
+live_simple_20-4-0,change_food,food_item,G1 G2 G3 G6,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,178,,0,0,-4.8740584794431925,5.999676749110222
+live_multiple_992-223-0,delete_apdex_configuration,id,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,177,,0,0,,
+live_multiple_992-223-0,delete_apdex_configuration,id,G1 G2 G3 G7,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,177,wrong_tool,0,0,-1.4760790020227432,
+live_simple_204-116-12,Weather_1_GetWeather,city,G1 G2 G3,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,298,,0,0,,
+live_simple_204-116-12,Weather_1_GetWeather,city,G1 G2 G3,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,298,,0,0,-7.250609593465924,8.249964300630381
+live_multiple_765-170-3,Buses_3_FindBus,from_city,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,293,,0,0,,
+live_multiple_765-170-3,Buses_3_FindBus,from_city,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,0,0,1,0,0,0,1,0,0,1,1,1,1,correct,293,,0,0,8.124873314984143,8.500002666376531
+live_simple_206-116-14,Weather_1_GetWeather,city,G1 G2 G3,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,208,,0,0,,
+live_simple_206-116-14,Weather_1_GetWeather,city,G1 G2 G3,vanilla,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,208,,0,0,-7.375370554625988,5.125692143570632
+live_multiple_290-129-5,Services_4_FindProvider,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,183,,0,0,,
+live_multiple_290-129-5,Services_4_FindProvider,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,183,,0,0,9.417533874511719e-06,9.749393054749817
+live_multiple_521-150-9,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,201,,0,0,,
+live_multiple_521-150-9,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,201,,0,0,-4.749999042600393,8.12508265840006
+live_simple_195-116-3,Weather_1_GetWeather,city,G1 G2 G3,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,211,,0,0,,
+live_simple_195-116-3,Weather_1_GetWeather,city,G1 G2 G3,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,211,,0,0,-4.1249124854803085,7.500002398213837
+live_multiple_815-176-6,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,224,,0,0,,
+live_multiple_815-176-6,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,224,,0,0,-5.87532626837492,8.125020119623514
+live_multiple_799-175-5,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,242,,0,0,,
+live_multiple_799-175-5,Weather_1_GetWeather,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,242,,0,0,-5.624665577895939,7.4999998874845915
+live_multiple_868-182-5,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,228,,0,0,,
+live_multiple_868-182-5,Movies_1_FindMovies,location,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,228,,0,0,0.5874991118907928,9.500001203690772
+live_multiple_256-120-0,vex_api.VexApi.export_project_as_cyclone_dx1,uuid,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,303,,0,0,,
+live_multiple_256-120-0,vex_api.VexApi.export_project_as_cyclone_dx1,uuid,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,303,,0,0,-4.7499820571392775,7.749926159041934
+live_multiple_725-166-0,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,152,,0,0,,
+live_multiple_725-166-0,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,152,,0,0,-1.3750123083591461,7.249994680401869
+live_multiple_40-15-0,oven_preheat,duration,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,211,,0,0,,
+live_multiple_40-15-0,oven_preheat,duration,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,211,,0,0,-8.74999271822162,7.875095061841421
+live_multiple_772-171-5,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,212,,0,0,,
+live_multiple_772-171-5,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,212,,0,0,-2.0039079040288925,8.87494615316973
+live_multiple_615-159-8,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,245,,0,0,,
+live_multiple_615-159-8,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,245,,0,0,-7.24998941575177,7.875110968830995
+live_multiple_294-130-3,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,286,,0,0,,
+live_multiple_294-130-3,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,286,,0,0,0.3748753070831299,9.374998709987267
+live_multiple_289-129-4,Services_4_FindProvider,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,178,,0,0,,
+live_multiple_289-129-4,Services_4_FindProvider,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,178,,0,0,-5.377234039828181,9.499741102801636
+live_multiple_122-46-1,get_time_to_collision,ego_velocity,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,404,,0,0,,
+live_multiple_122-46-1,get_time_to_collision,ego_velocity,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,404,,0,0,-7.874935675179586,
+live_multiple_42-16-1,get_pods,namespace,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,132,,0,0,,
+live_multiple_42-16-1,get_pods,namespace,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,132,,0,0,-7.499994215206243,8.250042488158215
+live_multiple_43-16-2,get_services,namespace,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,171,,0,0,,
+live_multiple_43-16-2,get_services,namespace,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,171,,0,0,-4.7483767317608,8.750018267644919
+live_multiple_525-151-1,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,357,,0,0,,
+live_multiple_525-151-1,Events_3_FindEvents,city,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,357,,0,0,-2.2441621869802475,6.998593240510672
+live_multiple_768-171-1,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,183,,0,0,,
+live_multiple_768-171-1,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,183,,0,0,-6.374480864033103,9.375008830116712
+live_multiple_116-45-1,acl_api.add_mapping,resource_id,G1 G2 G3 G4 G5 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,269,,0,0,,
+live_multiple_116-45-1,acl_api.add_mapping,resource_id,G1 G2 G3 G4 G5 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,269,,0,0,-7.500046592205763,10.124979978776537
+live_multiple_719-165-6,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,249,,0,0,,
+live_multiple_719-165-6,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,vanilla,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,249,,0,0,-1.8582511395215988,9.374975819140673
+live_simple_59-28-0,get_movies,city,G1 G2 G3,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,147,,0,0,,
+live_simple_59-28-0,get_movies,city,G1 G2 G3,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,147,,0,0,-6.124986953102052,9.375010263102013
+live_multiple_896-185-6,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,277,,0,0,,
+live_multiple_896-185-6,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,277,,0,0,0.9388062953948975,9.1245848396793
+live_multiple_809-176-0,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,215,,0,0,,
+live_multiple_809-176-0,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,215,,0,0,-2.9999586641788483,8.000052191637224
+live_multiple_163-64-0,get_detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,224,,0,0,,
+live_multiple_163-64-0,get_detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,vanilla,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,224,multiple,0,0,-8.50000802509021,
+live_multiple_893-185-3,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,vanilla,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,288,,0,0,,
+live_multiple_893-185-3,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,vanilla,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,288,,0,0,-0.7488686442375183,9.124810665496625
+live_multiple_385-137-3,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,235,,0,0,,
+live_multiple_385-137-3,Services_1_FindProvider,city,G1 G2 G3 G7,vanilla,1,0,0,0,0,1,0,0,0,0,0,1,1,0,0,call,235,wrong_tool,0,0,-1.890666350722313,2.1261910796165466
+live_multiple_531-151-7,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,298,,0,0,,
+live_multiple_531-151-7,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,298,,0,0,-2.132777661085129,8.749950245721266
+live_multiple_46-18-1,inventory_management,product_id,G1 G2 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,362,,0,0,,
+live_multiple_46-18-1,inventory_management,product_id,G1 G2 G7,da-grpo,1,0,0,1,0,1,0,0,0,0,0,1,0,0,0,call,362,multiple,0,0,-3.1212812960147858,
+live_multiple_794-175-0,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,300,,0,0,,
+live_multiple_794-175-0,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,300,,0,0,-6.874879750888795,
+live_multiple_297-130-6,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,358,,0,0,,
+live_multiple_297-130-6,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,358,,0,0,-3.240515075623989,
+live_multiple_39-14-1,review_of_interviewer,interviewer_name,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,199,,0,0,,
+live_multiple_39-14-1,review_of_interviewer,interviewer_name,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,0,1,0,0,0,1,1,1,1,0,0,0,correct,199,,0,0,7.375000977888703,
+live_multiple_399-139-3,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,328,,0,0,,
+live_multiple_399-139-3,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,328,,0,0,-4.373097874224186,7.625087185529992
+live_simple_99-59-0,connectBluetooth,device_name,G1 G2 G3 G4 G5,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,264,,0,0,,
+live_simple_99-59-0,connectBluetooth,device_name,G1 G2 G3 G4 G5,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,264,,0,0,-6.374880368122831,
+live_simple_203-116-11,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,286,,0,0,,
+live_simple_203-116-11,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,286,,0,0,-7.749988966854289,7.999988407216733
+live_multiple_223-97-0,list_directory_contents,dir_path,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,208,,0,0,,
+live_multiple_223-97-0,list_directory_contents,dir_path,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,208,,0,0,-8.81253817351535,6.749485929263756
+live_multiple_265-127-0,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,289,,0,0,,
+live_multiple_265-127-0,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,289,,0,0,-6.500044942367822,
+live_multiple_677-163-2,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,337,,0,0,,
+live_multiple_677-163-2,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,337,,0,0,-4.999112339690328,5.500000254251063
+live_multiple_36-12-0,todo_add,content,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,138,,0,0,,
+live_multiple_36-12-0,todo_add,content,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,138,,0,0,-9.812538688420318,8.375001594424248
+live_simple_201-116-9,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,292,,0,0,,
+live_simple_201-116-9,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,292,,0,0,2.7328062281012535,
+live_multiple_166-66-0,get_adriel_profile,user_id,G1 G2 G3 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,253,,0,0,,
+live_multiple_166-66-0,get_adriel_profile,user_id,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,253,,0,0,-7.999993636738509,8.8749978775013
+live_multiple_454-145-5,Travel_1_FindAttractions,location,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,342,,0,0,,
+live_multiple_454-145-5,Travel_1_FindAttractions,location,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,342,,0,0,-6.375442219432443,
+live_simple_18-3-14,get_current_weather,location,G1 G2 G3,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,284,,0,0,,
+live_simple_18-3-14,get_current_weather,location,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,284,,0,0,-6.750456091715023,
+live_multiple_469-145-20,Travel_1_FindAttractions,location,G1 G2 G3 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,405,,0,0,,
+live_multiple_469-145-20,Travel_1_FindAttractions,location,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,405,,0,0,-5.499663072638214,8.875005040608812
+live_simple_74-36-2,detect_beats_and_filter,confidence_window_size,G1 G2 G3 G4 G5 G6,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,224,,0,0,,
+live_simple_74-36-2,detect_beats_and_filter,confidence_window_size,G1 G2 G3 G4 G5 G6,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,224,,0,0,-8.874946095049381,10.125090821646154
+live_multiple_537-151-13,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,166,,0,0,,
+live_multiple_537-151-13,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,166,,0,0,-3.1249602138996124,10.374987704562955
+live_multiple_994-225-0,EventSettingsApi.restore_mobile_app_alert_config,id,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,322,,0,0,,
+live_multiple_994-225-0,EventSettingsApi.restore_mobile_app_alert_config,id,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,322,,0,0,-7.375065190135501,8.999993484641891
+live_multiple_1009-238-0,get_website_geo_mapping_rules,websiteId,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,303,,0,0,,
+live_multiple_1009-238-0,get_website_geo_mapping_rules,websiteId,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,303,,0,0,-10.500005860900274,
+live_multiple_937-193-0,acl_api.AclApi.retrieve_projects,uuid,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,285,,0,0,,
+live_multiple_937-193-0,acl_api.AclApi.retrieve_projects,uuid,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,285,,0,0,-6.874709054362029,
+live_multiple_395-138-3,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,198,,0,0,,
+live_multiple_395-138-3,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,198,,0,0,-2.8749364130198956,
+live_multiple_422-141-11,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,237,,0,0,,
+live_multiple_422-141-11,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,237,,0,0,-2.8748883306980133,7.625005865469575
+live_multiple_386-137-4,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,300,,0,0,,
+live_multiple_386-137-4,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,300,,0,0,-3.2567823715507984,
+live_multiple_917-191-5,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,153,,0,0,,
+live_multiple_917-191-5,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,153,,0,0,-8.625026878667995,
+live_multiple_683-163-8,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,387,,0,0,,
+live_multiple_683-163-8,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,387,,0,0,-6.001684106886387,4.501238025724888
+live_multiple_573-155-13,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,374,,0,0,,
+live_multiple_573-155-13,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,374,,0,0,-6.376410865224898,
+live_multiple_786-174-0,Homes_2_ScheduleVisit,property_name,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,278,,0,0,,
+live_multiple_786-174-0,Homes_2_ScheduleVisit,property_name,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,278,,0,0,-3.632414761930704,
+live_simple_200-116-8,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,312,,0,0,,
+live_simple_200-116-8,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,312,,0,0,-7.125005160924047,8.374919382767985
+live_multiple_890-185-0,Payment_1_RequestPayment,amount,G1 G2 G3 G6 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,216,,0,0,,
+live_multiple_890-185-0,Payment_1_RequestPayment,amount,G1 G2 G3 G6 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,216,,0,0,-4.636636778712273,10.125037710386096
+live_multiple_530-151-6,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,409,,0,0,,
+live_multiple_530-151-6,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,409,,0,0,-2.752470761537552,
+live_multiple_104-43-2,open_project,path,G1 G2 G3 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,516,,0,0,,
+live_multiple_104-43-2,open_project,path,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,516,,0,0,-1.3991212993860245,
+live_multiple_299-130-8,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,331,,0,0,,
+live_multiple_299-130-8,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,331,,0,0,-2.2494299709796906,
+live_multiple_897-185-7,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,316,,0,0,,
+live_multiple_897-185-7,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,da-grpo,1,0,0,0,1,0,0,0,1,1,1,1,0,0,0,correct,316,,0,0,2.9936081245541573,
+live_multiple_60-22-7,inventory_management,product_id,G1 G2 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,219,,0,0,,
+live_multiple_60-22-7,inventory_management,product_id,G1 G2 G7,da-grpo,1,0,0,1,0,1,0,0,0,0,0,1,1,0,0,call,219,wrong_tool,0,0,-5.87545252405107,2.249972216784954
+live_simple_77-38-0,weather.get,city,G1 G2 G3 G6,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,305,,0,0,,
+live_simple_77-38-0,weather.get,city,G1 G2 G3 G6,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,305,,0,0,-5.622772031463683,6.8750006458722055
+live_multiple_577-156-3,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,284,,0,0,,
+live_multiple_577-156-3,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,284,,0,0,-4.74937280267477,
+live_simple_91-52-0,fetchPerson,id,G1 G2 G3,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,154,,0,0,,
+live_simple_91-52-0,fetchPerson,id,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,154,,0,0,-7.499944579787552,
+live_multiple_762-170-0,Buses_3_FindBus,from_city,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,546,,0,0,,
+live_multiple_762-170-0,Buses_3_FindBus,from_city,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,546,,0,0,-2.02000729739666,
+live_simple_116-72-0,sum_numbers,numbers_list,G1 G2 G3 G4 G5,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,148,,0,0,,
+live_simple_116-72-0,sum_numbers,numbers_list,G1 G2 G3 G4 G5,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,148,,0,0,-7.875050608534366,
+live_multiple_874-182-11,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,334,,0,0,,
+live_multiple_874-182-11,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,334,,0,0,-7.624537162017077,9.125013487384422
+live_multiple_412-141-1,Movies_1_BuyMovieTickets,location,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,523,,0,0,,
+live_multiple_412-141-1,Movies_1_BuyMovieTickets,location,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,523,multiple,0,0,-1.973759025335312,
+live_multiple_1014-243-0,get_identity_provider_patch,tenant_id,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,279,,0,0,,
+live_multiple_1014-243-0,get_identity_provider_patch,tenant_id,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,279,,0,0,-7.875028760172427,
+live_multiple_604-158-10,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,242,,0,0,,
+live_multiple_604-158-10,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,242,,0,0,-2.1250133216381073,9.500014788121916
+live_multiple_222-96-0,uber.ride,time,G1 G2 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,286,,0,0,,
+live_multiple_222-96-0,uber.ride,time,G1 G2 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,286,,0,0,-4.744988366961479,4.998082987964153
+live_multiple_540-152-2,Homes_2_FindHomeByArea,number_of_beds,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,510,,0,0,,
+live_multiple_540-152-2,Homes_2_FindHomeByArea,number_of_beds,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,510,,0,0,-0.7462376654148102,4.380545474588871
+live_multiple_518-150-6,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,187,,0,0,,
+live_multiple_518-150-6,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,187,,0,0,-4.875905906781554,8.250029367307434
+live_multiple_164-65-0,get_detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,272,,0,0,,
+live_multiple_164-65-0,get_detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,0,0,0,0,0,0,0,1,1,1,0,incorrect,272,,0,0,-8.749935405445285,7.624993277422618
+live_multiple_413-141-2,Movies_1_BuyMovieTickets,movie_name,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,397,,0,0,,
+live_multiple_413-141-2,Movies_1_BuyMovieTickets,movie_name,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,397,multiple,0,0,-0.7107959985733032,
+live_multiple_993-224-0,get_apdex_report,to,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,774,,0,0,,
+live_multiple_993-224-0,get_apdex_report,to,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,774,,0,0,-8.37501847819658,7.001905913464725
+live_simple_199-116-7,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,297,,0,0,,
+live_simple_199-116-7,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,297,,0,0,-7.499763040337712,
+live_multiple_777-172-2,RentalCars_3_GetCarsAvailable,end_date,G1 G2 G3 G6 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,734,,0,0,,
+live_multiple_777-172-2,RentalCars_3_GetCarsAvailable,end_date,G1 G2 G3 G6 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,734,,0,0,-3.8813039995729923,
+live_multiple_675-163-0,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,332,,0,0,,
+live_multiple_675-163-0,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,332,,0,0,-6.74979303102009,7.875054680655012
+live_multiple_308-131-7,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,223,,1,0,,
+live_multiple_308-131-7,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,invalid,223,,1,0,-6.375092782545835,
+live_multiple_215-91-9,experiences_and_education,person_id,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,289,,0,0,,
+live_multiple_215-91-9,experiences_and_education,person_id,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,289,,0,0,-8.000092867237981,6.750140329939313
+live_simple_255-136-1,user.mandates,user_id,G1 G2 G3,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,264,,0,0,,
+live_simple_255-136-1,user.mandates,user_id,G1 G2 G3,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,264,,0,0,-8.874929499230348,9.124992037526681
+live_multiple_562-155-2,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,280,,0,0,,
+live_multiple_562-155-2,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,280,,0,0,-6.99971470516175,
+live_multiple_800-175-6,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,329,,0,0,,
+live_multiple_800-175-6,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,329,,0,0,-2.265997067093849,
+live_multiple_497-148-7,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,422,,0,0,,
+live_multiple_497-148-7,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,422,,0,0,-1.3072491884231567,
+live_simple_95-56-0,process_data,categories,G1 G2 G3 G4 G5 G6,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,385,,0,1,,
+live_simple_95-56-0,process_data,categories,G1 G2 G3 G4 G5 G6,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,385,,0,0,-1.1763374507427216,6.124464649707079
+live_multiple_37-13-0,todo_delete,content,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,194,,0,0,,
+live_multiple_37-13-0,todo_delete,content,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,194,,0,0,-6.750038862694055,
+live_multiple_267-127-2,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,377,,0,0,,
+live_multiple_267-127-2,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,377,,0,0,-6.24977358058095,
+live_multiple_388-137-6,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,237,,0,0,,
+live_multiple_388-137-6,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,237,,0,0,-4.122889073565602,
+live_multiple_307-131-6,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,229,,0,0,,
+live_multiple_307-131-6,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,229,,0,0,-2.236499100923538,9.124986430819263
+live_multiple_47-18-2,order_status_check,order_id,G1 G2 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,258,,0,0,,
+live_multiple_47-18-2,order_status_check,order_id,G1 G2 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,258,,0,0,-8.874900005641393,
+live_multiple_509-149-6,Flights_4_SearchOnewayFlight,origin_airport,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,411,,0,0,,
+live_multiple_509-149-6,Flights_4_SearchOnewayFlight,origin_airport,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,411,,0,0,-0.24386852979660034,
+live_simple_127-82-1,telemetry.flowrules.interfaceInfo.get,podId,G1 G2 G3 G4 G5 G6,da-grpo,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,call,404,,0,0,,
+live_simple_127-82-1,telemetry.flowrules.interfaceInfo.get,podId,G1 G2 G3 G4 G5 G6,da-grpo,1,1,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,404,,0,0,-1.6266912817955017,7.499993382953107
+live_multiple_168-68-0,get_adriel_profile,user_id,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,265,,0,0,,
+live_multiple_168-68-0,get_adriel_profile,user_id,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,265,,0,0,-6.625241368543357,7.875003234366886
+live_multiple_1030-258-0,get_website_geo_mapping_rules,websiteId,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,448,,0,0,,
+live_multiple_1030-258-0,get_website_geo_mapping_rules,websiteId,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,448,,0,0,,
+live_multiple_226-100-0,AclApi.add_mapping,permissions,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,call,367,,0,0,,
+live_multiple_226-100-0,AclApi.add_mapping,permissions,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,call,367,wrong_tool,0,0,,
+live_multiple_468-145-19,Travel_1_FindAttractions,location,G1 G2 G3 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,306,,0,0,,
+live_multiple_468-145-19,Travel_1_FindAttractions,location,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,306,,0,0,-5.75111598521471,8.999998949759174
+live_multiple_35-11-1,get_tesco_locations,location,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,285,,0,0,,
+live_multiple_35-11-1,get_tesco_locations,location,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,285,,0,0,-3.6253755651414394,
+live_multiple_797-175-3,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,312,,0,0,,
+live_multiple_797-175-3,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,312,,0,0,-2.384953260421753,
+live_multiple_796-175-2,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,255,,0,0,,
+live_multiple_796-175-2,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,1,1,1,1,0,0,0,correct,255,,0,0,4.623562576249242,
+live_multiple_811-176-2,Alarm_1_GetAlarms,user_id,G1 G2 G3 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,329,,0,0,,
+live_multiple_811-176-2,Alarm_1_GetAlarms,user_id,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,329,,0,0,-10.374999412437319,
+live_simple_61-29-1,todo,content,G1 G2 G3 G6,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,134,,0,0,,
+live_simple_61-29-1,todo,content,G1 G2 G3 G6,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,134,,0,0,-6.749936284730211,8.246831558644772
+live_multiple_1017-246-0,events_api.EventsApi.get_event,eventId,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,150,,0,0,,
+live_multiple_1017-246-0,events_api.EventsApi.get_event,eventId,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,150,,0,0,-8.375029010116123,9.75000489422382
+live_multiple_505-149-2,Flights_4_SearchOnewayFlight,origin_airport,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,513,,0,0,,
+live_multiple_505-149-2,Flights_4_SearchOnewayFlight,origin_airport,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,513,,0,0,0.8756583333015442,
+live_multiple_228-102-0,analysis_api.AnalysisApi.retrieve_analysis,vulnerability,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,396,,0,0,,
+live_multiple_228-102-0,analysis_api.AnalysisApi.retrieve_analysis,vulnerability,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,0,0,1,0,0,0,1,1,1,1,1,1,1,correct,396,,0,0,3.375042784959078,5.875280946493149
+live_multiple_620-160-0,Payment_1_RequestPayment,amount,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,297,,0,0,,
+live_multiple_620-160-0,Payment_1_RequestPayment,amount,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,297,,0,0,0.5000367164611816,
+live_multiple_857-180-5,Buses_3_FindBus,departure_date,G1 G2 G3 G6 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,392,,0,0,,
+live_multiple_857-180-5,Buses_3_FindBus,departure_date,G1 G2 G3 G6 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,392,,0,0,-3.7477234564721584,8.124997696839273
+live_multiple_394-138-2,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,224,,0,0,,
+live_multiple_394-138-2,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,1,0,1,0,0,0,0,0,1,0,0,0,call,224,multiple,0,0,-0.12496316432952881,
+live_simple_57-26-1,todo_manager.handle_action,content,G1 G2 G3 G6,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,163,,0,0,,
+live_simple_57-26-1,todo_manager.handle_action,content,G1 G2 G3 G6,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,163,,0,0,-6.875255658989772,6.125022009015083
+live_multiple_406-140-2,RideSharing_2_GetRide,destination,G1 G2 G3 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,292,,0,0,,
+live_multiple_406-140-2,RideSharing_2_GetRide,destination,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,292,,0,0,-4.749965891242027,8.99999131837103
+live_multiple_203-90-5,detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,372,,0,2,,
+live_multiple_203-90-5,detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,call,372,multiple,0,2,-6.375089316163212,
+live_simple_244-126-2,set_volume,volume,G1 G2 G3 G4 G5,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,131,,0,0,,
+live_simple_244-126-2,set_volume,volume,G1 G2 G3 G4 G5,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,131,,0,0,-6.37480549281463,6.749994528479874
+live_multiple_52-21-1,inventory_management,product_id,G1 G2 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,169,,0,0,,
+live_multiple_52-21-1,inventory_management,product_id,G1 G2 G7,da-grpo,1,0,1,1,0,0,0,0,0,0,0,1,1,1,0,incorrect,169,,0,0,-3.8820571675896645,5.000045468565077
+live_multiple_810-176-1,Alarm_1_GetAlarms,user_id,G1 G2 G3 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,241,,0,0,,
+live_multiple_810-176-1,Alarm_1_GetAlarms,user_id,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,241,,0,0,-8.624983528803568,8.375001005304512
+live_simple_194-116-2,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,283,,0,0,,
+live_simple_194-116-2,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,283,,0,0,-5.62430696003139,
+live_multiple_303-131-2,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,396,,0,0,,
+live_multiple_303-131-2,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,396,,0,0,-7.874275895068422,
+live_multiple_178-75-0,HNA_NEWS.search,keyword,G1 G2 G3 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,220,,0,0,,
+live_multiple_178-75-0,HNA_NEWS.search,keyword,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,220,,0,0,-4.626769036054611,5.124989223666489
+live_multiple_813-176-4,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,339,,0,0,,
+live_multiple_813-176-4,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,339,,0,0,-5.625186949968338,8.624976589839207
+live_simple_16-3-12,get_current_weather,location,G1 G2 G3,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,265,,0,0,,
+live_simple_16-3-12,get_current_weather,location,G1 G2 G3,da-grpo,1,0,0,0,1,0,0,0,1,0,1,1,0,0,0,correct,265,,0,0,2.993708338588476,
+live_multiple_2-1-0,uber.ride,loc,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,443,,0,0,,
+live_multiple_2-1-0,uber.ride,loc,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,443,,0,0,-7.6249057879904285,
+live_multiple_801-175-7,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,175,,0,0,,
+live_multiple_801-175-7,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,175,,0,0,-7.374669284326956,5.999646960059181
+live_multiple_597-158-3,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,243,,0,0,,
+live_multiple_597-158-3,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,243,,0,0,-5.998401444405317,9.750007635513612
+live_multiple_1021-250-0,restore_mobile_app_alert_config,id,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,216,,0,0,,
+live_multiple_1021-250-0,restore_mobile_app_alert_config,id,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,216,,0,0,-9.750041052524466,8.875000514672138
+live_multiple_200-90-2,adriel_list_projects,user_id,G1 G2 G3 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,245,,0,0,,
+live_multiple_200-90-2,adriel_list_projects,user_id,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,245,,0,0,-4.875213818624616,8.374973854341079
+live_simple_73-36-1,detect_beats_and_filter,confidence_window_size,G1 G2 G3 G4 G5 G6,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,213,,0,0,,
+live_simple_73-36-1,detect_beats_and_filter,confidence_window_size,G1 G2 G3 G4 G5 G6,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,213,,0,0,-8.374988257768564,9.749999820720404
+live_simple_84-45-0,get_coordinates_from_city,city_name,G1 G2 G3 G4 G5,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,155,,0,0,,
+live_simple_84-45-0,get_coordinates_from_city,city_name,G1 G2 G3 G4 G5,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,155,,0,0,-9.250054190255469,
+live_multiple_407-140-3,RideSharing_2_GetRide,destination,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,273,,0,0,,
+live_multiple_407-140-3,RideSharing_2_GetRide,destination,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,273,,0,0,-0.42404884099960327,
+live_multiple_463-145-14,Travel_1_FindAttractions,location,G1 G2 G3 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,324,,0,0,,
+live_multiple_463-145-14,Travel_1_FindAttractions,location,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,324,,0,0,-5.750025128014386,
+live_multiple_179-75-1,HNA_NEWS.search,keyword,G1 G2 G3 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,308,,0,0,,
+live_multiple_179-75-1,HNA_NEWS.search,keyword,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,308,,0,0,-8.374976940918714,
+live_multiple_936-192-1,set_alarm,alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,386,,0,0,,
+live_multiple_936-192-1,set_alarm,alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,386,,0,0,-7.124987089307979,
+live_simple_193-116-1,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,297,,0,0,,
+live_simple_193-116-1,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,297,,0,0,-7.750184760428965,
+live_multiple_804-175-10,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,233,,0,0,,
+live_multiple_804-175-10,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,233,,0,0,-4.374821297824383,
+live_multiple_774-171-7,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,267,,0,0,,
+live_multiple_774-171-7,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,267,,0,0,-2.3629440888762474,
+live_multiple_680-163-5,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,338,,0,0,,
+live_multiple_680-163-5,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,338,,0,0,-6.375068346969783,7.74994235887425
+live_multiple_575-156-1,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,171,,0,0,,
+live_multiple_575-156-1,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,171,,0,0,-7.250167264021002,
+live_simple_31-8-1,aws.lexv2_models.list_exports,botId,G1 G2 G3 G4 G5 G6,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,340,,0,0,,
+live_simple_31-8-1,aws.lexv2_models.list_exports,botId,G1 G2 G3 G4 G5 G6,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,340,,0,0,-6.750943227671087,8.624920002708677
+live_multiple_527-151-3,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,328,,0,0,,
+live_multiple_527-151-3,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,328,,0,0,-4.9999316446483135,6.8747711724136025
+live_multiple_384-137-2,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,192,,0,0,,
+live_multiple_384-137-2,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,192,,0,0,-6.1242371229454875,
+live_multiple_175-72-1,get_adriel_list_projects,user_id,G1 G2 G3 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,271,,0,0,,
+live_multiple_175-72-1,get_adriel_list_projects,user_id,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,271,,0,0,-7.125002641463652,3.2452112920582294
+live_multiple_717-165-4,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,328,,0,0,,
+live_multiple_717-165-4,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,328,,0,0,-3.638117976486683,
+live_simple_86-47-0,sort_array,array,G1 G2 G3 G4 G5,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,181,,0,1,,
+live_simple_86-47-0,sort_array,array,G1 G2 G3 G4 G5,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,181,,0,0,-9.499979219574016,9.874998708633939
+live_multiple_572-155-12,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,389,,0,0,,
+live_multiple_572-155-12,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,389,,0,0,-1.4011728167533875,
+live_multiple_236-106-2,set_point,point_name,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,203,,0,0,,
+live_multiple_236-106-2,set_point,point_name,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,203,,0,0,-2.365421913564205,4.878451621159911
+live_multiple_898-185-8,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,294,,0,0,,
+live_multiple_898-185-8,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,0,0,1,0,0,0,1,1,1,1,0,0,0,correct,294,,0,0,4.121725739911199,
+live_simple_39-16-0,fetch_weather_data,longitude,G1 G2 G3 G6,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,474,,0,0,,
+live_simple_39-16-0,fetch_weather_data,longitude,G1 G2 G3 G6,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,474,,0,0,-6.249405708629638,
+live_multiple_393-138-1,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,247,,0,0,,
+live_multiple_393-138-1,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,247,,0,0,-0.750351756811142,
+live_multiple_740-168-2,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,318,,0,0,,
+live_multiple_740-168-2,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,318,,0,0,-0.6235567927360535,5.624996164813638
+live_simple_4-3-0,get_current_weather,location,G1 G2 G3,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,253,,0,0,,
+live_simple_4-3-0,get_current_weather,location,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,253,,0,0,-7.375290407799184,
+live_multiple_729-167-0,Homes_2_FindHomeByArea,number_of_baths,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,call,385,,0,0,,
+live_multiple_729-167-0,Homes_2_FindHomeByArea,number_of_baths,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,1,0,0,0,1,0,0,0,0,0,1,1,0,0,call,385,routed_keep,0,0,-3.624189540743828,0.018469691276550293
+live_multiple_872-182-9,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,367,,0,0,,
+live_multiple_872-182-9,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,367,,0,0,-5.498205645009875,
+live_multiple_901-185-11,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,328,,0,0,,
+live_multiple_901-185-11,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,328,,0,0,-0.6195276379585266,
+live_multiple_99-42-3,connect_to_server,nickname,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,151,,0,0,,
+live_multiple_99-42-3,connect_to_server,nickname,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,151,wrong_tool,0,0,-4.99907898157835,
+live_multiple_165-65-1,get_adriel_list_projects,user_id,G1 G2 G3 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,447,,0,0,,
+live_multiple_165-65-1,get_adriel_list_projects,user_id,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,447,,0,0,-6.500584222842008,5.749564361292869
+live_simple_252-134-0,flight.status.check,ticket_number,G1 G2 G3 G4 G5 G6,da-grpo,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,275,,1,0,,
+live_simple_252-134-0,flight.status.check,ticket_number,G1 G2 G3 G4 G5 G6,da-grpo,1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,invalid,275,,1,0,6.750981834717095,
+live_multiple_1008-237-0,ApplicationAnalyzeApi.get_trace_download,id,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,230,,0,0,,
+live_multiple_1008-237-0,ApplicationAnalyzeApi.get_trace_download,id,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,230,,0,0,-5.750371878966689,
+live_multiple_601-158-7,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,326,,0,0,,
+live_multiple_601-158-7,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,326,,0,0,-3.500175319612026,8.750009925017366
+live_multiple_618-159-11,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,381,,0,0,,
+live_multiple_618-159-11,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,381,,0,0,-3.256637565791607,
+live_simple_248-130-0,acl_api.AclApi.retrieve_projects,uuid,G1 G2 G3,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,313,,0,0,,
+live_simple_248-130-0,acl_api.AclApi.retrieve_projects,uuid,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,313,,0,0,-4.499912329018116,
+live_simple_30-8-0,aws.lexv2_models.list_exports,botId,G1 G2 G3 G4 G5 G6,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,248,,0,0,,
+live_simple_30-8-0,aws.lexv2_models.list_exports,botId,G1 G2 G3 G4 G5 G6,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,248,,0,0,-3.0024937242269516,9.12500812637154
+live_multiple_902-185-12,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,338,,0,0,,
+live_multiple_902-185-12,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,338,,0,0,-2.5015142634510994,
+live_multiple_769-171-2,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,238,,0,0,,
+live_multiple_769-171-2,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,238,,0,0,-0.5447592437267303,
+live_multiple_526-151-2,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,301,,0,0,,
+live_multiple_526-151-2,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,301,,0,0,-7.2499050663318485,7.124636162305251
+live_multiple_925-191-13,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,126,,0,1,,
+live_multiple_925-191-13,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,126,,0,0,-8.999878236325458,9.749992738274159
+live_multiple_954-202-0,flight.status.check,ticket_number,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,256,,0,0,,
+live_multiple_954-202-0,flight.status.check,ticket_number,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,256,,0,0,-8.875003480177838,
+live_multiple_301-131-0,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,invalid,239,,1,0,,
+live_multiple_301-131-0,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,invalid,239,,1,0,0.46973225474357605,
+live_multiple_185-80-0,get_activity_by_participants,participant_count,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,219,,0,0,,
+live_multiple_185-80-0,get_activity_by_participants,participant_count,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,219,,0,0,-7.248666590079665,7.625005893816706
+live_multiple_990-221-0,releases_api.ReleasesApi.delete_release,releaseId,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,162,,0,0,,
+live_multiple_990-221-0,releases_api.ReleasesApi.delete_release,releaseId,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,162,,0,0,-4.626553948037326,9.74996093250229
+live_multiple_191-85-0,sort_list,elements,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,278,,0,1,,
+live_multiple_191-85-0,sort_list,elements,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,278,,0,0,-8.124968890566379,5.875320187071338
+live_multiple_957-203-1,user.mandates,name,G1 G2 G3 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,350,,0,0,,
+live_multiple_957-203-1,user.mandates,name,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,350,,0,0,-3.5000672340393066,
+live_multiple_472-145-23,Travel_1_FindAttractions,location,G1 G2 G3 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,214,,0,0,,
+live_multiple_472-145-23,Travel_1_FindAttractions,location,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,214,,0,0,-5.374323303811252,
+live_multiple_602-158-8,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,322,,0,0,,
+live_multiple_602-158-8,Hotels_4_SearchHotel,location,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,322,,0,0,-6.747243616729975,
+live_multiple_764-170-2,Buses_3_FindBus,from_city,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,485,,0,0,,
+live_multiple_764-170-2,Buses_3_FindBus,from_city,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,485,,0,0,-1.127220094203949,
+live_multiple_770-171-3,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,386,,0,0,,
+live_multiple_770-171-3,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,386,,0,0,-3.1177565157413483,
+live_multiple_739-168-1,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,304,,0,0,,
+live_multiple_739-168-1,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,304,,0,0,-0.9111577570438385,6.124521776102483
+live_multiple_273-127-8,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,318,,0,0,,
+live_multiple_273-127-8,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,318,,0,0,-6.124981248751283,
+live_multiple_65-26-1,get_current_weather,location,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,252,,0,0,,
+live_multiple_65-26-1,get_current_weather,location,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,252,,0,0,-10.750001924810931,10.374994160920323
+live_multiple_807-175-13,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,291,,0,0,,
+live_multiple_807-175-13,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,291,,0,0,-5.750054453499615,
+live_multiple_485-147-0,Trains_1_FindTrains,_from,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,410,,0,0,,
+live_multiple_485-147-0,Trains_1_FindTrains,_from,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,410,,0,0,-2.882926180958748,
+live_multiple_404-140-0,RideSharing_2_GetRide,destination,G1 G2 G3 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,331,,0,0,,
+live_multiple_404-140-0,RideSharing_2_GetRide,destination,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,331,,0,0,-7.625033228192478,9.124970459524775
+live_simple_191-115-1,raptor.mpn.specs,identifier,G1 G2 G3,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,258,,0,0,,
+live_simple_191-115-1,raptor.mpn.specs,identifier,G1 G2 G3,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,258,,0,0,-0.18165665864944458,
+live_multiple_968-210-0,uber.ride,time,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,254,,0,0,,
+live_multiple_968-210-0,uber.ride,time,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,254,,0,0,-4.256596885621548,4.7510214522480965
+live_multiple_56-22-3,inventory_management,product_id,G1 G2 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,329,,0,0,,
+live_multiple_56-22-3,inventory_management,product_id,G1 G2 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,329,,0,0,-7.3749995534308255,
+live_multiple_411-141-0,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,253,,0,0,,
+live_multiple_411-141-0,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,253,,0,0,-1.1880779266357422,7.125002174521796
+live_simple_68-32-0,sum,a,G1 G2 G3 G6,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,343,,0,0,,
+live_simple_68-32-0,sum,a,G1 G2 G3 G6,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,343,,0,0,-7.500111721456051,
+live_multiple_724-165-11,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,415,,0,0,,
+live_multiple_724-165-11,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,415,,0,0,-0.42480090260505676,
+live_multiple_382-137-0,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,255,,0,0,,
+live_multiple_382-137-0,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,255,,0,0,-6.750333389965817,6.1249863433185965
+live_multiple_849-179-3,Restaurants_2_FindRestaurants,location,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,575,,0,0,,
+live_multiple_849-179-3,Restaurants_2_FindRestaurants,location,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,575,,0,0,-2.258268654346466,
+live_multiple_546-152-8,Homes_2_FindHomeByArea,number_of_baths,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,405,,0,0,,
+live_multiple_546-152-8,Homes_2_FindHomeByArea,number_of_baths,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,405,,0,0,-6.750302955973893,3.2375023812055588
+live_multiple_812-176-3,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,276,,0,0,,
+live_multiple_812-176-3,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,276,,0,0,-7.8749965243041515,
+live_multiple_300-130-9,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,416,,0,0,,
+live_multiple_300-130-9,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,416,,0,0,0.1249961256980896,
+live_multiple_713-165-0,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,340,,0,0,,
+live_multiple_713-165-0,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,340,,0,0,-1.9994970858097076,
+live_multiple_221-95-0,segment,img_path,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,286,,0,0,,
+live_multiple_221-95-0,segment,img_path,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,286,,0,0,-9.499932153208647,
+live_simple_17-3-13,get_current_weather,location,G1 G2 G3,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,291,,0,0,,
+live_simple_17-3-13,get_current_weather,location,G1 G2 G3,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,291,,0,0,-4.626136418431997,
+live_multiple_773-171-6,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,220,,0,0,,
+live_multiple_773-171-6,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,220,,0,0,0.9264292120933533,
+live_multiple_98-42-2,open_project,path,G1 G2 G3 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,238,,0,0,,
+live_multiple_98-42-2,open_project,path,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,238,,0,0,-3.8723309375345707,8.249999951047357
+live_multiple_798-175-4,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,394,,0,0,,
+live_multiple_798-175-4,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,394,,0,0,-6.87485392158851,
+live_multiple_378-135-2,Services_4_FindProvider,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,250,,0,0,,
+live_multiple_378-135-2,Services_4_FindProvider,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,250,,0,0,0.6248403787612915,
+live_multiple_806-175-12,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,223,,0,0,,
+live_multiple_806-175-12,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,223,,0,0,-6.3740869257599115,5.624512070324272
+live_multiple_272-127-7,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,212,,0,0,,
+live_multiple_272-127-7,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,212,,0,0,-6.500288765877485,
+live_multiple_423-141-12,Movies_1_BuyMovieTickets,location,G1 G2 G3 G6 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,756,,0,0,,
+live_multiple_423-141-12,Movies_1_BuyMovieTickets,location,G1 G2 G3 G6 G7,da-grpo,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,756,multiple,0,0,,
+live_multiple_451-145-2,Flights_4_SearchRoundtripFlights,destination_airport,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,582,,0,0,,
+live_multiple_451-145-2,Flights_4_SearchRoundtripFlights,destination_airport,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,582,,0,0,-2.498103976249695,6.246807273477316
+live_multiple_214-91-8,experiences_and_education,person_id,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,353,,0,0,,
+live_multiple_214-91-8,experiences_and_education,person_id,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,0,1,0,0,0,0,0,1,1,0,0,call,353,routed_keep,0,0,-9.000004633737262,1.708813026547432
+live_multiple_445-144-5,Services_4_FindProvider,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,352,,0,0,,
+live_multiple_445-144-5,Services_4_FindProvider,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,352,,0,0,0.18857240676879883,
+live_multiple_795-175-1,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,321,,0,0,,
+live_multiple_795-175-1,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,321,,0,0,-7.8750546970404685,
+live_multiple_542-152-4,Homes_2_FindHomeByArea,number_of_beds,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,406,,0,0,,
+live_multiple_542-152-4,Homes_2_FindHomeByArea,number_of_beds,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,406,,0,0,-4.008310206234455,4.749587435275316
+live_simple_1-1-0,github_star,repos,G1 G2 G3 G4 G5,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,299,,0,0,,
+live_simple_1-1-0,github_star,repos,G1 G2 G3 G4 G5,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,299,,0,0,-6.499782862141728,
+live_multiple_1005-234-0,host_agent_api.HostAgentApi.get_agent_snapshot,id,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,401,,0,0,,
+live_multiple_1005-234-0,host_agent_api.HostAgentApi.get_agent_snapshot,id,G1 G2 G3 G7,da-grpo,1,0,1,1,0,0,0,0,0,0,0,1,1,1,0,incorrect,401,,0,0,-3.3731947019696236,6.250457607675344
+live_multiple_161-63-0,get_detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,251,,0,0,,
+live_multiple_161-63-0,get_detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,0,0,0,0,0,0,0,1,1,1,0,incorrect,251,,0,0,-7.625040403334424,7.12496371625457
+live_simple_119-75-0,GetPrimeMinisters,countries,G1 G2 G3 G4 G5,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,178,,0,0,,
+live_simple_119-75-0,GetPrimeMinisters,countries,G1 G2 G3 G4 G5,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,178,,0,0,-9.999975270824507,
+live_multiple_932-191-20,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,172,,0,0,,
+live_multiple_932-191-20,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,172,wrong_tool,0,0,-5.499911183491349,
+live_multiple_389-137-7,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,272,,0,0,,
+live_multiple_389-137-7,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,272,,0,0,-7.625189660815522,
+live_multiple_293-130-2,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,408,,0,0,,
+live_multiple_293-130-2,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,408,,0,0,0.49990329146385193,
+live_multiple_802-175-8,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,287,,0,0,,
+live_multiple_802-175-8,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,287,,0,0,-7.499937654240057,8.250032465846743
+live_multiple_969-210-1,uber.eat.order,restaurant,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,332,,0,0,,
+live_multiple_969-210-1,uber.eat.order,restaurant,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,332,,0,0,-3.501389656215906,
+live_multiple_97-42-1,connect_to_server,nickname,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,194,,0,0,,
+live_multiple_97-42-1,connect_to_server,nickname,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,194,wrong_tool,0,0,-4.501506666652858,
+live_multiple_816-176-7,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,301,,0,0,,
+live_multiple_816-176-7,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,301,,0,0,-8.500115800648928,8.875003428489435
+live_multiple_253-117-0,badge_api.BadgeApi.get_project_vulnerabilities_badge,name,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,388,,0,0,,
+live_multiple_253-117-0,badge_api.BadgeApi.get_project_vulnerabilities_badge,name,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,388,,0,0,-3.8709451891481876,
+live_multiple_744-168-6,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,367,,0,0,,
+live_multiple_744-168-6,Payment_1_MakePayment,receiver,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,367,,0,0,-2.7647667825222015,7.249573190463707
+live_multiple_439-143-0,Trains_1_FindTrains,to,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,334,,0,0,,
+live_multiple_439-143-0,Trains_1_FindTrains,to,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,334,,0,0,-2.3705147057771683,
+live_multiple_778-173-0,Services_4_FindProvider,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,251,,0,0,,
+live_multiple_778-173-0,Services_4_FindProvider,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,251,,0,0,1.2149429023265839,
+live_multiple_790-174-4,Homes_2_FindHomeByArea,number_of_beds,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,395,,0,1,,
+live_multiple_790-174-4,Homes_2_FindHomeByArea,number_of_beds,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,395,,0,0,-5.251750370487571,7.123916654847562
+live_multiple_391-137-9,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,260,,0,0,,
+live_multiple_391-137-9,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,260,,0,0,1.374961495399475,
+live_multiple_723-165-10,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,389,,0,0,,
+live_multiple_723-165-10,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,389,,0,0,-2.5148889273405075,8.124999977444531
+live_multiple_100-42-4,connect_to_server,nickname,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,188,,0,0,,
+live_multiple_100-42-4,connect_to_server,nickname,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,188,wrong_tool,0,0,-5.124635627493262,
+live_multiple_456-145-7,Travel_1_FindAttractions,location,G1 G2 G3 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,305,,0,0,,
+live_multiple_456-145-7,Travel_1_FindAttractions,location,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,305,,0,0,-5.748434461653233,8.624998844636139
+live_multiple_173-71-2,get_adriel_tech_stack,employee_id,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,675,,0,0,,
+live_multiple_173-71-2,get_adriel_tech_stack,employee_id,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,675,multiple,0,0,,
+live_multiple_714-165-1,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,332,,0,0,,
+live_multiple_714-165-1,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,332,,0,0,-3.87459547072649,8.624964162736433
+live_multiple_544-152-6,Homes_2_FindHomeByArea,area,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,464,,0,0,,
+live_multiple_544-152-6,Homes_2_FindHomeByArea,area,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,464,,0,0,-4.254018545150757,
+live_multiple_883-184-0,Buses_3_FindBus,to_city,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,409,,0,0,,
+live_multiple_883-184-0,Buses_3_FindBus,to_city,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,409,,0,0,-4.874967215582728,
+live_multiple_49-19-0,interviewer_review.get,name,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,165,,0,0,,
+live_multiple_49-19-0,interviewer_review.get,name,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,165,,0,0,-0.32223474979400635,
+live_multiple_376-135-0,Services_4_FindProvider,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,261,,0,0,,
+live_multiple_376-135-0,Services_4_FindProvider,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,261,,0,0,-0.013523697853088379,
+live_simple_103-61-1,calculate_tax,state,G1 G6,da-grpo,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,partial,373,,0,0,,
+live_simple_103-61-1,calculate_tax,state,G1 G6,da-grpo,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,partial,373,,0,0,-1.1248431503772736,
+live_multiple_421-141-10,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,293,,0,0,,
+live_multiple_421-141-10,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,293,,0,0,-0.9105050265789032,
+live_multiple_437-142-3,RentalCars_3_GetCarsAvailable,pickup_time,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,396,,0,0,,
+live_multiple_437-142-3,RentalCars_3_GetCarsAvailable,pickup_time,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,396,,0,0,1.3750242590904236,4.748577145859599
+live_multiple_158-61-0,get_adriel_projects,user_id,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,247,,0,0,,
+live_multiple_158-61-0,get_adriel_projects,user_id,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,247,,0,0,-7.250049227848649,6.374734234297648
+live_multiple_462-145-13,Flights_4_SearchRoundtripFlights,origin_airport,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,470,,0,0,,
+live_multiple_462-145-13,Flights_4_SearchRoundtripFlights,origin_airport,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,470,,0,0,-0.9000267386436462,
+live_simple_125-81-0,concat_strings,strings,G1 G2 G3 G4 G5,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,214,,0,2,,
+live_simple_125-81-0,concat_strings,strings,G1 G2 G3 G4 G5,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,214,,0,1,-3.8800665494054556,7.9999822488753125
+live_simple_202-116-10,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,298,,0,0,,
+live_simple_202-116-10,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,298,,0,0,-6.1250648545101285,
+live_multiple_417-141-6,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,261,,0,0,,
+live_multiple_417-141-6,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,261,,0,0,1.4758330583572388,8.624981452710927
+live_multiple_914-191-2,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,170,,0,0,,
+live_multiple_914-191-2,view_service_provider_profile,professional_id,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,170,,0,0,-9.12493481457932,
+live_simple_121-77-0,generate_chart,data_labels,G1 G2 G3 G4 G5 G6,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,495,,0,0,,
+live_simple_121-77-0,generate_chart,data_labels,G1 G2 G3 G4 G5 G6,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,495,,0,0,-8.749988249037415,6.2500197743065655
+live_multiple_208-91-2,list_projects,user_id,G1 G2 G3 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,277,,0,0,,
+live_multiple_208-91-2,list_projects,user_id,G1 G2 G3 G7,da-grpo,1,0,0,1,0,1,0,0,0,0,0,1,1,0,0,call,277,routed_keep,0,0,-5.374909153208137,-0.7500018775463104
+live_simple_58-27-0,get_movies,city,G1 G2 G3,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,254,,0,0,,
+live_simple_58-27-0,get_movies,city,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,254,,0,0,-0.9996869266033173,
+live_multiple_418-141-7,Movies_1_BuyMovieTickets,location,G1 G2 G3 G6 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,492,,0,0,,
+live_multiple_418-141-7,Movies_1_BuyMovieTickets,location,G1 G2 G3 G6 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,492,,0,0,2.6250139251351357,
+live_simple_192-116-0,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,280,,0,0,,
+live_simple_192-116-0,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,280,,0,0,-6.750051656737924,7.999949924123939
+live_multiple_814-176-5,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,327,,0,0,,
+live_multiple_814-176-5,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,327,,0,0,-6.374998366460204,
+live_multiple_211-91-5,get_tech_stack,employee_id,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,call,663,,0,0,,
+live_multiple_211-91-5,get_tech_stack,employee_id,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,1,1,1,correct,663,,0,0,-7.000160510884598,6.8749615718843415
+live_multiple_991-222-0,website_configuration_api.WebsiteConfigurationApi.rename_website,websiteId,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,301,,0,0,,
+live_multiple_991-222-0,website_configuration_api.WebsiteConfigurationApi.rename_website,websiteId,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,301,,0,0,-7.875061210128479,9.499990393291228
+live_multiple_906-186-3,Trains_1_GetTrainTickets,journey_start_time,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,540,,0,0,,
+live_multiple_906-186-3,Trains_1_GetTrainTickets,journey_start_time,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,540,,0,0,-3.618977330625057,4.62133046425879
+live_multiple_34-11-0,get_news_report,location,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,298,,0,0,,
+live_multiple_34-11-0,get_news_report,location,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,1,1,1,1,0,0,0,correct,298,,0,0,6.499991763033904,
+live_simple_20-4-0,change_food,food_item,G1 G2 G3 G6,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,625,,0,0,,
+live_simple_20-4-0,change_food,food_item,G1 G2 G3 G6,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,625,,0,0,-4.8740584794431925,
+live_multiple_992-223-0,delete_apdex_configuration,id,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,215,,0,0,,
+live_multiple_992-223-0,delete_apdex_configuration,id,G1 G2 G3 G7,da-grpo,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,call,215,wrong_tool,0,0,-1.4760790020227432,
+live_simple_204-116-12,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,300,,0,0,,
+live_simple_204-116-12,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,300,,0,0,-7.250609593465924,
+live_multiple_765-170-3,Buses_3_FindBus,from_city,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,679,,0,0,,
+live_multiple_765-170-3,Buses_3_FindBus,from_city,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,0,0,1,0,0,0,1,0,0,1,0,0,0,correct,679,,0,0,8.124873314984143,
+live_simple_206-116-14,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,call,214,,0,0,,
+live_simple_206-116-14,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,1,1,1,correct,214,,0,0,-7.375370554625988,5.125692143570632
+live_multiple_290-129-5,Services_4_FindProvider,city,G1 G2 G3 G6 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,365,,0,0,,
+live_multiple_290-129-5,Services_4_FindProvider,city,G1 G2 G3 G6 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,365,,0,0,9.417533874511719e-06,
+live_multiple_521-150-9,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,286,,0,0,,
+live_multiple_521-150-9,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,286,,0,0,-4.749999042600393,8.12508265840006
+live_simple_195-116-3,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,334,,0,0,,
+live_simple_195-116-3,Weather_1_GetWeather,city,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,334,,0,0,-4.1249124854803085,7.500002398213837
+live_multiple_815-176-6,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,271,,0,0,,
+live_multiple_815-176-6,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,271,,0,0,-5.87532626837492,8.125020119623514
+live_multiple_799-175-5,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,313,,0,0,,
+live_multiple_799-175-5,Weather_1_GetWeather,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,313,,0,0,-5.624665577895939,
+live_multiple_868-182-5,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,298,,0,0,,
+live_multiple_868-182-5,Movies_1_FindMovies,location,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,298,,0,0,0.5874991118907928,
+live_multiple_256-120-0,vex_api.VexApi.export_project_as_cyclone_dx1,uuid,G1 G2 G3 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,288,,0,0,,
+live_multiple_256-120-0,vex_api.VexApi.export_project_as_cyclone_dx1,uuid,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,288,,0,0,-4.7499820571392775,
+live_multiple_725-166-0,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,223,,0,0,,
+live_multiple_725-166-0,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,223,,0,0,-1.3750123083591461,7.249994680401869
+live_multiple_40-15-0,oven_preheat,duration,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,202,,0,0,,
+live_multiple_40-15-0,oven_preheat,duration,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,202,,0,0,-8.74999271822162,7.875095061841421
+live_multiple_772-171-5,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,229,,0,0,,
+live_multiple_772-171-5,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,229,,0,0,-2.0039079040288925,
+live_multiple_615-159-8,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,417,,0,0,,
+live_multiple_615-159-8,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,417,,0,0,-7.24998941575177,
+live_multiple_294-130-3,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,349,,0,0,,
+live_multiple_294-130-3,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,349,,0,0,0.3748753070831299,
+live_multiple_289-129-4,Services_4_FindProvider,city,G1 G2 G3 G6 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,303,,0,0,,
+live_multiple_289-129-4,Services_4_FindProvider,city,G1 G2 G3 G6 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,303,,0,0,-5.377234039828181,
+live_multiple_122-46-1,get_time_to_collision,ego_velocity,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,401,,0,0,,
+live_multiple_122-46-1,get_time_to_collision,ego_velocity,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,401,,0,0,-7.874935675179586,
+live_multiple_42-16-1,get_pods,namespace,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,163,,0,1,,
+live_multiple_42-16-1,get_pods,namespace,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,163,,0,0,-7.499994215206243,8.250042488158215
+live_multiple_43-16-2,get_services,namespace,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,127,,0,0,,
+live_multiple_43-16-2,get_services,namespace,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,127,,0,0,-4.7483767317608,8.750018267644919
+live_multiple_525-151-1,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,call,354,,0,0,,
+live_multiple_525-151-1,Events_3_FindEvents,city,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,1,1,1,correct,354,,0,0,-2.2441621869802475,6.998593240510672
+live_multiple_768-171-1,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,185,,0,0,,
+live_multiple_768-171-1,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,185,,0,0,-6.374480864033103,
+live_multiple_116-45-1,acl_api.add_mapping,resource_id,G1 G2 G3 G4 G5 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,314,,0,0,,
+live_multiple_116-45-1,acl_api.add_mapping,resource_id,G1 G2 G3 G4 G5 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,314,,0,0,-7.500046592205763,
+live_multiple_719-165-6,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,correct,297,,0,0,,
+live_multiple_719-165-6,Hotels_2_SearchHouse,where_to,G1 G2 G3 G4 G5 G7,da-grpo,1,0,0,1,1,0,0,1,0,0,0,1,0,0,0,correct,297,,0,0,-1.8582511395215988,
+live_simple_59-28-0,get_movies,city,G1 G2 G3,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,256,,0,0,,
+live_simple_59-28-0,get_movies,city,G1 G2 G3,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,256,,0,0,-6.124986953102052,
+live_multiple_896-185-6,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,283,,0,0,,
+live_multiple_896-185-6,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,283,,0,0,0.9388062953948975,
+live_multiple_809-176-0,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,304,,0,0,,
+live_multiple_809-176-0,Alarm_1_AddAlarm,new_alarm_time,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,304,,0,0,-2.9999586641788483,
+live_multiple_163-64-0,get_detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,408,,0,0,,
+live_multiple_163-64-0,get_detail_adriel_project,project_name,G1 G2 G3 G4 G5 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,408,,0,0,-8.50000802509021,
+live_multiple_893-185-3,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,da-grpo,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,correct,296,,0,0,,
+live_multiple_893-185-3,Payment_1_MakePayment,amount,G1 G2 G3 G6 G7,da-grpo,1,0,1,1,1,0,1,1,0,0,0,1,0,0,0,correct,296,,0,0,-0.7488686442375183,
+live_multiple_385-137-3,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,correct,267,,0,0,,
+live_multiple_385-137-3,Services_1_FindProvider,city,G1 G2 G3 G7,da-grpo,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,correct,267,,0,0,-1.890666350722313,

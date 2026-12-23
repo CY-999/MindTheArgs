@@ -1,0 +1,3 @@
+policy,requests,input_tokens,generation_tokens,generation_s,routes,new_routes,new_scores,scored_tokens,scoring_s
+vanilla,618,761138,84457,391.11,558,111,278,85863,17.064139207999688
+da-grpo,618,761138,102475,164.35,462,462,1220,381267,63.26788691600086
