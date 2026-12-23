@@ -54,7 +54,7 @@ A_i=Z_G(D_i)+0.25\,Z_G(D_i F_i).
 
 每组 $G$ 包含同一请求的 4 条采样，组内标准化使用总体标准差 $\sigma_G$。工具调用和工具返回后作答两类任务沿用 $A_i=Z_G(F_i+C_i)$，其中 $C_i$ 为原始调用正确性奖励。
 
-将序列优势广播到生成位置，屏蔽输入。以 $\rho_{it}$ 表示新策略与采样策略在位置 $t$ 上的概率比。[PPO 更新](mindtheargs/grpo/train.py)最大化逐 Token 目标 $\min(\rho_{it} A_i,\,\mathrm{clip}(\rho_{it},0.8,1.2)A_i)$。
+将序列优势广播到生成位置，屏蔽输入。以 $\rho_{it}$ 表示新策略与采样策略在位置 $t$ 上的概率比。[PPO 更新](mindtheargs/grpo/train.py)最大化逐 Token 目标 $\min(\rho_{it} A_i, \mathrm{clip}(\rho_{it},0.8,1.2)A_i)$。
 
 两种执行策略均以 [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) 为底座，使用 rank 32 的 LoRA、Adam、学习率 $4\times10^{-5}$、种子 42，按[相同顺序](splits/toolrl.json)训练 320 个请求。每步 32 个请求，采样温度为 1，生成上限为 1,024 Token。零优势轨迹跳过反向计算，仍计入原批次分母。主实验对比两条[训练曲线](results/training/grpo.csv)上第 10 步的检查点。
 
