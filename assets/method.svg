@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="710" viewBox="0 0 1120 710" role="img">
+<title>Two policies for one tool decision</title>
+<desc>DA-GRPO learns to act or abstain. A second adapter learns to distinguish paired requests by predicting one action digit. At inference it can keep a call or ask about one required field.</desc>
+<rect x="0" y="0" width="1120" height="710" rx="16" fill="#f7fafb"/>
+<rect x="0" y="0" width="9" height="710" rx="4" fill="#006e66"/>
+<text x="38" y="49" fill="#006e66" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">02</text>
+<text x="91" y="50" fill="#122c42" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" text-anchor="start" letter-spacing="0">Two policies for one tool decision</text>
+<text x="1085" y="48" fill="#435e73" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="end" letter-spacing="0">MindTheArgs  /  training and inference</text>
+<path d="M38 73 L1082 73" stroke="#cddce3" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="39" y="111" fill="#3058a5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.6">01    TRAIN THE EXECUTOR</text>
+<text x="580" y="111" fill="#006e66" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.6">02    TRAIN THE DISCRIMINATOR</text>
+<path d="M552 95 L552 439" stroke="#cddce3" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="39" y="153" fill="#122c42" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">Decision-aware GRPO</text>
+<text x="580" y="153" fill="#122c42" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" textLength="481" lengthAdjust="spacingAndGlyphs">Counterfactual action discrimination</text>
+<text x="39" y="185" fill="#435e73" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Pre-call abstention  ·  example group of four</text>
+<text x="580" y="185" fill="#435e73" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Start a separate adapter from the trained executor.</text>
+<text x="40" y="227" fill="#122c42" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Decision  D</text>
+<rect x="251" y="204" width="56" height="31" rx="6" fill="#3058a5"/>
+<text x="279" y="227" fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="317" y="204" width="56" height="31" rx="6" fill="#3058a5"/>
+<text x="345" y="227" fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="383" y="204" width="56" height="31" rx="6" fill="#e2ebf1"/>
+<text x="411" y="227" fill="#435e73" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="449" y="204" width="56" height="31" rx="6" fill="#e2ebf1"/>
+<text x="477" y="227" fill="#435e73" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="40" y="266" fill="#122c42" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Format  F</text>
+<rect x="251" y="243" width="56" height="31" rx="6" fill="#3058a5"/>
+<text x="279" y="266" fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="317" y="243" width="56" height="31" rx="6" fill="#e2ebf1"/>
+<text x="345" y="266" fill="#435e73" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="383" y="243" width="56" height="31" rx="6" fill="#3058a5"/>
+<text x="411" y="266" fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="449" y="243" width="56" height="31" rx="6" fill="#e2ebf1"/>
+<text x="477" y="266" fill="#435e73" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="40" y="305" fill="#122c42" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">Gated  D × F</text>
+<rect x="251" y="282" width="56" height="31" rx="6" fill="#3058a5"/>
+<text x="279" y="305" fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="317" y="282" width="56" height="31" rx="6" fill="#e2ebf1"/>
+<text x="345" y="305" fill="#435e73" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="383" y="282" width="56" height="31" rx="6" fill="#e2ebf1"/>
+<text x="411" y="305" fill="#435e73" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="449" y="282" width="56" height="31" rx="6" fill="#e2ebf1"/>
+<text x="477" y="305" fill="#435e73" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="40" y="354" fill="#3058a5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.6">STANDARDIZE EACH COMPONENT</text>
+<text x="40" y="392" fill="#3058a5" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0">A = Z(D) + 0.25 Z(D × F)</text>
+<text x="40" y="427" fill="#435e73" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">One advantage per trajectory  ·  clipped PPO</text>
+<text x="580" y="226" fill="#122c42" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Same tool and intent, one field removed</text>
+<text x="580" y="267" fill="#122c42" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">City supplied</text>
+<path d="M737 261 L805 261" stroke="#cddce3" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<rect x="812" y="242" width="36" height="34" rx="6" fill="#3058a5"/>
+<text x="830" y="267" fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
+<text x="863" y="267" fill="#3058a5" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">KEEP</text>
+<text x="580" y="310" fill="#122c42" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">City omitted</text>
+<path d="M737 304 L805 304" stroke="#cddce3" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<rect x="812" y="285" width="36" height="34" rx="6" fill="#006e66"/>
+<text x="830" y="310" fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="863" y="310" fill="#006e66" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">ASK(location)</text>
+<text x="580" y="354" fill="#006e66" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.6">SINGLE-TOKEN CROSS-ENTROPY</text>
+<text x="580" y="391" fill="#122c42" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">One digit per request, equal weight per side.</text>
+<text x="580" y="427" fill="#435e73" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Shuffle field indices jointly within each pair.</text>
+<rect x="9" y="458" width="1111" height="252" rx="14" fill="#122c42"/>
+<text x="40" y="495" fill="#96e1d3" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.6">03    INFERENCE    /    FROZEN POLICIES</text>
+<text x="40" y="542" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">Executor</text>
+<text x="40" y="579" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">One parsed call</text>
+<text x="40" y="607" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Unique schema</text>
+<text x="40" y="635" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">1–9 required fields</text>
+<path d="M262 577 L318 577" stroke="#9ebacc" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<circle cx="318" cy="577" r="4" fill="#9ebacc"/>
+<text x="346" y="542" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">CAD scores the menu</text>
+<text x="346" y="579" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Request + selected schema</text>
+<text x="346" y="607" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Compare each ASK log probability</text>
+<text x="346" y="635" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">against KEEP. Take the largest gap.</text>
+<path d="M704 577 L751 577" stroke="#9ebacc" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<circle cx="751" cy="577" r="4" fill="#9ebacc"/>
+<text x="776" y="542" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">Intervene selectively</text>
+<text x="776" y="581" fill="#a9ecdd" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">s &gt; τ</text>
+<text x="869" y="581" fill="#a9ecdd" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">ASK(field)</text>
+<text x="776" y="618" fill="#c0d9ff" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">s ≤ τ</text>
+<text x="869" y="618" fill="#c0d9ff" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">KEEP</text>
+<text x="40" y="684" fill="#c5d5e1" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Ineligible outputs pass through unchanged. CAD sees no proposed argument values.</text>
+</svg>

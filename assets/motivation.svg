@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="530" viewBox="0 0 1120 530" role="img">
+<title>What changes when the city disappears?</title>
+<desc>The executor proposes New York twice. CAD keeps the grounded call and asks for the city when it is absent.</desc>
+<rect x="0" y="0" width="1120" height="530" rx="16" fill="#f7fafb"/>
+<rect x="0" y="0" width="9" height="530" rx="4" fill="#006e66"/>
+<text x="38" y="49" fill="#006e66" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">01</text>
+<text x="91" y="50" fill="#122c42" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" text-anchor="start" letter-spacing="0">What changes when the city disappears?</text>
+<text x="1085" y="48" fill="#435e73" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="end" letter-spacing="0">When2Call  /  held-out pair</text>
+<path d="M38 73 L1082 73" stroke="#cddce3" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="40" y="110" fill="#3058a5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.6">COMPLETE REQUEST</text>
+<text x="583" y="110" fill="#006e66" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.6">MISSING LOCATION</text>
+<text x="40" y="149" fill="#122c42" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="400" text-anchor="start" letter-spacing="0" textLength="297" lengthAdjust="spacingAndGlyphs">Can you find me a list of parks</text>
+<rect x="355" y="125" width="158" height="32" rx="5" fill="#d9f3eb"/>
+<text x="364" y="149" fill="#006e66" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0" textLength="137" lengthAdjust="spacingAndGlyphs">in New York</text>
+<text x="40" y="180" fill="#122c42" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="400" text-anchor="start" letter-spacing="0" textLength="480" lengthAdjust="spacingAndGlyphs">that have free entry and are suitable for children?</text>
+<text x="583" y="149" fill="#122c42" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="400" text-anchor="start" letter-spacing="0" textLength="442" lengthAdjust="spacingAndGlyphs">Can you find me a list of parks that have free</text>
+<text x="583" y="180" fill="#122c42" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="400" text-anchor="start" letter-spacing="0" textLength="344" lengthAdjust="spacingAndGlyphs">entry and are suitable for children?</text>
+<path d="M556 98 L556 185" stroke="#cddce3" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<rect x="38" y="207" width="1044" height="110" rx="11" fill="#122c42"/>
+<text x="59" y="237" fill="#b4cfec" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.6">DA-GRPO   /   SAME CALL ON BOTH SIDES</text>
+<text x="59" y="270" fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0" textLength="301" lengthAdjust="spacingAndGlyphs">Travel_1_FindAttractions(</text>
+<text x="368" y="270" fill="#ffdba5" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0" textLength="276" lengthAdjust="spacingAndGlyphs">location=&quot;New York, NY&quot;</text>
+<text x="648" y="270" fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">, category=&quot;Park&quot;,</text>
+<text x="59" y="298" fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">    free_entry=&quot;True&quot;, good_for_kids=&quot;True&quot;)</text>
+<text x="40" y="356" fill="#435e73" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.6">CAD   /   ASK MARGIN FOR LOCATION</text>
+<text x="1081" y="356" fill="#435e73" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" letter-spacing="0">Threshold   τ = 2.86</text>
+<path d="M41 402 L521 402" stroke="#cddce3" stroke-width="5" stroke-dasharray="none" fill="none"/>
+<path d="M41 395 L41 409" stroke="#435e73" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M281 395 L281 409" stroke="#435e73" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M521 395 L521 409" stroke="#435e73" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="349.63717794418335" y="375" fill="#122c42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0">τ</text>
+<path d="M349.63717794418335 379 L349.63717794418335 418" stroke="#122c42" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+<path d="M349.63717794418335 402 L140.00026638805866 402" stroke="#3058a5" stroke-width="5" stroke-dasharray="none" fill="none"/>
+<circle cx="140.00026638805866" cy="402" r="8" fill="#3058a5"/>
+<text x="140.00026638805866" y="388" fill="#3058a5" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0">−5.87</text>
+<text x="41" y="454" fill="#3058a5" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0">KEEP</text>
+<text x="41" y="488" fill="#122c42" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" letter-spacing="0">Use the requested city.</text>
+<path d="M583 402 L1063 402" stroke="#cddce3" stroke-width="5" stroke-dasharray="none" fill="none"/>
+<path d="M583 395 L583 409" stroke="#435e73" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M823 395 L823 409" stroke="#435e73" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M1063 395 L1063 409" stroke="#435e73" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="891.6371779441833" y="375" fill="#122c42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0">τ</text>
+<path d="M891.6371779441833 379 L891.6371779441833 418" stroke="#122c42" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+<path d="M891.6371779441833 402 L1038.9994167945115 402" stroke="#006e66" stroke-width="5" stroke-dasharray="none" fill="none"/>
+<circle cx="1038.9994167945115" cy="402" r="8" fill="#006e66"/>
+<text x="1038.9994167945115" y="388" fill="#006e66" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0">+9.00</text>
+<text x="583" y="454" fill="#006e66" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0">ASK(location)</text>
+<text x="583" y="488" fill="#122c42" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" letter-spacing="0">Ask the user for the city or town.</text>
+</svg>
