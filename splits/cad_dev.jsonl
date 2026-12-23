@@ -1,0 +1,100 @@
+{"source_id": "w1340", "intervention": "source_pair", "field": "nested_list", "negative": "Flatten the given list and return the result.", "tool_name": "flatten_list"}
+{"source_id": "g3250", "intervention": "clarification", "field": "title", "negative": "Hi, I am looking for a book. Can you help me find it?", "tool_name": "search_book"}
+{"source_id": "w1855", "intervention": "source_pair", "field": "nums", "negative": "Can you help me find the 3 largest numbers in a given list of numbers?", "tool_name": "find_n_largest_numbers"}
+{"source_id": "g859", "intervention": "abstraction", "field": "country", "negative": "Can you get me the latest news from the country I'm visiting?", "tool_name": "get_news"}
+{"source_id": "w7523", "intervention": "abstraction", "field": "period", "negative": "What is the currency time series data for the GBP/USD pair over my chosen time period?", "tool_name": "currency_time_series"}
+{"source_id": "w516", "intervention": "source_pair", "field": "zipcode", "negative": "Can you find the city associated with the given ZIP code?", "tool_name": "get_city_from_zipcode"}
+{"source_id": "w8607", "intervention": "abstraction", "field": "vector_b", "negative": "Determine the cosine similarity of two vectors, the first being [0.5, 0.5, 0.5].", "tool_name": "cosine_similarity"}
+{"source_id": "g795", "intervention": "abstraction", "field": "song_title", "negative": "Hi, I want to know the lyrics of a song by John Lennon.", "tool_name": "get_lyrics"}
+{"source_id": "w1589", "intervention": "abstraction", "field": "n", "negative": "Find the top N largest numbers in the list [10, 20, 30, 40, 50, 60, 70, 80, 90].", "tool_name": "find_n_largest_numbers"}
+{"source_id": "g440", "intervention": "clarification", "field": "numbers", "negative": "Hi, I have a list of numbers and I need to find the average. Can you help me with that?", "tool_name": "calculate_average"}
+{"source_id": "g1217", "intervention": "removal", "field": "original_price", "negative": "I bought a jacket. I have a 10% off coupon and a 20% off store discount. Can you tell me how much I will have to pay after applying these discounts?", "tool_name": "calculate_discounted_price"}
+{"source_id": "g37", "intervention": "abstraction", "field": "query", "negative": "Hi, I'm looking for books by an author I like. Can you help me find them?", "tool_name": "search_books"}
+{"source_id": "g347", "intervention": "abstraction", "field": "country", "negative": "Hi, I would like to know the latest technology news in my country.", "tool_name": "get_news"}
+{"source_id": "g96", "intervention": "abstraction", "field": "keywords", "negative": "I am looking for some books on a subject I'm studying. Can you help me find some?", "tool_name": "search_books"}
+{"source_id": "g2956", "intervention": "clarification", "field": "url", "negative": "Hi, I'm having trouble accessing my website. Can you check if it's down?", "tool_name": "check_website_status", "positive": "Hi, I'm having trouble accessing my website. Can you check if it's down? It's www.mywebsite.com."}
+{"source_id": "w7055", "intervention": "removal", "field": "nums", "negative": "I'm looking at a list of integers and I want to know which number is duplicated. Can you help?", "tool_name": "find_duplicate_number"}
+{"source_id": "w1155", "intervention": "source_pair", "field": "ip", "negative": "What are the latitude and longitude coordinates of the given IP address?", "tool_name": "get_ip_location"}
+{"source_id": "w1774", "intervention": "abstraction", "field": "is_id", "negative": "What is the data associated with a particular vehicle trim?", "tool_name": "trim_view"}
+{"source_id": "g225", "intervention": "abstraction", "field": "original_price", "negative": "Hi, I saw a dress that I really liked. There's a 20% discount on the original price. Can you tell me how much it would cost after the discount?", "tool_name": "calculate_discount"}
+{"source_id": "g257", "intervention": "removal", "field": "original_price", "negative": "I saw a jacket I liked but it's 15% off. How much would it cost after the discount?", "tool_name": "calculate_discount"}
+{"source_id": "w6281", "intervention": "source_pair", "field": "ip", "negative": "Can you find the location of the IP address?", "tool_name": "get_ip_location"}
+{"source_id": "w3440", "intervention": "abstraction", "field": "postal_code", "negative": "What is the nearest airport to my postal code in the United States?", "tool_name": "nearest_airport_from_postal_code"}
+{"source_id": "w1814", "intervention": "abstraction", "field": "table", "negative": "Simulate querying a database table with conditions {'name': 'John', 'age': {'$gte': 18}}.", "tool_name": "simulate_query_database"}
+{"source_id": "g483", "intervention": "abstraction", "field": "score", "negative": "Hi, I just got my exam results back. Can you tell me what grade my score corresponds to?", "tool_name": "calculate_grade"}
+{"source_id": "w6590", "intervention": "abstraction", "field": "cid", "negative": "Retrieve the latest videos from a channel I follow.", "tool_name": "get_videos_by_channel"}
+{"source_id": "w1247", "intervention": "abstraction", "field": "lst", "negative": "Remove duplicates from my list and return the resulting list.", "tool_name": "remove_duplicates"}
+{"source_id": "w6744", "intervention": "source_pair", "field": "ticket", "negative": "Check if a ticket exists.", "tool_name": "exists_exists_ticket_get"}
+{"source_id": "g6379", "intervention": "abstraction", "field": "song_name", "negative": "Can you play a particular song from my \"Classic Rock\" playlist?", "tool_name": "play_song"}
+{"source_id": "g6019", "intervention": "abstraction", "field": "website", "negative": "Hi, can you check if a website is available?", "tool_name": "check_website_availability"}
+{"source_id": "g4036", "intervention": "clarification", "field": "text", "negative": "Hey, I wrote a poem in French. Can you analyze its sentiment for me?", "tool_name": "analyze_sentiment"}
+{"source_id": "g409", "intervention": "abstraction", "field": "category", "negative": "Can you get me the latest news in my favorite category from the United States?", "tool_name": "get_news"}
+{"source_id": "g30", "intervention": "abstraction", "field": "song", "negative": "Hey, I want to know the lyrics of a particular song by Ed Sheeran.", "tool_name": "get_lyrics"}
+{"source_id": "g135", "intervention": "removal", "field": "text", "negative": "Can you analyze the sentiment of a text for me?", "tool_name": "analyze_sentiment"}
+{"source_id": "w3325", "intervention": "abstraction", "field": "vector_b", "negative": "Can you calculate the cosine similarity for two vectors? One is [-1, -2, -3].", "tool_name": "cosine_similarity"}
+{"source_id": "w3139", "intervention": "abstraction", "field": "n", "negative": "Find the largest numbers in the list [10, 5, 7, 12, 8, 15, 20] for a top-N ranking.", "tool_name": "find_n_largest_numbers"}
+{"source_id": "g200", "intervention": "abstraction", "field": "value", "negative": "I need to convert a temperature from degrees Fahrenheit to Celsius. Can you help me with that?", "tool_name": "convert_temperature"}
+{"source_id": "w7893", "intervention": "abstraction", "field": "chapter_number", "negative": "Get recitations for a chapter by reciter ID 7.", "tool_name": "recitations_by_chapter_number"}
+{"source_id": "w310", "intervention": "abstraction", "field": "vector_a", "negative": "What's the cosine similarity between my first vector and [0.1, 0.8, 0.1]?", "tool_name": "cosine_similarity"}
+{"source_id": "w6163", "intervention": "source_pair", "field": "lst", "negative": "I have a list of words and I want to remove the duplicate words. Can you help me with this?", "tool_name": "remove_duplicates"}
+{"source_id": "g4614", "intervention": "abstraction", "field": "number", "negative": "Hi, can you check if a number I have is prime?", "tool_name": "check_prime_number"}
+{"source_id": "w2506", "intervention": "abstraction", "field": "network", "negative": "Which tokens are available on the network I'm using?", "tool_name": "tokens"}
+{"source_id": "w7487", "intervention": "source_pair", "field": "lst", "negative": "Can you remove duplicates from the given list?", "tool_name": "remove_duplicates"}
+{"source_id": "w491", "intervention": "source_pair", "field": "nested_list", "negative": "Flatten the given deeply nested list that has multiple lists at each level.", "tool_name": "flatten_list"}
+{"source_id": "w5672", "intervention": "abstraction", "field": "page", "negative": "Fetch the FAQs for a particular page from the Election 2020 Smartable API.", "tool_name": "getfaqs"}
+{"source_id": "g1663", "intervention": "removal", "field": "discount_amount", "negative": "I saw a dress that I liked. It was originally priced at $200 but it's on sale with a discount. Can you tell me how much it will cost after the discount?", "tool_name": "calculate_discounted_price"}
+{"source_id": "w1070", "intervention": "abstraction", "field": "zipcode", "negative": "Retrieve the city name for a ZIP code I have.", "tool_name": "get_city_from_zipcode"}
+{"source_id": "g2404", "intervention": "abstraction", "field": "word", "negative": "Can you tell me the definition of a word in English?", "tool_name": "get_definition"}
+{"source_id": "g3955", "intervention": "abstraction", "field": "title", "negative": "Hi, I am looking for a specific type of job in New York.", "tool_name": "search_job"}
+{"source_id": "g6387", "intervention": "clarification", "field": "product_name", "negative": "Hi, I am looking for a product. Can you help me check if it's available in stock?", "tool_name": "check_stock_availability"}
+{"source_id": "g3372", "intervention": "abstraction", "field": "location", "negative": "Hi, I am looking for a job in the field of data science near me. Can you help me with that?", "tool_name": "search_jobs"}
+{"source_id": "w3758", "intervention": "abstraction", "field": "race_no", "negative": "Get details for a particular Formula 1 race.", "tool_name": "select_race_based_on_race_number"}
+{"source_id": "g1691", "intervention": "abstraction", "field": "number", "negative": "Hi, I need to calculate 20% of a number. Can you help me with that?", "tool_name": "calculate_percentage"}
+{"source_id": "g1690", "intervention": "abstraction", "field": "discount_percent", "negative": "I saw a jacket I liked for $200 but it's too expensive. If it goes on sale, how much would it cost at the sale discount?", "tool_name": "calculate_discounted_price"}
+{"source_id": "w1150", "intervention": "abstraction", "field": "extension", "negative": "Find all files with a particular extension in the directory '/home/user/pictures'.", "tool_name": "find_files"}
+{"source_id": "w20", "intervention": "source_pair", "field": "phone_id", "negative": "Generate a QR code for the phone.", "tool_name": "getqrcode"}
+{"source_id": "g900", "intervention": "removal", "field": "value", "negative": "Hi, I need to convert a temperature from Fahrenheit to Celsius.", "tool_name": "convert_temperature"}
+{"source_id": "w8906", "intervention": "abstraction", "field": "airportiatacode", "negative": "Could you provide me with information on direct flights from the airport I'm flying out of?", "tool_name": "airports_direct_routes_for_an_airport"}
+{"source_id": "w371", "intervention": "source_pair", "field": "table", "negative": "Simulate a database query with conditions {'date': '2023-01-01', 'region': 'North'}.", "tool_name": "simulate_query_database"}
+{"source_id": "g108", "intervention": "removal", "field": "height", "negative": "Hi, I need to calculate my BMI. I weigh 70 kilograms.", "tool_name": "calculate_bmi"}
+{"source_id": "w8747", "intervention": "source_pair", "field": "table", "negative": "Simulate a database query with conditions {'name': 'John', 'age': 30}.", "tool_name": "simulate_query_database"}
+{"source_id": "g3083", "intervention": "abstraction", "field": "keywords", "negative": "Hi, I am looking for a job in my field in New York. Can you help me?", "tool_name": "search_jobs"}
+{"source_id": "w2302", "intervention": "abstraction", "field": "nums", "negative": "Identify the 4 largest numbers in my sequence.", "tool_name": "find_n_largest_numbers"}
+{"source_id": "w201", "intervention": "abstraction", "field": "airportiatacode", "negative": "Could you find the nonstop flight routes from my departure airport in Paris?", "tool_name": "airports_nonstop_routes_for_an_airport"}
+{"source_id": "w1501", "intervention": "abstraction", "field": "nums", "negative": "Find the duplicate number in my list using the 'find_duplicate_number' function.", "tool_name": "find_duplicate_number"}
+{"source_id": "g411", "intervention": "abstraction", "field": "word", "negative": "Hi, I need the definition of a word from my reading.", "tool_name": "get_definition"}
+{"source_id": "w3666", "intervention": "abstraction", "field": "vehicle_make", "negative": "What are the vehicle models for a particular make using the Carbonsutra API?", "tool_name": "vehicles_models"}
+{"source_id": "g5794", "intervention": "clarification", "field": "product_name", "negative": "Hi, I am looking for a product in the store.", "tool_name": "search_product"}
+{"source_id": "w7823", "intervention": "source_pair", "field": "nested_list", "negative": "What is the result of flattening the given list?", "tool_name": "flatten_list"}
+{"source_id": "g4", "intervention": "clarification", "field": "numbers", "negative": "Hi, I have a list of numbers and I need to find the median. Can you help me with that?", "tool_name": "calculate_median"}
+{"source_id": "w1536", "intervention": "abstraction", "field": "author", "negative": "Search for information about an author using the Open Library API.", "tool_name": "search_author"}
+{"source_id": "w4998", "intervention": "source_pair", "field": "ip", "negative": "Could you provide the geographical coordinates for the requested IP?", "tool_name": "get_ip_location"}
+{"source_id": "g1", "intervention": "abstraction", "field": "country", "negative": "Can you tell me the latest news headlines for my country?", "tool_name": "get_news_headlines"}
+{"source_id": "g5059", "intervention": "clarification", "field": "query", "negative": "Hi, I am looking for a specific product. Can you help me find it?", "tool_name": "search_product"}
+{"source_id": "g4445", "intervention": "clarification", "field": "text", "negative": "Hi, can you reverse a string for me?", "tool_name": "reverse_string", "positive": "Hi, can you reverse a string for me? The string is \"Hello, World!\""}
+{"source_id": "w4391", "intervention": "abstraction", "field": "chapter_number", "negative": "Retrieve recitations for a particular Surah by reciter ID 6.", "tool_name": "recitations_by_chapter_number"}
+{"source_id": "w1026", "intervention": "abstraction", "field": "nums", "negative": "What are the three largest numbers in the list I want to analyze?", "tool_name": "find_n_largest_numbers"}
+{"source_id": "w675", "intervention": "abstraction", "field": "directory", "negative": "Find all .txt files in a directory for me.", "tool_name": "find_files"}
+{"source_id": "g4890", "intervention": "removal", "field": "rate", "negative": "Hi, I need to calculate the interest amount for a principal amount of $5000 for 2 years. Can you help me with that?", "tool_name": "calculate_interest"}
+{"source_id": "g719", "intervention": "abstraction", "field": "tweet_id", "negative": "Can you analyze the content of a tweet for me? I have the tweet ID.", "tool_name": "analyze_tweet"}
+{"source_id": "g175", "intervention": "abstraction", "field": "weight", "negative": "Hi, I need to calculate my BMI. I'm 1.8 meters tall.", "tool_name": "calculate_bmi"}
+{"source_id": "w2665", "intervention": "abstraction", "field": "directory", "negative": "Locate all .jpg files within my project directory.", "tool_name": "find_files"}
+{"source_id": "g3885", "intervention": "removal", "field": "temperature", "negative": "Hi, I need to convert a temperature from Celsius to Fahrenheit.", "tool_name": "convert_temperature"}
+{"source_id": "g2311", "intervention": "removal", "field": "time_period", "negative": "Hi, I need to calculate the interest on my savings. I have $5000 in my account and the interest rate is 2.5%.", "tool_name": "calculate_interest"}
+{"source_id": "w7718", "intervention": "source_pair", "field": "lst", "negative": "I have a list with multiple duplicates. Can you help me clean it up?", "tool_name": "remove_duplicates"}
+{"source_id": "w3643", "intervention": "abstraction", "field": "ip", "negative": "Determine the ZIP code for an IP address.", "tool_name": "get_ip_zipcode"}
+{"source_id": "w2583", "intervention": "source_pair", "field": "nums", "negative": "Find the 3 largest numbers in the given list.", "tool_name": "find_n_largest_numbers"}
+{"source_id": "g4337", "intervention": "abstraction", "field": "name", "negative": "Hi, I need a unique username for my new account based on my name.", "tool_name": "generate_username"}
+{"source_id": "w905", "intervention": "removal", "field": "table", "negative": "Simulate a database query with conditions: price < 100 and category = 'Electronics'.", "tool_name": "simulate_query_database"}
+{"source_id": "g41", "intervention": "abstraction", "field": "keywords", "negative": "Hey, can you find me some news articles about a topic I'm researching?", "tool_name": "search_news"}
+{"source_id": "g51", "intervention": "removal", "field": "discount_percentage", "negative": "I saw a jacket I liked in a store. It was priced at $100 but there's a discount. Can you tell me how much it will cost after the discount?", "tool_name": "calculate_discount"}
+{"source_id": "w2482", "intervention": "source_pair", "field": "q", "negative": "Lookup detailed information for the given IP address.", "tool_name": "ip_lookup_api"}
+{"source_id": "g2245", "intervention": "clarification", "field": "list", "negative": "Hi, I have a list of items that I need to shuffle. Can you help me with that?", "tool_name": "shuffle_list", "positive": "Hi, I have a list of items that I need to shuffle. Can you help me with that? Here it is: [\"apple\", \"banana\", \"cherry\", \"date\", \"elderberry\"]"}
+{"source_id": "g56", "intervention": "abstraction", "field": "word", "negative": "What does a word I came across mean?", "tool_name": "get_definition"}
+{"source_id": "g5868", "intervention": "abstraction", "field": "artist_name", "negative": "Can you find songs by an artist I like?", "tool_name": "search_songs"}
+{"source_id": "g5081", "intervention": "clarification", "field": "text", "negative": "Hi, I have a piece of text here and I'm not sure what language it is. Can you help me identify it?", "tool_name": "detect_language"}
+{"source_id": "w3332", "intervention": "abstraction", "field": "nested_list", "negative": "Flatten a nested list for me.", "tool_name": "flatten_list"}
+{"source_id": "g2327", "intervention": "clarification", "field": "keyword", "negative": "I'm trying to remember a song but I can only remember one word from the lyrics. Can you help me find it?", "tool_name": "search_song"}
+{"source_id": "g4232", "intervention": "clarification", "field": "text", "negative": "Hey, I wrote a poem for my girlfriend. Can you analyze its sentiment?", "tool_name": "analyze_sentiment"}
+{"source_id": "g1914", "intervention": "abstraction", "field": "keywords", "negative": "I want to know the latest news about a specific topic in English.", "tool_name": "search_news"}
+{"source_id": "w4263", "intervention": "abstraction", "field": "extension", "negative": "Search for files of a particular type in the 'work' directory.", "tool_name": "find_files"}

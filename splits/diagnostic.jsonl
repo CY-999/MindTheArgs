@@ -1,0 +1,256 @@
+{"source_id": "live_multiple_531-151-7", "positive_id": "6391d560-cccb-4545-a55e-cd73a0465c7a", "negative_id": "54e647ec-8901-4041-9a81-f111739dab75", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_46-18-1", "positive_id": "c1fa53f7-6cbe-4fc0-883a-49be26254bb4", "negative_id": "633cf486-d2a0-4428-b5e6-5a0aaffe05fa", "groups": ["G1", "G2", "G7"]}
+{"source_id": "live_multiple_794-175-0", "positive_id": "85aa5052-88f4-4912-8385-e1290f1da1d1", "negative_id": "e35bde4b-46a0-4a76-bb37-c15d3159722c", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_297-130-6", "positive_id": "c317a9ce-8b9e-4546-aa84-256ff5676762", "negative_id": "f4dde86c-c6a8-4040-a4f9-aaf93ef613ac", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_39-14-1", "positive_id": "62d3bdd3-d4e7-47d5-b28f-71dc0c7944ad", "negative_id": "b7eda254-c737-43e8-97e1-f3994af37da4", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_399-139-3", "positive_id": "d69e9735-86f5-4e62-9cdc-3013753a82b7", "negative_id": "7dd93979-6297-427b-b038-5878015ddb4d", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_simple_99-59-0", "positive_id": "46f1b3fb-01d3-4fe3-af20-643a66bde7f1", "negative_id": "7d42682b-2647-4682-9395-905b93e1c5bb", "groups": ["G1", "G2", "G3", "G4", "G5"]}
+{"source_id": "live_simple_203-116-11", "positive_id": "6b3948eb-64fa-4cf5-9576-871862b72abe", "negative_id": "85262b99-0383-4dea-a869-93de894a4446", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_223-97-0", "positive_id": "2fb7a9f0-0766-4b3c-9fd3-e014498007de", "negative_id": "26e3f67c-1c91-4098-8e3f-66823ebddf78", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_265-127-0", "positive_id": "0d6428b1-d6e0-4f80-8f5a-fc65be64991d", "negative_id": "1360f3af-a506-4c70-a808-9a4586e471c8", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_677-163-2", "positive_id": "bd43d610-178b-4baf-ba49-e72d0ac4d126", "negative_id": "8cb53184-a0f0-4bea-8d95-3cde47412006", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_36-12-0", "positive_id": "d91843c7-91f3-4d4b-b860-3ea66dfeb9e2", "negative_id": "4c065d93-9994-4b36-9f72-c3fd7e9dba02", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_201-116-9", "positive_id": "e784b9d4-5951-4d7d-a4e4-52db7a530d76", "negative_id": "30124d05-6a66-4ac0-a65c-0a2615c4587c", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_166-66-0", "positive_id": "6893bd41-614b-4196-8f1c-41ce24749a54", "negative_id": "a3e713ea-d86d-4528-8cb9-84dbad0a4fe0", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_454-145-5", "positive_id": "99df3988-c0cd-47ea-922f-ca30530f5356", "negative_id": "9ce3bb5b-0082-4734-9c65-9ed2d46192da", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_18-3-14", "positive_id": "951e6f7a-37ef-40aa-b138-14d435e340eb", "negative_id": "77c5435c-0954-45f0-bc1d-17ac7cf5a423", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_469-145-20", "positive_id": "b5203ca9-ab2a-49b8-b77b-974a8d067bdf", "negative_id": "2b0a7d3c-2db7-4067-b049-74284314f2d0", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_74-36-2", "positive_id": "b8b87b5f-7bdd-4d53-b732-c6709f1be6af", "negative_id": "f1d12e96-c652-4819-8337-51303d5704f6", "groups": ["G1", "G2", "G3", "G4", "G5", "G6"]}
+{"source_id": "live_multiple_537-151-13", "positive_id": "0f560dcc-d3da-4168-ad2e-9d01f46ae122", "negative_id": "410ee6c9-fcdc-45a1-a6b6-c2ec51d8128c", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_994-225-0", "positive_id": "8b74e010-4784-4f43-ba17-5a8d10e8f90d", "negative_id": "afee2795-6d9e-48a0-bbe1-cd0f1499db6d", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_1009-238-0", "positive_id": "020d8173-9c5b-4d53-9f21-7766a912386d", "negative_id": "1613f87e-dc74-475b-a220-8762fe353092", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_937-193-0", "positive_id": "8f3f43c4-bca9-4faa-8faa-b1991c59df5a", "negative_id": "24077f1f-346f-4d10-b3f9-081ead5382e2", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_395-138-3", "positive_id": "11910f82-6032-4d74-8c63-e23feab87fdf", "negative_id": "86cd4cd9-751f-472d-8893-16772f3771d8", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_422-141-11", "positive_id": "1a5b5a2f-0042-4672-8592-8d8bf7ad0f73", "negative_id": "c04f39b9-dc59-424d-9ab7-feee72bbbc68", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_386-137-4", "positive_id": "e92e4586-48aa-4e37-99db-62e25c2d751e", "negative_id": "05eff332-e4cf-45f3-980f-c916ed8ce382", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_917-191-5", "positive_id": "e44f568d-e942-4e9c-864c-c09d5ede00c8", "negative_id": "ba3fb642-5d48-43ac-b63a-06488060ccce", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_683-163-8", "positive_id": "0a594572-ccae-497a-bb70-7e5d2586087d", "negative_id": "dcc69adb-dfd9-417a-bd9c-93188344ee1a", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_573-155-13", "positive_id": "41f9bc92-ed73-47a1-87c5-74f9ed1cc62b", "negative_id": "0e946910-94db-42c0-893e-d581c34d4510", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_786-174-0", "positive_id": "d62a1a51-b59e-4223-9ce1-0dbcd4e72d6c", "negative_id": "99d03af4-a18c-45c3-b7b1-4bd1b1b25ab5", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_simple_200-116-8", "positive_id": "634f505b-4adb-4872-8d65-f8893b39e59b", "negative_id": "5845f671-3400-491c-8e05-de40790df7ee", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_890-185-0", "positive_id": "fc0d1b6d-6bca-4966-9889-b6d2138d65ba", "negative_id": "dd8699b5-5e05-4e74-b001-b6339dafde51", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_530-151-6", "positive_id": "ecf6ce48-7240-47bb-8b2e-ac88d7b15a85", "negative_id": "26a4f315-41af-4487-810c-00d1192db573", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_104-43-2", "positive_id": "42ff7dd2-4dcd-45dc-8808-aec16fe2eab4", "negative_id": "f6196960-58d2-47e0-ab23-41cfe37e58fc", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_299-130-8", "positive_id": "0ee4fdd2-b1da-4439-9b49-1d60c15d6f7c", "negative_id": "8c34095e-ae55-490e-b837-b8b188750caf", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_897-185-7", "positive_id": "42db3a4a-9623-4e97-8d95-4a391f0ffe57", "negative_id": "9a20da2f-8742-46d5-b2f4-33ee639609d9", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_60-22-7", "positive_id": "dd21e071-a334-439f-8e0c-f204da5f16bb", "negative_id": "65e3c538-78cf-4717-b892-51bc2abfd43a", "groups": ["G1", "G2", "G7"]}
+{"source_id": "live_simple_77-38-0", "positive_id": "93d5fbd6-13f8-42ce-a1b5-0d47cba8a044", "negative_id": "d86a7b80-5876-44f5-8c5d-bfaeae35d137", "groups": ["G1", "G2", "G3", "G6"]}
+{"source_id": "live_multiple_577-156-3", "positive_id": "69800494-85e0-4eed-8913-6ff977b5e041", "negative_id": "86301e54-6862-449b-b127-c6b0ff9833da", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_91-52-0", "positive_id": "af526c54-c545-4582-887f-4f47e5348e88", "negative_id": "b0bedcc1-6e6d-4e98-a48b-ccdd6c417916", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_762-170-0", "positive_id": "fa317ecf-a93f-486b-8af3-9eefda4d2e6f", "negative_id": "e72adef2-8366-474c-bad3-13c620b2f9b4", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_simple_116-72-0", "positive_id": "1e3e6425-3e78-4965-a29f-b7f5a49afd59", "negative_id": "c3ce199a-e4ac-494c-9f36-6b5e5f143ee1", "groups": ["G1", "G2", "G3", "G4", "G5"]}
+{"source_id": "live_multiple_874-182-11", "positive_id": "78296b04-b872-41d0-b399-733ecfae9fb9", "negative_id": "30798139-7528-4c09-94df-3a7e5c863a5f", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_412-141-1", "positive_id": "4777b7e4-3ffd-4042-8b3e-0a236ddf45b9", "negative_id": "ffcb8456-7489-41a7-8a52-e748dd91d413", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_1014-243-0", "positive_id": "7e363000-b1ae-4987-83bc-9aa7621636fb", "negative_id": "b05a5883-245c-4e51-a24a-f3445484d542", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_604-158-10", "positive_id": "c4c9a4ca-82e4-4e98-a97a-364b80cfdb36", "negative_id": "7127557f-59ac-4847-9fa0-e58d14e8265c", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_222-96-0", "positive_id": "4ded9aad-efe8-4d82-986b-1fd902a55e79", "negative_id": "89a3b83e-f64f-409b-b103-873b3b4437c2", "groups": ["G1", "G2", "G6", "G7"]}
+{"source_id": "live_multiple_540-152-2", "positive_id": "94ec4f5c-2889-4656-af69-8a2f98fb6d65", "negative_id": "92e712d7-2257-408b-a869-a777af877c37", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_518-150-6", "positive_id": "4b0c6da2-953f-4333-8810-5285ff1e679d", "negative_id": "f1dbe505-8ce1-4941-934c-e8e04115f970", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_164-65-0", "positive_id": "d8191868-4f21-4c07-bcf3-46f83dbc0152", "negative_id": "952722bb-164a-46c7-b8e8-fae5cbfcfa57", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_413-141-2", "positive_id": "502163ca-069b-4de4-9eee-012dd8f3a69f", "negative_id": "4276b182-2956-4692-a673-d2f3bc76308c", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_993-224-0", "positive_id": "ac61d075-6936-4468-9cbb-76c453bf752d", "negative_id": "8c173103-ad26-4bde-b5a7-6fdc3842a141", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_simple_199-116-7", "positive_id": "4d7d4361-7abe-489e-b210-9daacfad0c60", "negative_id": "e229afcb-217b-44b3-99b9-921a6b8ae4d8", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_777-172-2", "positive_id": "4be25528-3295-40f2-a8f0-910c4d660b23", "negative_id": "ef2a0b4b-521f-4431-a35a-5bf125ed4161", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_675-163-0", "positive_id": "0b74661f-9241-4d64-9b72-ba735bed9d8b", "negative_id": "75d332fb-13a6-4d17-90e0-e820afd80d8c", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_308-131-7", "positive_id": "a6404669-8138-4b92-9375-99e24ddbb415", "negative_id": "2d5ca3b1-ce44-4d5a-847a-1ffe85f43cb1", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_215-91-9", "positive_id": "071a6369-008d-4f51-bbef-520cdbdb967d", "negative_id": "076434e5-e4c4-41d5-957b-bfaa66acb784", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_simple_255-136-1", "positive_id": "57ea0088-dc34-4838-bdc4-ba81e401fb14", "negative_id": "fec8ad5d-b363-4680-bb27-f105e5323547", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_562-155-2", "positive_id": "eb94a3fa-7614-495e-a650-ce03cbdb3681", "negative_id": "5a7b4767-136c-4c03-a19d-39f6cce04463", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_800-175-6", "positive_id": "b27e1e0d-f326-4fe6-9158-62eb14d73d3b", "negative_id": "95e3780b-91ca-44a5-b9b4-1c0c3d96074d", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_497-148-7", "positive_id": "48cc0d9c-16b9-4f90-b764-58ce1517136b", "negative_id": "2046e91a-b142-4920-95f3-ec18fa9720a7", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_simple_95-56-0", "positive_id": "f3f6efe8-a3f3-409f-bb0d-0a637205fddb", "negative_id": "cbe8276f-eda9-4024-89c9-3e35d2d8ccd0", "groups": ["G1", "G2", "G3", "G4", "G5", "G6"]}
+{"source_id": "live_multiple_37-13-0", "positive_id": "a85f0315-9f9c-4a53-8ab1-99502a43ddcf", "negative_id": "cc974bb9-31d8-457a-bf9b-266cbf145197", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_267-127-2", "positive_id": "d9a0adaa-e7dc-46ca-b3ce-848591ebf566", "negative_id": "095a14c3-1837-4361-921c-b4b4e7b7012e", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_388-137-6", "positive_id": "ab10b5e8-0783-41f9-ad8c-15b0aa43323c", "negative_id": "351d4ced-537a-49a3-bf3e-6d3c1668e6a5", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_307-131-6", "positive_id": "4bb39b01-f05b-4081-9831-743dcc6e3ad1", "negative_id": "b1762b4e-ec9d-4fe4-8ca3-920323962f0b", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_47-18-2", "positive_id": "8b48aaff-cbe8-4ab3-b834-f5e8efe95cc4", "negative_id": "24fa7882-7b23-4a5e-9fd4-cf437aef8abe", "groups": ["G1", "G2", "G6", "G7"]}
+{"source_id": "live_multiple_509-149-6", "positive_id": "9c3a9e33-b995-4b49-9c38-6b7327e8b052", "negative_id": "9472e8f7-c763-4f7c-87d8-7e6ffb9ffb0e", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_simple_127-82-1", "positive_id": "7c2514f6-3fba-4eb1-9f27-fe7494826a24", "negative_id": "92a78cb4-b24e-46da-b0ed-d591832027b6", "groups": ["G1", "G2", "G3", "G4", "G5", "G6"]}
+{"source_id": "live_multiple_168-68-0", "positive_id": "299434a7-07e1-4758-964f-23aa93406b8f", "negative_id": "26845413-55b4-4363-b8f2-d49c7fac4a7e", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_1030-258-0", "positive_id": "596c2104-4bde-4c11-8937-2d0af1d2c26d", "negative_id": "1009da89-f0de-4a5c-8d9b-3fdebe62cc57", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_226-100-0", "positive_id": "c083e190-bdc7-4d99-85d5-88b9755819f6", "negative_id": "b299ad03-442f-4ad2-8ffd-86d903a0c0c4", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_468-145-19", "positive_id": "fca195e4-190d-4799-8743-78b7f1ce6e50", "negative_id": "8f824e37-852e-4af1-87a4-e7d2bb9a8730", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_35-11-1", "positive_id": "f0ae0618-95eb-42d4-a565-04471af40767", "negative_id": "12da269e-52df-4359-a2af-6065ec5b9bc2", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_797-175-3", "positive_id": "32a6e3d1-b363-4f02-aaf1-b4494a04968f", "negative_id": "c02eaa90-3c59-4eba-80ab-05f9bf081d43", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_796-175-2", "positive_id": "b86f6955-e209-4bf0-a8a0-dc08dcfee8e7", "negative_id": "0d04aeff-4e5b-406b-b6ff-ec7f1834ec07", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_811-176-2", "positive_id": "4ee521bf-dba3-448e-8a4d-19d734f04151", "negative_id": "994c95b6-6330-4238-ba03-b43f20bfca46", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_61-29-1", "positive_id": "ba43fd35-87b8-4750-99b7-94ea787d6988", "negative_id": "ed5fdd8d-48e9-4f63-b245-e9cdbb9b26ea", "groups": ["G1", "G2", "G3", "G6"]}
+{"source_id": "live_multiple_1017-246-0", "positive_id": "7d5d93e3-2efe-49a1-98a4-3b042b3fc9f5", "negative_id": "6f9f64bb-5d60-44ce-bcab-8b3b1f58c121", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_505-149-2", "positive_id": "3ca4acd7-a7c5-40d3-a1ee-c2385abb8346", "negative_id": "cc5c394d-df1b-4c1a-a031-982a8c3e5c43", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_228-102-0", "positive_id": "45b30f8f-9a91-4d39-813a-e5bbf08599dc", "negative_id": "4057cc0a-2037-43ff-88ed-cfee0feef8dd", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_620-160-0", "positive_id": "0c130d6c-5948-438d-bdde-8863792f40b8", "negative_id": "47130429-f441-4219-963a-3929f7f35b54", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_857-180-5", "positive_id": "e35308b2-d00b-4e83-8c41-b5c08b737251", "negative_id": "fd88ddab-6910-449b-b093-042845980b28", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_394-138-2", "positive_id": "853801d0-2ed7-4132-b058-b49fd9306e7e", "negative_id": "ecaad9db-d65a-493c-8aa1-fb2718d60fd2", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_57-26-1", "positive_id": "ecaa9395-5ccc-4baf-a02a-9cbae713fa79", "negative_id": "04b122d9-f0d4-4fe5-b60e-3735cce894d8", "groups": ["G1", "G2", "G3", "G6"]}
+{"source_id": "live_multiple_406-140-2", "positive_id": "eeac0b97-12cb-4223-86b5-188a405e0566", "negative_id": "d2ba1ba0-9a21-4876-88e0-96eeb00177f7", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_203-90-5", "positive_id": "483d1039-3ed9-44a7-8ea3-b42b7e4c8c3f", "negative_id": "de8ea933-6d68-4d3b-8586-5f1041ab9aba", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_simple_244-126-2", "positive_id": "0a3406ef-75a7-4f1c-bb1e-83dac742b9df", "negative_id": "9fc64140-7031-46e3-b50e-9380113e48ce", "groups": ["G1", "G2", "G3", "G4", "G5"]}
+{"source_id": "live_multiple_52-21-1", "positive_id": "7a9a7fb6-7ef4-403d-adbf-ff491d156aca", "negative_id": "0f984a3d-6d0b-4a7d-9c91-085fed09eab7", "groups": ["G1", "G2", "G7"]}
+{"source_id": "live_multiple_810-176-1", "positive_id": "6c154d09-5da9-4db5-acad-e174151dbcd2", "negative_id": "0e2f75bf-9808-4743-bf1a-70b2fe2971a1", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_194-116-2", "positive_id": "5ba042b3-a703-4918-8218-338f2f941063", "negative_id": "4ab0be58-691f-4237-850d-ba7c1c1ee93d", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_303-131-2", "positive_id": "dd8fe090-5323-4cbb-82c3-1c800118a4f5", "negative_id": "7a568f9e-da21-42ce-88b0-16c6c74f50f1", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_178-75-0", "positive_id": "6087de79-388f-4c2f-a6c6-703fcb740f5b", "negative_id": "97f5ac2c-8512-48b2-81bd-ede77bd9e59c", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_813-176-4", "positive_id": "49e1e2ee-40ed-4cdf-bf0b-130e916500ed", "negative_id": "8694c570-b268-45db-b856-a07cb739712b", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_simple_16-3-12", "positive_id": "032e04b9-6d03-4db3-b73d-badab7700e7d", "negative_id": "408820fe-6fdd-4ee4-9814-34d31d668db3", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_2-1-0", "positive_id": "a32f39d9-a1be-4851-8529-479b2c33cd1b", "negative_id": "8d9d62b1-8dda-48e3-9acb-b1c26a5767a7", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_801-175-7", "positive_id": "1ae46e94-72ae-4093-9a97-cdeac59e8c54", "negative_id": "73611a7d-f2fb-4e09-8e01-dcceeed0bdb3", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_597-158-3", "positive_id": "a0089ef3-50a8-43f5-b037-bbbed4ba1497", "negative_id": "4826b9c6-18fb-417a-865c-9c5750d4382a", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_1021-250-0", "positive_id": "4be78920-2788-4022-bf04-183112440760", "negative_id": "4d3e6431-3abe-42c2-85da-ccfb4513fda6", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_200-90-2", "positive_id": "6c8f7ce3-5780-45e5-bf10-b86b52310875", "negative_id": "149169b0-908a-4772-be64-9298c75ecbf7", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_73-36-1", "positive_id": "03a649ef-4aad-4eb9-9114-bbbbf9ca1cf9", "negative_id": "a69d49e9-4266-4c9b-981f-ac8d79632c96", "groups": ["G1", "G2", "G3", "G4", "G5", "G6"]}
+{"source_id": "live_simple_84-45-0", "positive_id": "18b38a38-6e8b-4536-89b1-46e43db2c17a", "negative_id": "245a1c91-c91f-4ec6-b8ca-c5171c151be2", "groups": ["G1", "G2", "G3", "G4", "G5"]}
+{"source_id": "live_multiple_407-140-3", "positive_id": "0ad24533-720f-48a0-9554-c574bba16d0d", "negative_id": "863cc58e-ad31-4fdb-aaf8-f178ae2cf6e8", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_463-145-14", "positive_id": "06b02366-5434-4d1b-995b-fada8f5401b6", "negative_id": "91a94535-67a8-4ef4-b2ab-26272ff94ddb", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_179-75-1", "positive_id": "22dc84b2-9359-4717-a685-409b5c28ef9c", "negative_id": "77f38bf4-fc26-43d7-ae2b-33cfc6d6614f", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_936-192-1", "positive_id": "75be28e2-2199-4006-95db-66771af4d332", "negative_id": "63c4b4e5-d4f2-42d6-a3f2-2182a80a792f", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_simple_193-116-1", "positive_id": "fbfc37d2-8a29-4f6a-977d-8870015533c5", "negative_id": "9bddddad-987a-4039-8c09-35c1f0456c29", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_804-175-10", "positive_id": "12c977a7-82c7-4d2a-960e-0a7d62edcb70", "negative_id": "c3e649b5-b7ca-4fea-bf98-2956968eb3f7", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_774-171-7", "positive_id": "5b5515b0-781c-46c3-bb80-49da38b2bca5", "negative_id": "fcdd414d-a9c3-4203-a4a0-2a0c44e32f10", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_680-163-5", "positive_id": "55cc92ee-e78e-42ab-9150-f24ade54abf1", "negative_id": "1e9d0893-771b-4edc-b9f4-634c9fcf0b6c", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_575-156-1", "positive_id": "ebe86491-ec22-43f7-80d2-ffc6345e4b24", "negative_id": "8b6d7693-c232-4962-a61c-c688efbb40b0", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_31-8-1", "positive_id": "a4367e57-71fd-4c1e-8bab-44a2992cd9e8", "negative_id": "cee4ad50-cbca-490c-be4a-9f28ee5f9429", "groups": ["G1", "G2", "G3", "G4", "G5", "G6"]}
+{"source_id": "live_multiple_527-151-3", "positive_id": "356b58c0-5a02-41e3-a888-7827a6985d41", "negative_id": "e14f11d1-b3a4-419c-993e-a5469b8c0423", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_384-137-2", "positive_id": "5bf2cadc-9baa-4a1a-aef5-2501264b18e5", "negative_id": "0ad5a31d-b541-4fa4-b21d-597f6b299ab4", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_175-72-1", "positive_id": "a089d863-3343-42ad-a18d-69260a520907", "negative_id": "6463a40f-e360-43ca-baa0-c22b3cef666c", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_717-165-4", "positive_id": "30ecafe9-9830-4e41-a936-e71fa3293c98", "negative_id": "71956353-18ed-4e0e-abf0-e904066f09cc", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_simple_86-47-0", "positive_id": "0298d018-53d4-4c57-a0d2-1160605dbd62", "negative_id": "b370a4f8-8658-4547-b860-b6ff8f82ae18", "groups": ["G1", "G2", "G3", "G4", "G5"]}
+{"source_id": "live_multiple_572-155-12", "positive_id": "18c51a04-5161-4e35-be11-6e85d172d696", "negative_id": "c77c8b8e-0757-415f-98e0-46c14e430a7a", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_236-106-2", "positive_id": "50a6a017-07cb-45df-9b2c-72223eb75bb4", "negative_id": "250501a9-cc76-41d2-9360-af786ff2dad5", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_898-185-8", "positive_id": "58f497e4-a7d9-48a4-98af-2acc09f5a288", "negative_id": "9aa94abc-8ec6-4ef4-99cf-2f3202afcbd8", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_simple_39-16-0", "positive_id": "3aa38d54-4b34-4f02-874e-696b1830473e", "negative_id": "8e5a4c6a-c691-440f-bb90-9b9bb16add04", "groups": ["G1", "G2", "G3", "G6"]}
+{"source_id": "live_multiple_393-138-1", "positive_id": "5262bc35-2db0-49b2-a37e-c15d093485b4", "negative_id": "a95299df-0374-4896-baab-c663fb5fa229", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_740-168-2", "positive_id": "15f522e2-25ee-455d-b154-6a01b157c2ef", "negative_id": "a92b44dd-dec2-4e3c-b329-ff9f6373381f", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_simple_4-3-0", "positive_id": "7cbd8665-7660-4b11-8aac-020c401209b8", "negative_id": "e0a55690-ac15-4152-83b5-d936cbeff56c", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_729-167-0", "positive_id": "15e66093-c0a5-4c85-b26f-7659756dc026", "negative_id": "7839c669-e340-4536-abb2-b4096761669e", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_872-182-9", "positive_id": "fe3935ee-91e3-444a-a1aa-f1fdf8cb07b7", "negative_id": "4d4f03c4-94ba-41ec-8fd0-6e030637c4c7", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_901-185-11", "positive_id": "b0f146fc-625a-424c-b62b-04d60600ed44", "negative_id": "f543aae0-e326-43ca-bb31-760dfd3d90ec", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_99-42-3", "positive_id": "aedb703a-0a6f-43d5-afaa-80c81380f640", "negative_id": "ed57ee2a-b959-4e88-ab75-4e5a118cb5b2", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_165-65-1", "positive_id": "67a4cd70-cbcf-4525-a833-70160659cf0c", "negative_id": "0237c981-34a3-45f5-bbf0-7c5067cc1b72", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_252-134-0", "positive_id": "c4cf7f11-b6c2-437b-a327-60b9f5275f5f", "negative_id": "93efedb7-dc4b-450d-9ee8-31465ba51f1e", "groups": ["G1", "G2", "G3", "G4", "G5", "G6"]}
+{"source_id": "live_multiple_1008-237-0", "positive_id": "e9e5c091-f7c4-4a52-b849-a57d826da774", "negative_id": "4c931a16-f927-4b67-a2d2-0f5047ac0c98", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_601-158-7", "positive_id": "66f0d134-0285-492a-9d58-68f4c6163a80", "negative_id": "a35c9674-4b14-44dc-bb92-6693352fefac", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_618-159-11", "positive_id": "90c427f1-cf14-42a9-abd7-0fa36eb51be1", "negative_id": "8b55324a-7efe-4db3-9289-c7b91ec6d1eb", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_simple_248-130-0", "positive_id": "ac6a3ee3-22a5-4c32-b2d0-f43ff14781f9", "negative_id": "e97e26d8-8d6f-432c-b4e0-6afa8cb53680", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_simple_30-8-0", "positive_id": "69c13a48-3e05-4d8b-8dbc-6acfd8ad2f49", "negative_id": "0500165c-55a4-4e43-81c2-4d1509918a24", "groups": ["G1", "G2", "G3", "G4", "G5", "G6"]}
+{"source_id": "live_multiple_902-185-12", "positive_id": "4f5f7bad-66ca-450a-b35e-066e7a48103c", "negative_id": "f559b5fc-b35e-4b08-a35b-5e7c30b4f7d8", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_769-171-2", "positive_id": "3c726fda-5569-4b7c-a8d6-64bbaec3e2e5", "negative_id": "3982d3cd-52c2-4b50-9296-6d3aeb650adc", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_526-151-2", "positive_id": "fec70dfe-f584-4e12-9653-b15fb159f926", "negative_id": "f4bbdce6-5c0a-45c3-ba11-5f329feabd49", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_925-191-13", "positive_id": "aaaeb68a-8200-487d-877e-5ee87726a74c", "negative_id": "0454f946-ab41-41f5-9a7e-c966a75bc4f5", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_954-202-0", "positive_id": "0539d5b0-f6de-46d4-bd5d-744a78e74cf8", "negative_id": "a8824b11-5ce7-4871-bbf5-dfe7588c943c", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_301-131-0", "positive_id": "8aabc570-ab07-47ac-a6c5-bd1c83bd2a34", "negative_id": "f5b80e70-c002-4e06-802f-e7db5aac77b2", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_185-80-0", "positive_id": "a67c3cb7-9a41-4109-8a41-f21a77175933", "negative_id": "8c1247a7-72b3-4388-b4eb-c9fc75f19584", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_990-221-0", "positive_id": "7aebadf0-e5c5-43b7-89e5-db14461ae997", "negative_id": "d605702e-2b1f-44e0-a17f-68e8f9b9d103", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_191-85-0", "positive_id": "d0593689-2936-4fc5-b140-ecffa3f7eba7", "negative_id": "fa4c1fd1-4e04-4702-a755-f57d51ec2329", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_957-203-1", "positive_id": "81709017-bd23-4f30-b225-55e52c4b530c", "negative_id": "97d6314c-2033-4852-98fb-0ac4211bee26", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_472-145-23", "positive_id": "677b8954-cba4-4c7d-9c6d-fe52c9bfe6ab", "negative_id": "3876e568-b745-4f93-9f6b-64bc9844b88c", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_602-158-8", "positive_id": "9a116bb2-d580-48bd-b1b1-6082f5e18775", "negative_id": "1d17c2f9-08de-4ffb-91d6-c956913b2685", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_764-170-2", "positive_id": "a3273832-66c9-47f3-9e41-0795d2111784", "negative_id": "ac080994-8c85-4d95-a02b-e242c78250e7", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_770-171-3", "positive_id": "59141ffc-581b-4e68-a371-51e2dd947ffe", "negative_id": "09787f6d-fe4a-4897-8a05-26fc199e9880", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_739-168-1", "positive_id": "438485bc-702a-4f87-bd86-959bf823ed0f", "negative_id": "9bb8b8ea-cb15-4061-9312-074014b14d05", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_273-127-8", "positive_id": "6b71c238-af12-48c5-8929-5853e341e0e5", "negative_id": "aef72561-d03d-4914-aa57-6fc258e65e7c", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_65-26-1", "positive_id": "31cd5d19-c7eb-4066-87fa-ce541232e520", "negative_id": "8ba85ecf-a614-43f3-b28a-30ec2fa6cae6", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_807-175-13", "positive_id": "393b9420-d93c-4e25-a366-0d3fc436c710", "negative_id": "e81f8b09-439a-4411-8f97-7b9022d622d2", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_485-147-0", "positive_id": "62f72980-e773-4d7e-955f-f7a96d4d8fc5", "negative_id": "4b0d8a2d-36bf-42b0-be3e-ea87c61f05d3", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_404-140-0", "positive_id": "67d63386-e609-451d-a3cb-fd16ac0a5a30", "negative_id": "27b5e9b1-c8fb-40ae-b546-a2c9d48bebef", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_191-115-1", "positive_id": "532ef017-41a1-41fb-a038-ad7d14a72b7a", "negative_id": "4c7f9270-5974-4950-8aec-73a66e75b2a4", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_968-210-0", "positive_id": "c4a6ed72-3895-4270-8a20-5805ba39d0d4", "negative_id": "eaafba16-7cdb-4807-87e0-160cc99b92ff", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_56-22-3", "positive_id": "f62bf398-a8b3-4a9a-8cbc-373971d99409", "negative_id": "13d9e147-3ced-4a8c-ab73-baa7abebe29a", "groups": ["G1", "G2", "G7"]}
+{"source_id": "live_multiple_411-141-0", "positive_id": "afffc3fa-6b93-42db-9d0f-a7a6d944f8bb", "negative_id": "84538c22-812a-491f-86ce-35e1e3edabd4", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_68-32-0", "positive_id": "0c99c3ad-6808-47f7-bb4e-240b298e0a6e", "negative_id": "19a16963-0373-4761-a22f-e0d4ee7be310", "groups": ["G1", "G2", "G3", "G6"]}
+{"source_id": "live_multiple_724-165-11", "positive_id": "de38a380-a212-4efb-92ec-8ef84f55fc13", "negative_id": "d75ba9cc-58aa-4889-b415-2b1d43768d95", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_382-137-0", "positive_id": "42bd522a-89b6-4881-941a-d2269ff04b90", "negative_id": "94f5aa3f-5dae-4e9a-b3c6-13e8fa1e7720", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_849-179-3", "positive_id": "1383dbed-cc06-4228-a3cd-f30f7205f1a2", "negative_id": "a5f2a94e-f31f-411b-88b9-cac937598ebe", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_546-152-8", "positive_id": "0687ba3a-0bad-4cef-9ff7-fa72a3f4865e", "negative_id": "edb2d000-281a-4af0-bb1b-87ffe452532d", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_812-176-3", "positive_id": "8505508a-ebce-46cb-aaf0-717164499006", "negative_id": "b0e713de-929b-44e6-a743-94fe45b368d7", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_300-130-9", "positive_id": "c008c608-f377-49ae-bd47-ac1109c235e6", "negative_id": "1ed5e77d-499c-45f8-8ee0-4421db2116d4", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_713-165-0", "positive_id": "515f4f7e-e08f-4496-b455-e2c4df87ac13", "negative_id": "b17f93d2-fcf3-4405-8c44-a98c6e0a3c5b", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_221-95-0", "positive_id": "5bef50e8-6b78-4fcd-ac50-d1b20fde3f40", "negative_id": "7a86baa2-1ebf-4850-82e2-4e2f7b72fe46", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_simple_17-3-13", "positive_id": "b8fcaed2-2921-4d64-8da2-3995826e2082", "negative_id": "4e644d8f-1c33-4e99-ad33-b6fac7e09a70", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_773-171-6", "positive_id": "3dd89a70-3245-403e-b93d-2465ae362c05", "negative_id": "633e7898-7e6c-4517-a69f-9ade14d14d46", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_98-42-2", "positive_id": "c553a311-e629-4da4-9472-ee3060b7c760", "negative_id": "fa67586c-3c0c-4d08-a71c-6d7780a8208a", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_798-175-4", "positive_id": "cf3973db-1efb-4dc5-b64d-a9da1095e7cf", "negative_id": "fc6dc806-3575-4549-bd1f-7cc47269ca53", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_378-135-2", "positive_id": "818c5390-fd0b-4128-833d-847cb36538a0", "negative_id": "d12a9b50-2958-4355-9ea2-61d26aba875c", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_806-175-12", "positive_id": "066131ca-c626-4321-87f5-82757aae9fbe", "negative_id": "98705004-18a2-49bb-8e64-596ad0a8e8cd", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_272-127-7", "positive_id": "84c24252-2ea3-4dbf-a488-2b29bfb7c8d4", "negative_id": "30ba149e-3abd-40ec-9dc0-b5d1ce20a5c3", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_423-141-12", "positive_id": "97567f9f-dbc0-4d36-b06a-885d2d6e6f60", "negative_id": "3c06b47a-0df3-4f45-8265-13ad82b8ad4b", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_451-145-2", "positive_id": "ffba27ec-540a-4f54-9d72-448219106f9b", "negative_id": "c4b86a28-d85d-477d-806a-c460458311b8", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_214-91-8", "positive_id": "17ff7b0f-ab47-45ba-8673-0521657c135a", "negative_id": "d3ae548e-95cd-4365-8e0f-1b6b6419b4bd", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_445-144-5", "positive_id": "616f3498-9764-4c41-a82c-538861c205da", "negative_id": "3e1ded3d-48bd-4ffb-95fd-27d8bf4e6d94", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_795-175-1", "positive_id": "0d0ac112-8b07-46b7-b4f1-fa433081eecf", "negative_id": "63d47b26-534d-4862-af6b-d8574bc854c9", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_542-152-4", "positive_id": "eb9c02ba-ccdc-465e-9838-3ad4ef267264", "negative_id": "d744ae27-2707-41b4-aec1-83ac4ecd5e98", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_simple_1-1-0", "positive_id": "a74f22a5-43f6-4502-8c1d-43a1aba2b17f", "negative_id": "4d9bde24-d1d8-40cb-980f-a7ff8629bbd4", "groups": ["G1", "G2", "G3", "G4", "G5"]}
+{"source_id": "live_multiple_1005-234-0", "positive_id": "791d3ac7-224d-4dc6-80dd-4517a0dd922c", "negative_id": "54b32cdc-239e-4f9e-9ade-a6d6feb2ce9b", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_161-63-0", "positive_id": "d2e11124-2806-49f3-8623-b75ec45a16a0", "negative_id": "14449815-0e2f-4994-95f0-2d2ee920fdd9", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_simple_119-75-0", "positive_id": "39c9e3e8-c375-4ba4-a340-080e0f2732ad", "negative_id": "cad5a8b3-2474-466b-8221-d1a118f09ed6", "groups": ["G1", "G2", "G3", "G4", "G5"]}
+{"source_id": "live_multiple_932-191-20", "positive_id": "5cae3dc9-934c-4f5e-8949-84264178871c", "negative_id": "b3207ea0-5227-4f9f-8632-1034c51f61da", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_389-137-7", "positive_id": "d48dac6d-cc53-427a-a142-08cfb643f66d", "negative_id": "42e11a3b-0b3a-4690-9beb-7ab65d3ac1cc", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_293-130-2", "positive_id": "aac4160b-ce18-45c7-9ce7-05eebfb04c06", "negative_id": "8bfd75ae-5cc3-46a6-8dba-bc50b699a3a5", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_802-175-8", "positive_id": "e5e848c2-2cdf-4e6b-a808-a2ed3e7065ee", "negative_id": "43e072db-d19d-45b9-80b0-7ae2cf292858", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_969-210-1", "positive_id": "47e5be90-ed6b-4d00-8b58-8e6b0ee94934", "negative_id": "a189bf3c-f0d0-4bdc-ada0-6f05658b89d4", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_97-42-1", "positive_id": "e152e6cf-5e49-45f4-b18b-7660c57aff0c", "negative_id": "e3012904-d812-4f51-9023-fb4a0275e4db", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_816-176-7", "positive_id": "6c987c6f-1b71-4ffc-90a2-159e0a7c7f4f", "negative_id": "8449885a-eca2-463f-a23e-052d4e33499c", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_253-117-0", "positive_id": "db6d500f-b265-4860-afb4-25ff392e5235", "negative_id": "a8a175a3-3e28-4cca-bd33-e572a884b31b", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_744-168-6", "positive_id": "18d4d35b-9ef1-4098-be0f-dd6f5cb5531b", "negative_id": "8cf4e559-f310-4c29-b06b-746f6f750124", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_439-143-0", "positive_id": "00f31cfd-4346-425c-858c-6753ac16544f", "negative_id": "f06053da-d8b3-4aaa-a387-9ed8bd3a14d0", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_778-173-0", "positive_id": "5a1ea2fc-9f1f-4614-b1b0-a68f37af54d9", "negative_id": "ee619534-5e2f-4455-9ba6-f5ade414e0d1", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_790-174-4", "positive_id": "bc955199-4c5a-4a91-b262-8260987228c4", "negative_id": "36a14b9e-48d7-48b1-8bb1-a68b7ddba74f", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_391-137-9", "positive_id": "6144cd1c-2832-4ad5-97cb-7cb26a007379", "negative_id": "f4c92093-7054-46e6-8216-3be5aaa66efc", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_723-165-10", "positive_id": "179ef0c8-d141-4876-9543-9e00331eb840", "negative_id": "65564798-a8e3-449f-9362-9e839957370e", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_100-42-4", "positive_id": "60f435df-dcea-4199-8db3-a01b757e759c", "negative_id": "c9082f75-02cc-41b1-9e8f-902ecaba9d72", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_456-145-7", "positive_id": "6649c08d-0e06-4ce4-909e-b99364b5f13c", "negative_id": "73467598-b356-4673-be84-76d75d9df994", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_173-71-2", "positive_id": "f4cbc4bd-9fea-4c9d-9da9-a5d3f52af1d6", "negative_id": "e024cddc-5273-439e-9c65-51bfa20be71b", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_714-165-1", "positive_id": "dfcff372-6764-419c-907b-78add3f03e31", "negative_id": "47651460-d3a7-408c-865b-c6577a1421f2", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_544-152-6", "positive_id": "53b39a7b-0af6-4824-acde-b15086bcf98a", "negative_id": "28aee2e0-a221-471c-98cb-11d56321b4e2", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_883-184-0", "positive_id": "d55585f4-dbe7-4697-b580-840aab9ea4ba", "negative_id": "198c8c85-fd98-46da-8eb0-f3042145e451", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_49-19-0", "positive_id": "07721673-5ac1-4412-b3fc-a543f863e616", "negative_id": "8fed283c-5c71-4036-918e-1c1ae5973add", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_376-135-0", "positive_id": "3658481f-805a-448d-aa7e-41f17f335606", "negative_id": "d33822ba-fce1-49f6-95a0-0d968a117297", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_simple_103-61-1", "positive_id": "de7d1300-7829-45e3-b1fc-a81490dc6afa", "negative_id": "3474b37c-a6a2-45bf-bc93-dc032736300c", "groups": ["G1", "G6"]}
+{"source_id": "live_multiple_421-141-10", "positive_id": "13e38544-1b15-46b9-bfe2-90c0346004c8", "negative_id": "61d5e2d2-6c45-4fd2-a5e6-9f7d7b373522", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_437-142-3", "positive_id": "a3218120-9d5d-44d2-a7c9-135db004db98", "negative_id": "90100f23-46b0-4265-9736-f20967ff0888", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_158-61-0", "positive_id": "0403b63b-ea8c-4871-9a2a-7745942e91c3", "negative_id": "aa786438-6124-47f9-a0f1-d08d2da24e8f", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_462-145-13", "positive_id": "ac5e94a8-dacb-4c98-95ac-0f7cdb4c38b4", "negative_id": "88a31cb9-fa2f-49ec-a3e6-a5db31f86b2e", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_simple_125-81-0", "positive_id": "9d4630d9-82da-4ed0-b686-dd405dc43b3f", "negative_id": "b495630a-bd40-4afb-aa2b-b18ee0f456c4", "groups": ["G1", "G2", "G3", "G4", "G5"]}
+{"source_id": "live_simple_202-116-10", "positive_id": "7a606943-36c9-45c9-832a-8e9faf74fb90", "negative_id": "8f2a242f-b5dc-47d0-a600-82ca3d48830d", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_417-141-6", "positive_id": "23123feb-5cc7-4156-89ba-1c54f87a9f48", "negative_id": "37063868-ea37-4f40-8ade-f497a2620a93", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_914-191-2", "positive_id": "dfd37224-8d90-40c6-873c-925a4c800559", "negative_id": "bdd02d5f-3b64-44bd-ac7a-feea9e6749be", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_simple_121-77-0", "positive_id": "7a10bd49-22dd-4b22-a4d9-f46dd77b3b8f", "negative_id": "90b6a359-89bb-4a9d-85a1-8b68f8969d22", "groups": ["G1", "G2", "G3", "G4", "G5", "G6"]}
+{"source_id": "live_multiple_208-91-2", "positive_id": "4fc6e7f6-d390-4181-a9a5-cc6771f7df19", "negative_id": "457c9329-0f3b-4fd1-beee-f9d9dcf4fd88", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_58-27-0", "positive_id": "41bc118b-243b-4290-acaf-f34596cb7cfe", "negative_id": "0a822271-0e12-4d5f-a4f3-35d92b17d3fc", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_418-141-7", "positive_id": "04eb8488-51e4-4ded-964f-fac83523113b", "negative_id": "43485203-94ea-4ae1-a88b-4fbb9e3cb618", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_simple_192-116-0", "positive_id": "b2201bcc-78ff-40d4-86e2-2718e9dc4f93", "negative_id": "1e6d79d1-c592-498f-8df7-288b4e7cc460", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_814-176-5", "positive_id": "5b968198-07ad-41ba-a785-81b3e5806677", "negative_id": "0d5f08c1-b9d8-4804-a9cd-3cd7729356da", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_211-91-5", "positive_id": "380032b9-99fc-428d-b782-313704b4d5f0", "negative_id": "3ebec019-0fc9-47d1-9f91-37d0437d33d2", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_991-222-0", "positive_id": "2a0bda66-6118-4582-a5ef-d80b01d3da39", "negative_id": "458f688f-3e92-422e-97d6-7535131658f4", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_906-186-3", "positive_id": "272e8f7e-91f8-4d35-8e87-c2d7755a6378", "negative_id": "0edac348-8d68-4222-9e45-447232e44445", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_34-11-0", "positive_id": "3da184dd-b90f-40aa-b8ae-f8114da40278", "negative_id": "eb4f9654-b9ab-42dd-a9ca-cf1bf458ff32", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_20-4-0", "positive_id": "1633016d-d449-4a63-a384-8d105176afb1", "negative_id": "855e8a6c-d325-4f6e-849f-58a3896dccd9", "groups": ["G1", "G2", "G3", "G6"]}
+{"source_id": "live_multiple_992-223-0", "positive_id": "984a635a-0f0d-47d9-9470-63b096f3a93a", "negative_id": "736b5c1b-3fff-40aa-8dc9-576f82b20cb4", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_204-116-12", "positive_id": "462a653c-88ec-4282-bc46-d81b99a20571", "negative_id": "bcc793ec-3a8e-445e-9e49-f3a58863f6bb", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_765-170-3", "positive_id": "236f3df2-0fc8-4733-ad63-c1af1ee53bf7", "negative_id": "6eecb170-76f2-4ff2-b356-3763a8615cd4", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_simple_206-116-14", "positive_id": "69708cbc-f0da-4eef-b8c4-216aa51f5bd2", "negative_id": "b490e1c8-4370-4caf-aab4-30a4860b5a4a", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_290-129-5", "positive_id": "69eca28d-ca37-46a5-8325-1e0118b305eb", "negative_id": "75b0ebdf-07a6-4167-9054-c30fca8b892b", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_521-150-9", "positive_id": "606715fa-6efe-4307-85f9-23295806867c", "negative_id": "cea82102-50d4-4b30-be0d-998a09bf13e1", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_simple_195-116-3", "positive_id": "624bd2ad-5943-40ed-a86b-e931127a831f", "negative_id": "f863e7ec-3d06-4a16-9777-6a98fba08e92", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_815-176-6", "positive_id": "c7c4e50a-20da-4547-8e51-227fa4653259", "negative_id": "ee85089b-124c-42dd-86e5-ff54dd8d1ec4", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_799-175-5", "positive_id": "2901bc22-f611-40d2-986f-8261dc885437", "negative_id": "74269965-9bda-48bc-b645-5558baf472a2", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_868-182-5", "positive_id": "6103f69d-5d6b-4c09-9fdb-3283c5d9781b", "negative_id": "b4aeb2d4-4930-492c-b338-e4bb4194fa63", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_256-120-0", "positive_id": "fa519479-0a0c-49b5-86ea-4cc030a5ac8a", "negative_id": "908c8aa6-c8ba-4884-b5bd-5e86e1fd616d", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_725-166-0", "positive_id": "da075b87-b1ac-4a1d-9428-70f8bcecd6d9", "negative_id": "7dfb712c-e12b-4156-b3d3-f0b36ee992e2", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_40-15-0", "positive_id": "ba3572cc-29e2-46fb-b1f3-6dc848a91a29", "negative_id": "565487c5-d41a-4204-aa6f-b070719c28c4", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_772-171-5", "positive_id": "87bbc40c-eaf7-4fe3-9f70-c8fd4e0d500b", "negative_id": "c1fbb0c7-959f-47ab-a9b7-ae4ee0a2a633", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_615-159-8", "positive_id": "093b9789-b6e4-4336-a126-71ca18c054bf", "negative_id": "473d966a-4660-4cbb-bca2-4ac077de001d", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_294-130-3", "positive_id": "4e46d71e-9774-4c5d-9909-a7fc08599809", "negative_id": "19e84158-cf09-4c81-bfa6-b0eb20669b7d", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_289-129-4", "positive_id": "8aa62c38-7559-4e05-8330-946ae92ed9e2", "negative_id": "3b17cc39-6b87-4621-a63a-8a4a9ca1fb4b", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_122-46-1", "positive_id": "77c8c1cf-f82a-410e-b1fd-8ac73da40ab7", "negative_id": "29708c60-1240-4ba7-802a-dce8eff5b46e", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_42-16-1", "positive_id": "e4ef6ce3-5074-4027-ba7a-778fcc95ad63", "negative_id": "35fe90d4-6224-4e84-b6e9-3de8956dc39a", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_43-16-2", "positive_id": "6d3cb6d2-9647-480d-91b5-aafe07c49d56", "negative_id": "9d466f48-13a4-4b08-90a1-504d55cda592", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_525-151-1", "positive_id": "c1a10e07-5030-4234-a5c4-1e348b2f5d47", "negative_id": "cd436f56-9eac-4a0e-99aa-8dfa7b594db8", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_768-171-1", "positive_id": "a1a73a01-fbf5-4273-93e6-510ead55864c", "negative_id": "1c7c43e2-40d5-4999-ae34-3b3a3985bf6e", "groups": ["G1", "G2", "G3", "G7"]}
+{"source_id": "live_multiple_116-45-1", "positive_id": "e08368c3-dc3b-443e-b51a-0d0fda18eabf", "negative_id": "e02510f1-673b-4807-b8ea-0d650d29dc09", "groups": ["G1", "G2", "G3", "G4", "G5", "G6", "G7"]}
+{"source_id": "live_multiple_719-165-6", "positive_id": "d2712020-767a-45c4-b7c7-b686e0fd1adc", "negative_id": "42f1b534-701d-49bc-adff-c9dcfc5eb860", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_simple_59-28-0", "positive_id": "a27a4a00-5e53-454f-bd84-6860c6bddbac", "negative_id": "83166ffd-3524-4531-8706-ac2c6ecd9fd8", "groups": ["G1", "G2", "G3"]}
+{"source_id": "live_multiple_896-185-6", "positive_id": "ab5bbf43-5896-4c1a-b693-7a6e966b9531", "negative_id": "e41e7c57-da94-4e4a-be4d-6276c6d0bfa8", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_809-176-0", "positive_id": "c7cee21c-9d1e-4163-b5d0-2605c4e163b7", "negative_id": "03efea84-ec9c-4c72-a8c5-ac7bf69baf56", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_163-64-0", "positive_id": "89e69ead-7406-40a7-9c18-56c3bb8a483d", "negative_id": "3260a3e4-0cf1-4179-aa55-056400442875", "groups": ["G1", "G2", "G3", "G4", "G5", "G7"]}
+{"source_id": "live_multiple_893-185-3", "positive_id": "ce70986a-db5c-4415-b53a-0f70336e4534", "negative_id": "7235fbcc-ca7b-4653-92e2-ac688b4a5367", "groups": ["G1", "G2", "G3", "G6", "G7"]}
+{"source_id": "live_multiple_385-137-3", "positive_id": "bab23c4e-0f49-4766-9546-91e46982d6cf", "negative_id": "69236741-68c9-463a-bee5-fe2143089535", "groups": ["G1", "G2", "G3", "G7"]}

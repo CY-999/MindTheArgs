@@ -1,0 +1,33 @@
+[project]
+name = "mindtheargs"
+version = "0.1.0"
+description = "Decision-aware reinforcement learning and counterfactual action discrimination for tool use"
+requires-python = ">=3.13,<3.14"
+license = "Apache-2.0"
+dependencies = [
+    "httpx==0.28.1",
+    "numpy==2.5.1",
+    "pytrio==0.2.11",
+    "tqdm==4.68.3",
+    "transformers==5.13.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.9,<1"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+
+[tool.ruff]
+line-length = 105
+
+[project.urls]
+Repository = "https://github.com/CY-999/MindTheArgs"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B023"]
+
+[tool.ruff.lint.per-file-ignores]
+# Preserve exact type comparisons from the local BFCL checker.
+"mindtheargs/evaluation/checker.py" = ["E721"]

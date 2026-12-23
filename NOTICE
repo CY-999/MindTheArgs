@@ -1,0 +1,52 @@
+MindTheArgs
+Copyright 2026 MindTheArgs contributors
+
+Code and modifications
+----------------------
+This distribution includes modified portions of the ToolRL experiment in
+Datawhale's agentic-rl-lab, distributed under the Apache License, Version 2.0.
+https://github.com/datawhalechina/agentic-rl-lab/tree/6065110c457832bf37b2a205c89cabba9bffb7b7/experiments/toolrl
+
+The training loop, reward, prompt protocol, data conversion and BFCL evaluation
+have been reorganized as a Python package with English documentation, local
+metrics, a shared evaluation entry point and a fixed-order data loader.
+MindTheArgs adds the decision-aware advantage estimator, counterfactual
+action supervision, calibrated routing, paired evaluation and analysis.
+
+The Python AST checker is derived through that project from the Gorilla / BFCL
+authors' implementation under Apache-2.0. It is restricted to Python tasks
+and omits model-dependent function renaming. See mindtheargs/evaluation/checker.py.
+https://github.com/ShishirPatil/gorilla/tree/f7cf7359b7ac615a0b294831c5ba2bc95ee4a000/berkeley-function-call-leaderboard
+
+Data and illustrations
+----------------------
+The software license does not supersede the terms of upstream data or models.
+The release contains selection IDs, reviewed counterfactual edits, a worked
+example and derived measurements. Raw source datasets are retrieved separately.
+
+When2Call by Hayley Ross, Ameya Sunil Mahabaleshwarkar and Yoshi Suhara,
+NVIDIA, 2025. CC BY 4.0. The training edits adapt preference examples, and
+evaluation pairs link test MCQ variants for free generation. The motivation
+illustration adapts live_multiple_460-145-11 and reformats the predicted call.
+https://huggingface.co/datasets/nvidia/When2Call/tree/0582f7749df63a96fdc3070932e83e72396ace53
+
+Glaive AI, glaive-function-calling-v2. Apache-2.0. Training edits omit or
+abstract required information and sometimes combine user clarification turns.
+https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2/tree/e7f4b6456019f5d8bcb991ef0dd67d8ff23221ac
+
+System 1 Agents evaluation data by Eleftherios Tzanis and Michail E. Klontzas.
+CC BY 4.0. The static single-tool subset filters agent-provided output
+directories and fields with applicable defaults when building action menus.
+https://huggingface.co/datasets/eltzanis/system1-agents-eval/tree/fba240c17cfd31189936562302b00e0e2185d3b5
+
+CC BY 4.0 terms are available at https://creativecommons.org/licenses/by/4.0/
+The Apache License, Version 2.0 is included in LICENSE.
+
+ToolRL by Cheng Qian et al. Training and test manifests refer to the original
+4K release. See the source for the data origins and applicable terms.
+https://github.com/qiancheng0/ToolRL/tree/657356556095282f5ceaeb59130fbf1577c15477
+
+Berkeley Function Calling Leaderboard v4 Non-Live by the Gorilla / BFCL team.
+The downloader references the pinned upstream task and possible-answer files.
+Model weights, full source files for datasets, raw completions and hosted
+training artifacts are excluded.

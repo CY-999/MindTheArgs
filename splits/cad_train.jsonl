@@ -1,0 +1,303 @@
+{"source_id": "g3568", "intervention": "removal", "field": "interest_rate", "negative": "Hi, I need some help with calculating my mortgage payment. I have a loan amount of $200,000 with a loan term of 30 years.", "tool_name": "calculate_mortgage_payment"}
+{"source_id": "w1270", "intervention": "source_pair", "field": "dict2", "negative": "Merge the dictionary {'a': 1, 'b': 2} with another dictionary.", "tool_name": "merge_dictionaries"}
+{"source_id": "g5540", "intervention": "abstraction", "field": "num1", "negative": "Hi, I need help with some calculations. Can you add a number to 67 for me?", "tool_name": "add_numbers"}
+{"source_id": "g399", "intervention": "abstraction", "field": "number", "negative": "Hi, I need to calculate the factorial of a number. Can you help me with that?", "tool_name": "calculate_factorial"}
+{"source_id": "w7305", "intervention": "abstraction", "field": "period", "negative": "Get the stock time series data for Vanguard Total Stock Market Index Fund (VTSAX) for a particular period.", "tool_name": "stock_time_series"}
+{"source_id": "g4156", "intervention": "removal", "field": "location", "negative": "Can you find some nearby restaurants for me?", "tool_name": "find_nearby_restaurants"}
+{"source_id": "g2252", "intervention": "abstraction", "field": "number2", "negative": "Hi, I need to find the greatest common divisor of 48 and another number. Can you help me with that?", "tool_name": "calculate_gcd"}
+{"source_id": "g5153", "intervention": "abstraction", "field": "revenue", "negative": "Hi, I need help with calculating my profit. It cost me $300 to make a product that I sold.", "tool_name": "calculate_profit"}
+{"source_id": "w5161", "intervention": "abstraction", "field": "period", "negative": "Show the stock time series data for Microsoft (MSFT) for the period I'm studying.", "tool_name": "stock_time_series"}
+{"source_id": "w1383", "intervention": "abstraction", "field": "checkout", "negative": "Is the 'Queens Hotel' in Berlin available for a stay starting March 13, 2022?", "tool_name": "is_hotel_available"}
+{"source_id": "w3190", "intervention": "source_pair", "field": "is_id", "negative": "Retrieve information for the product.", "tool_name": "get_product"}
+{"source_id": "g1122", "intervention": "abstraction", "field": "number", "negative": "Hi, can you help me calculate the square root of a number?", "tool_name": "calculate_square_root"}
+{"source_id": "w8563", "intervention": "abstraction", "field": "is_id", "negative": "Fetch a specific joke by ID from the Manatee Jokes API.", "tool_name": "get_by_id"}
+{"source_id": "w8950", "intervention": "source_pair", "field": "is_id", "negative": "Retrieve details for the IT certification.", "tool_name": "get_by_id"}
+{"source_id": "g4780", "intervention": "clarification", "field": "image_url", "negative": "Hi, can you help me analyze an image?", "tool_name": "analyze_image"}
+{"source_id": "g2354", "intervention": "removal", "field": "location", "negative": "Can you help me find a hotel for the dates 2022-05-01 to 2022-05-10?", "tool_name": "find_hotels"}
+{"source_id": "w2972", "intervention": "abstraction", "field": "chunk_size", "negative": "Divide a list [1, 2, 3, 4, 5, 6, 7, 8] into fixed-size chunks.", "tool_name": "split_list"}
+{"source_id": "g4756", "intervention": "abstraction", "field": "from_unit", "negative": "I need to convert a distance of 10 to kilometers. Can you help me with that?", "tool_name": "convert_units"}
+{"source_id": "g926", "intervention": "removal", "field": "duration", "negative": "I just finished a run and I think I burned around 200 calories. Can you track this for me?", "tool_name": "track_fitness_progress"}
+{"source_id": "g1307", "intervention": "removal", "field": "width", "negative": "Hi, I need to calculate the area of a rectangle. The length is 10 units.", "tool_name": "calculate_area"}
+{"source_id": "w1948", "intervention": "abstraction", "field": "collectionid", "negative": "Download a ZIP file of images from a collection by ID.", "tool_name": "download_zip"}
+{"source_id": "g182", "intervention": "abstraction", "field": "text", "negative": "Can you tell me how many words are in my text?", "tool_name": "check_word_count"}
+{"source_id": "g2209", "intervention": "removal", "field": "current_location", "negative": "I need to find the nearest gas station. Can you help me?", "tool_name": "find_nearest_gas_station"}
+{"source_id": "g13", "intervention": "abstraction", "field": "title", "negative": "Can you find information about a movie I have in mind?", "tool_name": "search_movie"}
+{"source_id": "g4831", "intervention": "removal", "field": "input_data", "negative": "Hi, I need a barcode for my product. I want it to be a QR Code.", "tool_name": "generate_barcode"}
+{"source_id": "g340", "intervention": "removal", "field": "bill_amount", "negative": "Hi, I need help with calculating the tip for my dinner bill. I want to leave a 20% tip.", "tool_name": "calculate_tip"}
+{"source_id": "g1829", "intervention": "abstraction", "field": "username", "negative": "Hi, I want to create a new account. Can you check if my preferred username is available?", "tool_name": "check_username_availability"}
+{"source_id": "g5008", "intervention": "abstraction", "field": "program_path", "negative": "I need to run a program with the arguments \"arg1\" and \"arg2\".", "tool_name": "execute_program"}
+{"source_id": "g619", "intervention": "abstraction", "field": "amount", "negative": "Hi, I need to convert some US dollars to Euros. Can you help me with that?", "tool_name": "convert_currency"}
+{"source_id": "w1017", "intervention": "abstraction", "field": "target", "negative": "Find all pairs of integers in the list [1, 2, 3, 4, 5] that sum up to my target.", "tool_name": "find_pairs_with_sum"}
+{"source_id": "w1393", "intervention": "source_pair", "field": "message_id", "negative": "Please provide the details of the SMS.", "tool_name": "getmessage"}
+{"source_id": "w7316", "intervention": "abstraction", "field": "matrix_a", "negative": "What is the result of multiplying my first matrix by [[5, 6], [7, 8]]?", "tool_name": "matrix_multiply"}
+{"source_id": "g1526", "intervention": "abstraction", "field": "income", "negative": "Hi, I need to calculate my tax for this year. The tax rate on my annual income is 20%.", "tool_name": "calculate_tax"}
+{"source_id": "w292", "intervention": "abstraction", "field": "list2", "negative": "Can you merge two sorted lists? The first is [1, 3, 5, 7].", "tool_name": "merge_sorted_lists"}
+{"source_id": "w3093", "intervention": "source_pair", "field": "is_id", "negative": "Provide the live data for the match.", "tool_name": "provider3_live_match_id"}
+{"source_id": "w3957", "intervention": "removal", "field": "quantity", "negative": "Place an order for apples and bananas at the Palo Alto, CA Safeway location.", "tool_name": "place_safeway_order"}
+{"source_id": "w6057", "intervention": "abstraction", "field": "nums", "negative": "Find the majority element in my list.", "tool_name": "find_majority_element"}
+{"source_id": "g1647", "intervention": "removal", "field": "total_bill", "negative": "Hi, I need help with calculating the tip percentage. I gave a tip of $10. Can you help me calculate the tip percentage?", "tool_name": "calculate_tip_percentage"}
+{"source_id": "g4485", "intervention": "clarification", "field": "user_id", "negative": "Hi, I need to check my notes. Can you help me with that?", "tool_name": "get_notes", "positive": "Hi, I need to check my notes. Can you help me with that? My user ID is 12345."}
+{"source_id": "w1044", "intervention": "abstraction", "field": "numbers", "negative": "What is the standard deviation of a set of five numbers?", "tool_name": "std_deviation"}
+{"source_id": "w4442", "intervention": "removal", "field": "k", "negative": "Determine the kth smallest number in a list [5, 2, 9, 1, 7].", "tool_name": "find_kth_smallest_number"}
+{"source_id": "g554", "intervention": "abstraction", "field": "number", "negative": "Hi, can you help me calculate the square of a number?", "tool_name": "calculate_square"}
+{"source_id": "w6522", "intervention": "source_pair", "field": "username", "negative": "Could you find details using the 'getuserbyname' function?", "tool_name": "getuserbyname"}
+{"source_id": "g4426", "intervention": "removal", "field": "longitude", "negative": "I need a coffee. Can you find the nearest coffee shop for me? I am currently at latitude 40.7128.", "tool_name": "find_nearest_coffee_shop"}
+{"source_id": "w4590", "intervention": "source_pair", "field": "job_id", "negative": "Retrieve the result of a video rendering job.", "tool_name": "getresult"}
+{"source_id": "g70", "intervention": "abstraction", "field": "stock_symbol", "negative": "Hi, can you tell me the current price of a stock?", "tool_name": "get_stock_price"}
+{"source_id": "g706", "intervention": "removal", "field": "text", "negative": "Hi, I have a text in French that I need to translate to English.", "tool_name": "translate_text"}
+{"source_id": "w5149", "intervention": "abstraction", "field": "lst", "negative": "How can I split my list into chunks of size 2?", "tool_name": "split_list"}
+{"source_id": "g5162", "intervention": "clarification", "field": "text", "negative": "Hi, I need to translate a sentence to French. Can you help me with that?", "tool_name": "translate_text"}
+{"source_id": "w2965", "intervention": "abstraction", "field": "nums", "negative": "Determine the 7th smallest number from my sequence.", "tool_name": "find_kth_smallest_number"}
+{"source_id": "g5920", "intervention": "removal", "field": "image_url", "negative": "Hi, I have an image that I would like you to analyze.", "tool_name": "analyze_image"}
+{"source_id": "w2744", "intervention": "abstraction", "field": "matrix_b", "negative": "Multiply this matrix by my second matrix: [[1,2,3],[4,5,6]].", "tool_name": "matrix_multiply"}
+{"source_id": "g2033", "intervention": "abstraction", "field": "word", "negative": "Hi, I need an anagram for a word.", "tool_name": "generate_anagram"}
+{"source_id": "w808", "intervention": "source_pair", "field": "nums", "negative": "Determine the next greater element for each number in the given list.", "tool_name": "find_next_greater_element"}
+{"source_id": "g28", "intervention": "abstraction", "field": "to_currency", "negative": "Hi, I need to convert 500 USD into another currency. Can you help me with that?", "tool_name": "convert_currency"}
+{"source_id": "g2815", "intervention": "removal", "field": "number_of_people", "negative": "Hi, I need help with splitting the bill for our dinner. The total amount is $200 and we want to leave a 15% tip.", "tool_name": "calculate_tip_split"}
+{"source_id": "g5485", "intervention": "removal", "field": "flight_number", "negative": "Hi, can you check the status of my flight?", "tool_name": "check_flight_status"}
+{"source_id": "w3312", "intervention": "abstraction", "field": "lst", "negative": "Split my list into chunks of size 4.", "tool_name": "split_list"}
+{"source_id": "g36", "intervention": "abstraction", "field": "title", "negative": "Hey, can you tell me about a particular movie released in 2010?", "tool_name": "get_movie_details"}
+{"source_id": "w7541", "intervention": "abstraction", "field": "symbol", "negative": "Fetch the balance sheet financials for a company by ticker.", "tool_name": "balansheet_financials"}
+{"source_id": "g6292", "intervention": "removal", "field": "cost_price", "negative": "Hey, I need some help with my business. I recently sold a product for $200. Can you help me calculate the profit margin?", "tool_name": "calculate_profit_margin"}
+{"source_id": "w2103", "intervention": "abstraction", "field": "is_id", "negative": "Find the live odds for a specific match in football betting.", "tool_name": "provider3_live_match_id"}
+{"source_id": "w2930", "intervention": "source_pair", "field": "is_id", "negative": "Fetch detailed user data for the user.", "tool_name": "get_single_user"}
+{"source_id": "w5690", "intervention": "abstraction", "field": "date", "negative": "Get the historical exchange rates for a specific date.", "tool_name": "historical_exchange_rates"}
+{"source_id": "g125", "intervention": "abstraction", "field": "location", "negative": "I'm craving Italian food. Can you find me a restaurant nearby?", "tool_name": "find_restaurants"}
+{"source_id": "w1548", "intervention": "abstraction", "field": "province", "negative": "Get the gas prices for major cities in the province I'm visiting.", "tool_name": "cities"}
+{"source_id": "g1539", "intervention": "abstraction", "field": "location", "negative": "Can you find me a city park nearby with a playground?", "tool_name": "search_parks"}
+{"source_id": "w6857", "intervention": "source_pair", "field": "is_id", "negative": "What are the details of the order from the onboarding project?", "tool_name": "get_order"}
+{"source_id": "g2339", "intervention": "abstraction", "field": "location", "negative": "Hi, I need to know the traffic situation in the city where I am.", "tool_name": "get_traffic_info"}
+{"source_id": "w8719", "intervention": "abstraction", "field": "videoid", "negative": "Check the status of a video from the video-builder API.", "tool_name": "video_videoid"}
+{"source_id": "w4823", "intervention": "source_pair", "field": "nums", "negative": "Find the majority element in the given list, if it exists.", "tool_name": "find_majority_element"}
+{"source_id": "w1665", "intervention": "abstraction", "field": "list1", "negative": "Can you merge my sorted list and [2, 4, 6] into a single sorted list?", "tool_name": "merge_sorted_lists"}
+{"source_id": "w6380", "intervention": "source_pair", "field": "list2", "negative": "Merge a sorted list: [1, 3, 5] with another sorted list into a single sorted list.", "tool_name": "merge_sorted_lists"}
+{"source_id": "w7638", "intervention": "source_pair", "field": "is_id", "negative": "Get the product details from the RapidAPI demo project.", "tool_name": "get_product"}
+{"source_id": "g383", "intervention": "clarification", "field": "website_url", "negative": "Hi, I need help with my website's SEO. Can you analyze it for me?", "tool_name": "analyze_website", "positive": "Hi, I need help with my website's SEO. Can you analyze it for me? It's www.mywebsite.com."}
+{"source_id": "g905", "intervention": "removal", "field": "tax_rate", "negative": "Hi, I need to calculate my tax for this year. My annual income is $80,000.", "tool_name": "calculate_tax"}
+{"source_id": "g3281", "intervention": "removal", "field": "amount", "negative": "I need to generate an invoice for a customer named John Doe.", "tool_name": "generate_invoice"}
+{"source_id": "g3464", "intervention": "removal", "field": "longitude", "negative": "I'm running low on gas. Can you find the nearest gas station for me? I'm currently at latitude 40.7128.", "tool_name": "find_nearest_gas_station"}
+{"source_id": "w3358", "intervention": "source_pair", "field": "nums", "negative": "I have a list of integers and I want to find the maximum sum of a contiguous subarray. Can you help me with that?", "tool_name": "find_max_subarray_sum"}
+{"source_id": "w1460", "intervention": "abstraction", "field": "is_id", "negative": "Get the details of a particular conversation about the topic 'Machine Learning'.", "tool_name": "get_a_conversation"}
+{"source_id": "g93", "intervention": "removal", "field": "cost_price", "negative": "Hi, I recently sold an item and I want to calculate my profit percentage. I sold it for $75.", "tool_name": "calculate_profit"}
+{"source_id": "g976", "intervention": "abstraction", "field": "location", "negative": "I am looking for Italian restaurants near me. Can you help me?", "tool_name": "search_restaurants"}
+{"source_id": "g3124", "intervention": "abstraction", "field": "keyword", "negative": "I need images for a topic I'm writing about.", "tool_name": "search_images"}
+{"source_id": "w1565", "intervention": "source_pair", "field": "list2", "negative": "Merge the sorted list [1, 4, 7] with another sorted list.", "tool_name": "merge_sorted_lists"}
+{"source_id": "g1486", "intervention": "abstraction", "field": "to_currency", "negative": "Hi, I need to convert 500 Euros to my home currency. Can you help me with that?", "tool_name": "convert_currency"}
+{"source_id": "g930", "intervention": "removal", "field": "loan_amount", "negative": "Hi, I need help with calculating my mortgage payment. I have an annual interest rate of 3.5% and a loan term of 30 years.", "tool_name": "calculate_mortgage"}
+{"source_id": "w228", "intervention": "source_pair", "field": "text", "negative": "Calculate the frequency of each word in the provided text.", "tool_name": "word_frequency"}
+{"source_id": "w7048", "intervention": "removal", "field": "phone_id", "negative": "Fetch all contacts from a WhatsApp instance identified by phone ID.", "tool_name": "contacts"}
+{"source_id": "w8578", "intervention": "abstraction", "field": "keyword", "negative": "How do I find TikTok users who are known for a certain topic?", "tool_name": "search_users"}
+{"source_id": "g3758", "intervention": "clarification", "field": "image_url", "negative": "Hi, I have an image URL and I need to generate a thumbnail from it. Can you help me with that?", "tool_name": "generate_thumbnail", "positive": "Hi, I have an image URL and I need to generate a thumbnail from it. Can you help me with that? Here it is: https://example.com/myimage.jpg"}
+{"source_id": "g1078", "intervention": "removal", "field": "final_value", "negative": "Hi, I need help with calculating my return on investment. I initially invested $5000.", "tool_name": "calculate_roi"}
+{"source_id": "g5568", "intervention": "removal", "field": "location", "negative": "I'm really craving pizza right now. Can you find the nearest pizza place to me?", "tool_name": "find_nearest_pizza_place"}
+{"source_id": "w1873", "intervention": "abstraction", "field": "checkin", "negative": "Is there a vacancy at the City Center Hotel in Amsterdam for a stay ending on 2023-08-12?", "tool_name": "is_hotel_available"}
+{"source_id": "g44", "intervention": "removal", "field": "email", "negative": "Hi, I want to create a new email account. Can you check if the email address I want is available?", "tool_name": "check_email_availability"}
+{"source_id": "w6309", "intervention": "abstraction", "field": "symbol", "negative": "Who are the peers of the company I'm researching?", "tool_name": "peers"}
+{"source_id": "w3427", "intervention": "abstraction", "field": "city", "negative": "Fetch the timezone information for a city I'm traveling to.", "tool_name": "timezone"}
+{"source_id": "w3722", "intervention": "abstraction", "field": "user_id", "negative": "Please check whether a user is ready for item 44444.", "tool_name": "memre_api_v1_readiness"}
+{"source_id": "w1811", "intervention": "abstraction", "field": "movie_id", "negative": "Get the details for a movie by ID.", "tool_name": "movie_details_json"}
+{"source_id": "w519", "intervention": "abstraction", "field": "phrase1", "negative": "Is my phrase an anagram of 'I am Lord Voldemort'?", "tool_name": "is_anagram_phrase"}
+{"source_id": "w5127", "intervention": "source_pair", "field": "lst", "negative": "Split a list of numbers into chunks of size 3.", "tool_name": "split_list"}
+{"source_id": "g2313", "intervention": "abstraction", "field": "distance", "negative": "Hi, I need to calculate the fuel efficiency of my car. I consumed 25 liters of fuel on the trip.", "tool_name": "calculate_fuel_efficiency"}
+{"source_id": "w3566", "intervention": "abstraction", "field": "nums", "negative": "Can you find all pairs of numbers in my list that sum up to 10?", "tool_name": "find_pairs_with_sum"}
+{"source_id": "w7960", "intervention": "abstraction", "field": "phone_id", "negative": "I want to know the status of a phone by ID.", "tool_name": "getstatus"}
+{"source_id": "g5751", "intervention": "removal", "field": "height", "negative": "Hi, I need to calculate the area of a triangle. The base is 10 units.", "tool_name": "calculate_triangle_area"}
+{"source_id": "w6638", "intervention": "abstraction", "field": "text", "negative": "Calculate the word frequency in my sentence.", "tool_name": "word_frequency"}
+{"source_id": "w827", "intervention": "abstraction", "field": "nums", "negative": "Find the next greater element for each number in a list of mine.", "tool_name": "find_next_greater_element"}
+{"source_id": "g132", "intervention": "abstraction", "field": "ingredients", "negative": "I have some ingredients at home. Can you find a recipe for me using them?", "tool_name": "search_recipes"}
+{"source_id": "w78", "intervention": "abstraction", "field": "phrase2", "negative": "Is 'A gentleman' an anagram of my other phrase?", "tool_name": "is_anagram_phrase"}
+{"source_id": "w1279", "intervention": "source_pair", "field": "is_id", "negative": "Retrieve order details for an order from the my-store2 API.", "tool_name": "get_order"}
+{"source_id": "w2057", "intervention": "source_pair", "field": "matrix_b", "negative": "I have a matrix: [[1, 2, 3], [4, 5, 6]]. Can you multiply it with another given matrix?", "tool_name": "matrix_multiply"}
+{"source_id": "w3771", "intervention": "removal", "field": "location", "negative": "Place an order for 5 bags of apples and 4 boxes of cereal from Safeway.", "tool_name": "place_safeway_order"}
+{"source_id": "w1020", "intervention": "removal", "field": "store_location", "negative": "I'm looking to buy chicken, rice, and beans from Whole Foods. I think it's a medium-sized order. Can you place the order for me?", "tool_name": "whole_foods_order"}
+{"source_id": "w1923", "intervention": "source_pair", "field": "city", "negative": "Is the Bayfront Hotel available for 2024-01-15 to 2024-01-20?", "tool_name": "is_hotel_available"}
+{"source_id": "g2500", "intervention": "clarification", "field": "grades", "negative": "Hi, I need help with calculating my GPA. I have the grades for my courses.", "tool_name": "calculate_gpa", "positive": "Hi, I need help with calculating my GPA. I have the grades for my courses. Here they are: A, B, A-, B+."}
+{"source_id": "w2718", "intervention": "abstraction", "field": "is_id", "negative": "Fetch all images from a collection using the Pulsar6 API.", "tool_name": "get_all_images_of_an_collection"}
+{"source_id": "g4774", "intervention": "removal", "field": "location", "negative": "My car is running out of gas. Can you help me find the nearest gas station?", "tool_name": "find_nearby_gas_stations"}
+{"source_id": "w1680", "intervention": "abstraction", "field": "order_size", "negative": "Place an order at the Whole Foods store in San Francisco, California for the items 'chicken breasts', 'broccoli', and 'brown rice'.", "tool_name": "whole_foods_order"}
+{"source_id": "w3693", "intervention": "source_pair", "field": "n", "negative": "What is the factorial of a large number?", "tool_name": "calculate_factorial"}
+{"source_id": "w7751", "intervention": "source_pair", "field": "is_id", "negative": "Retrieve information about the book from Project Gutenberg API.", "tool_name": "extract_info"}
+{"source_id": "w86", "intervention": "removal", "field": "location", "negative": "Place an order at Safeway for 4 packs of pasta, 5 cans of tomatoes, and 2 bottles of olive oil.", "tool_name": "place_safeway_order"}
+{"source_id": "g5268", "intervention": "removal", "field": "purchase_amount", "negative": "Hi, I need to calculate the sales tax for a purchase I made. The tax rate is 7%.", "tool_name": "calculate_sales_tax"}
+{"source_id": "w427", "intervention": "abstraction", "field": "period", "negative": "What types of horoscopes are available for my preferred time period?", "tool_name": "get_types"}
+{"source_id": "w6206", "intervention": "source_pair", "field": "phrase2", "negative": "Check if 'The eyes' is an anagram of another phrase.", "tool_name": "is_anagram_phrase"}
+{"source_id": "g385", "intervention": "clarification", "field": "email", "negative": "Hi, can you check if my email address is valid?", "tool_name": "check_email"}
+{"source_id": "w5053", "intervention": "abstraction", "field": "username", "negative": "What is the information for a user if I have their username?", "tool_name": "getuserbyname"}
+{"source_id": "w2938", "intervention": "abstraction", "field": "phrase2", "negative": "Are the phrase 'Astronomer to moon' and my other phrase anagrams of each other?", "tool_name": "is_anagram_phrase"}
+{"source_id": "w7417", "intervention": "source_pair", "field": "text", "negative": "Can you tell me the frequency of each word in the provided paragraph?", "tool_name": "word_frequency"}
+{"source_id": "w1469", "intervention": "abstraction", "field": "user_id", "negative": "Is the user prepared for item 11111?", "tool_name": "memre_api_v1_readiness"}
+{"source_id": "w950", "intervention": "abstraction", "field": "sentence", "negative": "Reverse the order of words in a sentence I wrote.", "tool_name": "reverse_words"}
+{"source_id": "w3049", "intervention": "abstraction", "field": "item_id", "negative": "Please check the readiness of user 333 for an item.", "tool_name": "memre_api_v1_readiness"}
+{"source_id": "g2166", "intervention": "clarification", "field": "text", "negative": "Hi, I have a text and I need to know how many words it contains. Can you help me with that?", "tool_name": "check_word_count"}
+{"source_id": "w3", "intervention": "removal", "field": "store_location", "negative": "Place a small order at Whole Foods for milk and eggs.", "tool_name": "whole_foods_order"}
+{"source_id": "g515", "intervention": "abstraction", "field": "task", "negative": "Hey, I need to remember to do something tomorrow. Can you add that to my to-do list with high priority?", "tool_name": "create_todo"}
+{"source_id": "g2004", "intervention": "abstraction", "field": "movie", "negative": "Hey, I just watched a film and loved it. Can you suggest similar movies?", "tool_name": "find_similar_movies"}
+{"source_id": "w1771", "intervention": "abstraction", "field": "province", "negative": "Provide the gas price for my province.", "tool_name": "province"}
+{"source_id": "w4501", "intervention": "abstraction", "field": "is_id", "negative": "Can you get the images from one of my collections?", "tool_name": "get_all_images_of_an_collection"}
+{"source_id": "g4939", "intervention": "removal", "field": "shipping_address", "negative": "Hi, I need to calculate the shipping cost for my order. The total amount is $200.", "tool_name": "calculate_shipping_cost"}
+{"source_id": "w5065", "intervention": "abstraction", "field": "vertices", "negative": "Calculate the area of a complex polygon with seven vertices.", "tool_name": "polygon_area_shoelace"}
+{"source_id": "g2321", "intervention": "removal", "field": "tip_amount", "negative": "Hi, I need help with calculating the tip percentage. My bill amount was $50.", "tool_name": "calculate_tip_percentage"}
+{"source_id": "w3682", "intervention": "removal", "field": "tag", "negative": "I need to change the tag for my SMS notifications. Can you handle that?", "tool_name": "settag"}
+{"source_id": "w6424", "intervention": "abstraction", "field": "username", "negative": "Search for user details by username.", "tool_name": "getuserbyname"}
+{"source_id": "w2090", "intervention": "abstraction", "field": "matchid", "negative": "What were the goal statistics for a handball match I watched?", "tool_name": "result_statistics_goals"}
+{"source_id": "w2951", "intervention": "source_pair", "field": "is_id", "negative": "What are the order details for the order?", "tool_name": "get_order"}
+{"source_id": "w2769", "intervention": "source_pair", "field": "checkout", "negative": "Is Queens Hotel in Berlin available for check-in on 2022-03-09?", "tool_name": "is_hotel_available"}
+{"source_id": "w229", "intervention": "abstraction", "field": "nums", "negative": "Find the maximum sum of a contiguous subarray in a list I have.", "tool_name": "find_max_subarray_sum"}
+{"source_id": "w6568", "intervention": "source_pair", "field": "is_id", "negative": "Retrieve the details of a conversation turn.", "tool_name": "get_a_conversation_turn"}
+{"source_id": "g6107", "intervention": "removal", "field": "duration", "negative": "Hi, I just finished a run and I weigh 70kg. How many calories did I burn?", "tool_name": "calculate_calories"}
+{"source_id": "w798", "intervention": "removal", "field": "order_size", "negative": "Let's place an order at the San Francisco Whole Foods store. The order consists of 'apples', 'bananas', and 'oranges'.", "tool_name": "whole_foods_order"}
+{"source_id": "w123", "intervention": "source_pair", "field": "numbers", "negative": "What is the standard deviation of the given set of numbers?", "tool_name": "std_deviation"}
+{"source_id": "w8542", "intervention": "abstraction", "field": "edate", "negative": "Get me the historical data for MSFT (Microsoft Corporation) for a specific period starting on January 1, 2019, please.", "tool_name": "yh_historical"}
+{"source_id": "g4749", "intervention": "abstraction", "field": "keywords", "negative": "Can you find tweets about a new product?", "tool_name": "search_tweets"}
+{"source_id": "g663", "intervention": "removal", "field": "product_code", "negative": "Hi, I need a barcode for my new product. It's called \"Super Clean Detergent\".", "tool_name": "generate_barcode"}
+{"source_id": "g22", "intervention": "abstraction", "field": "bill_amount", "negative": "Hi, I need help with calculating a tip. I want to give a 15% tip on my bill.", "tool_name": "calculate_tip"}
+{"source_id": "g4065", "intervention": "abstraction", "field": "text", "negative": "I need a QR code for some text and the size should be 500.", "tool_name": "generate_qr_code"}
+{"source_id": "w4573", "intervention": "source_pair", "field": "dict1", "negative": "Can you help me merge a dictionary and {'age': 32, 'job': 'Engineer'}?", "tool_name": "merge_dictionaries"}
+{"source_id": "w5891", "intervention": "source_pair", "field": "username", "negative": "Can you retrieve the user information from Petstore Blitz?", "tool_name": "getuserbyname"}
+{"source_id": "w6319", "intervention": "abstraction", "field": "words", "negative": "Find the longest word in a list of four fruits.", "tool_name": "find_longest_word"}
+{"source_id": "g88", "intervention": "abstraction", "field": "tax_rate", "negative": "Hi, I need to calculate my tax at a flat rate. My income is $50000.", "tool_name": "calculate_tax"}
+{"source_id": "w125", "intervention": "source_pair", "field": "dict2", "negative": "Combine these dictionaries: {'x': 10, 'y': 20} and another dictionary.", "tool_name": "merge_dictionaries"}
+{"source_id": "w2045", "intervention": "abstraction", "field": "target", "negative": "Find all pairs of integers in the list [1, 2, 3, 4, 5, 6, 7, 8, 9] that add up to a particular sum.", "tool_name": "find_pairs_with_sum"}
+{"source_id": "w2576", "intervention": "source_pair", "field": "symbol", "negative": "Find the peers for the company.", "tool_name": "peers"}
+{"source_id": "g4253", "intervention": "removal", "field": "program_name", "negative": "I need to run a program with the arguments \"file1.csv\", \"file2.csv\", and \"file3.csv\".", "tool_name": "execute_program"}
+{"source_id": "g1352", "intervention": "removal", "field": "tracking_number", "negative": "Hi, I need to track my package. The carrier is UPS.", "tool_name": "track_package"}
+{"source_id": "g1384", "intervention": "clarification", "field": "keywords", "negative": "Hi, I need some images for my project. Can you help me find them?", "tool_name": "search_images"}
+{"source_id": "g2499", "intervention": "abstraction", "field": "note_id", "negative": "Hi, I need to retrieve one of my notes by ID.", "tool_name": "get_note"}
+{"source_id": "g3445", "intervention": "removal", "field": "length", "negative": "Hi, I need to calculate the area of a rectangle. The width is 5.", "tool_name": "calculate_rectangle_area"}
+{"source_id": "w1848", "intervention": "abstraction", "field": "target_x", "negative": "Predict the speed at a specific time given x=[1, 2, 3, 4, 5, 6, 7] (time) and y=[10, 20, 30, 40, 50, 60, 70] (speed).", "tool_name": "linear_regression_prediction"}
+{"source_id": "w5807", "intervention": "source_pair", "field": "s", "negative": "Find the first non-repeating character in the given string.", "tool_name": "find_first_non_repeating_char"}
+{"source_id": "g5931", "intervention": "removal", "field": "bill_amount", "negative": "Hi, I need help with splitting a bill. We want to leave a 15% tip and there are 4 of us.", "tool_name": "calculate_tip_split"}
+{"source_id": "w5414", "intervention": "abstraction", "field": "symbol", "negative": "What is the total revenue of the company I'm researching in the global market?", "tool_name": "stock_get_total_revenue"}
+{"source_id": "g3804", "intervention": "clarification", "field": "text", "negative": "Hi, can you help me count the words in my essay?", "tool_name": "check_word_count"}
+{"source_id": "g4995", "intervention": "abstraction", "field": "number_of_dice", "negative": "I'm playing a board game and I need to roll several dice. Can you help me with that?", "tool_name": "simulate_dice_roll"}
+{"source_id": "g936", "intervention": "abstraction", "field": "value", "negative": "I need to convert a distance in miles into kilometers. Can you help me with that?", "tool_name": "convert_units"}
+{"source_id": "w2058", "intervention": "abstraction", "field": "symbol", "negative": "What is the current stock price of the company I'm tracking?", "tool_name": "full_stock_price"}
+{"source_id": "w1945", "intervention": "removal", "field": "location", "negative": "Please order 7 loaves of whole grain bread and 6 jars of peanut butter from Safeway.", "tool_name": "place_safeway_order"}
+{"source_id": "g3053", "intervention": "abstraction", "field": "word", "negative": "Hi, I am writing an essay and I need some synonyms for a word. Can you help me?", "tool_name": "get_word_synonyms"}
+{"source_id": "w7462", "intervention": "abstraction", "field": "word1", "negative": "Are my word and 'Llama' anagrams of each other?", "tool_name": "is_anagram"}
+{"source_id": "g1734", "intervention": "abstraction", "field": "location2", "negative": "Hi, I am planning a road trip. Can you tell me the distance between New York and my destination?", "tool_name": "calculate_distance"}
+{"source_id": "g2549", "intervention": "abstraction", "field": "topic", "negative": "I want to know the sentiment of tweets about a new product. Can you analyze 100 tweets for me?", "tool_name": "analyze_twitter_sentiment"}
+{"source_id": "w528", "intervention": "abstraction", "field": "province", "negative": "Find all cities in my province that are supported by the Canadian Gas Prices API.", "tool_name": "city_list"}
+{"source_id": "w1134", "intervention": "abstraction", "field": "email", "negative": "Is the email address I want to enter valid?", "tool_name": "is_valid_email"}
+{"source_id": "w7881", "intervention": "removal", "field": "evt", "negative": "Get pre-match event data for a rugby match in Spanish.", "tool_name": "prematch_event"}
+{"source_id": "w1419", "intervention": "abstraction", "field": "sdate", "negative": "Retrieve historical stock data for Apple Inc. for a date range ending December 31, 2020.", "tool_name": "yh_historical"}
+{"source_id": "g4322", "intervention": "removal", "field": "basic_salary", "negative": "Hi, I need to calculate my gross salary. My allowances are $500.", "tool_name": "calculate_gross_salary"}
+{"source_id": "g1014", "intervention": "removal", "field": "hours_worked", "negative": "Hi, I need to calculate my gross salary for this week. I earn $15 per hour.", "tool_name": "calculate_gross_salary"}
+{"source_id": "w2755", "intervention": "abstraction", "field": "s", "negative": "What is the longest palindromic substring in my sentence?", "tool_name": "find_longest_palindromic_substring"}
+{"source_id": "w751", "intervention": "abstraction", "field": "nums", "negative": "Find all pairs of integers in my list that sum up to six.", "tool_name": "find_pairs_with_sum"}
+{"source_id": "w4507", "intervention": "abstraction", "field": "s", "negative": "What is the longest palindromic substring in a sentence?", "tool_name": "find_longest_palindromic_substring"}
+{"source_id": "g723", "intervention": "clarification", "field": "image_url", "negative": "Hi, I have an image that I need help analyzing. Can you assist me with that?", "tool_name": "analyze_image"}
+{"source_id": "w5307", "intervention": "source_pair", "field": "intervals", "negative": "Can you find the minimum number of meeting rooms required for the given meeting schedule?", "tool_name": "min_meeting_rooms"}
+{"source_id": "g2799", "intervention": "clarification", "field": "email", "negative": "Hi, I just received an email from an unknown address. Can you check if it's from a valid domain?", "tool_name": "check_email_domain"}
+{"source_id": "w2683", "intervention": "abstraction", "field": "job_id", "negative": "Retrieve the result of my video rendering job.", "tool_name": "getresult"}
+{"source_id": "w1337", "intervention": "abstraction", "field": "item_list", "negative": "Place a large grocery order at the Whole Foods store in Los Angeles.", "tool_name": "whole_foods_order"}
+{"source_id": "w2732", "intervention": "abstraction", "field": "s", "negative": "Identify the longest palindromic substring in a phrase I have.", "tool_name": "find_longest_palindromic_substring"}
+{"source_id": "w3469", "intervention": "abstraction", "field": "group_id", "negative": "Retrieve information about a group from the IronWiFi API.", "tool_name": "read_group"}
+{"source_id": "g5076", "intervention": "abstraction", "field": "prefix", "negative": "Hi, I need to generate an invoice number for the year 2022 with a specific prefix.", "tool_name": "generate_invoice_number"}
+{"source_id": "w8797", "intervention": "removal", "field": "numbers", "negative": "Find the standard deviation of temperatures recorded in a day.", "tool_name": "calculate_standard_deviation"}
+{"source_id": "g1060", "intervention": "removal", "field": "target_language", "negative": "Hi, I need to translate a sentence from English. The sentence is \"Hello, how are you?\"", "tool_name": "translate_text"}
+{"source_id": "g2802", "intervention": "removal", "field": "time", "negative": "I need to schedule an appointment for tomorrow.", "tool_name": "schedule_appointment"}
+{"source_id": "g4051", "intervention": "removal", "field": "product_id", "negative": "Hi, I need a barcode for my product. I want a QR code.", "tool_name": "generate_barcode"}
+{"source_id": "w1345", "intervention": "source_pair", "field": "is_id", "negative": "I need some detailed information, like extra stuff, about the character. Can you help?", "tool_name": "get_extra_character_details"}
+{"source_id": "g2983", "intervention": "abstraction", "field": "end", "negative": "I need to get from New York to another city. What's the shortest path?", "tool_name": "find_shortest_path"}
+{"source_id": "w3927", "intervention": "source_pair", "field": "user_id", "negative": "Can you tell me if the user is ready for item 456?", "tool_name": "memre_api_v1_readiness"}
+{"source_id": "w8390", "intervention": "abstraction", "field": "mlemid", "negative": "What are the characteristics of a particular mlem?", "tool_name": "mlem_id"}
+{"source_id": "w6573", "intervention": "abstraction", "field": "lst", "negative": "Count the occurrences of each color in my list of six entries.", "tool_name": "count_occurrences"}
+{"source_id": "g209", "intervention": "abstraction", "field": "from_currency", "negative": "Hi, I need to convert 1000 in my local currency to Euros. Can you help me with that?", "tool_name": "convert_currency"}
+{"source_id": "g94", "intervention": "abstraction", "field": "end_location", "negative": "Hi, I need to know the distance between New York and the city I'm visiting.", "tool_name": "calculate_distance"}
+{"source_id": "g353", "intervention": "abstraction", "field": "target_language", "negative": "Hi, I have a sentence in French that I need translated into another language. The sentence is \"Je suis très heureux de vous rencontrer\".", "tool_name": "translate_text"}
+{"source_id": "g4935", "intervention": "abstraction", "field": "phone_number", "negative": "I need to create a new contact. The name is John Doe and email is johndoe@example.com. I also want to save his phone number.", "tool_name": "create_contact"}
+{"source_id": "g302", "intervention": "abstraction", "field": "tip_percentage", "negative": "Hi, I need help with calculating a tip. My bill amount is $85 and I'd like to tip a percentage of the total.", "tool_name": "calculate_tip"}
+{"source_id": "g567", "intervention": "abstraction", "field": "number", "negative": "Hi, I need to calculate the Fibonacci sequence up to a limit. Can you help me with that?", "tool_name": "calculate_fibonacci_sequence"}
+{"source_id": "g2689", "intervention": "abstraction", "field": "principal", "negative": "I need to calculate my monthly loan payment. I borrowed money at an annual interest rate of 5% and I plan to repay it over 10 years.", "tool_name": "calculate_loan_payment"}
+{"source_id": "w8739", "intervention": "abstraction", "field": "user_id", "negative": "What should a given user study today using Memre API?", "tool_name": "memre_api_v1_study"}
+{"source_id": "w8513", "intervention": "source_pair", "field": "chunk_size", "negative": "Split the list [a, b, c, d, e, f, g] into chunks.", "tool_name": "split_list"}
+{"source_id": "g2564", "intervention": "removal", "field": "location", "negative": "Hi, I am planning a date and I want to know the sunset time on 2022-05-15. Can you help me with that?", "tool_name": "get_sunset_time"}
+{"source_id": "w1574", "intervention": "abstraction", "field": "phone_id", "negative": "Redeploy the Docker instance of the phone I'm working on.", "tool_name": "redeploy"}
+{"source_id": "w1812", "intervention": "abstraction", "field": "s", "negative": "Identify the first character that does not repeat in a string for me.", "tool_name": "find_first_non_repeating_char"}
+{"source_id": "g455", "intervention": "removal", "field": "loan_term", "negative": "Hi, I need to calculate my monthly loan payment. I have a loan of $50000 at an interest rate of 5%. Can you help me with that?", "tool_name": "calculate_loan_payment"}
+{"source_id": "g4789", "intervention": "clarification", "field": "email", "negative": "Hi, I need to check if an email address exists.", "tool_name": "check_email_existence"}
+{"source_id": "g127", "intervention": "abstraction", "field": "company_name", "negative": "Hi, I would like to know the current stock price of a company in the NASDAQ stock exchange.", "tool_name": "get_stock_price"}
+{"source_id": "g1863", "intervention": "clarification", "field": "word", "negative": "Hi, can you help me check the spelling of a word?", "tool_name": "check_word_spellings"}
+{"source_id": "g31", "intervention": "abstraction", "field": "max", "negative": "I need a random number in a range starting at 1.", "tool_name": "generate_random_number"}
+{"source_id": "g179", "intervention": "abstraction", "field": "weight", "negative": "Hi, I need to convert a weight from kilograms into pounds. Can you help me with that?", "tool_name": "convert_weight"}
+{"source_id": "g2056", "intervention": "removal", "field": "tracking_number", "negative": "Hi, I need to track my package.", "tool_name": "track_package"}
+{"source_id": "g2200", "intervention": "removal", "field": "text", "negative": "Hi, I need to encode a text string in Base64 format.", "tool_name": "encode_base64"}
+{"source_id": "g49", "intervention": "abstraction", "field": "date_of_birth", "negative": "Hi, can you tell me how old I am based on my birthday?", "tool_name": "calculate_age"}
+{"source_id": "g3246", "intervention": "abstraction", "field": "email", "negative": "Hi, I want to create a new email address. Can you check if my first choice is available?", "tool_name": "check_email_availability"}
+{"source_id": "g3335", "intervention": "abstraction", "field": "latitude", "negative": "I'm feeling hungry. Can you find a restaurant near me? My current longitude is -74.0060.", "tool_name": "find_nearest_restaurant"}
+{"source_id": "w6961", "intervention": "source_pair", "field": "orderid", "negative": "Fetch the details for an order from the pet store API.", "tool_name": "getorderbyid"}
+{"source_id": "g5797", "intervention": "abstraction", "field": "company_name", "negative": "Hi, I would like to know the current stock price of a company listed on NASDAQ.", "tool_name": "get_stock_price"}
+{"source_id": "g5736", "intervention": "abstraction", "field": "weight", "negative": "Hi, I need to ship a package to New York by weight. Can you tell me how much it will cost?", "tool_name": "calculate_shipping_cost"}
+{"source_id": "g5", "intervention": "removal", "field": "interest_rate", "negative": "Hi, I need to calculate my monthly loan payment. I have a loan of $50000 with a term of 10 years. Can you help me with that?", "tool_name": "calculate_loan_payment"}
+{"source_id": "g102", "intervention": "abstraction", "field": "tip_percentage", "negative": "Hey, I need to calculate the tip for my bill. The total amount is $100 and I want to leave a percentage of that.", "tool_name": "calculate_tip"}
+{"source_id": "g1068", "intervention": "removal", "field": "birth_date", "negative": "Hi, I want to know how old my friend John is.", "tool_name": "calculate_age"}
+{"source_id": "w2199", "intervention": "abstraction", "field": "line", "negative": "Fetch poems containing a line I remember using the Thundercomb Poetry DB API.", "tool_name": "lines_line_abs"}
+{"source_id": "w3206", "intervention": "abstraction", "field": "is_id", "negative": "Retrieve a particular conversation that was started by User A.", "tool_name": "get_a_conversation"}
+{"source_id": "w2151", "intervention": "abstraction", "field": "nums", "negative": "Determine if there is a majority element in a list of integers using the find_majority_element function.", "tool_name": "find_majority_element"}
+{"source_id": "g6204", "intervention": "clarification", "field": "terms", "negative": "Hi, can you calculate the Fibonacci sequence for me?", "tool_name": "calculate_fibonacci_sequence"}
+{"source_id": "g1152", "intervention": "removal", "field": "revenue", "negative": "Hi, I need help with calculating my profit. My expenses were $2000.", "tool_name": "calculate_profit"}
+{"source_id": "w471", "intervention": "abstraction", "field": "target_x", "negative": "Predict the y-value for my test point using a linear regression model trained on points (1,2), (2,4), (3,6).", "tool_name": "linear_regression_prediction"}
+{"source_id": "w56", "intervention": "abstraction", "field": "target_x", "negative": "Given the data points (1, 2), (2, 4), (3, 6), (4, 8), what is the predicted y-value for a new x using linear regression?", "tool_name": "linear_regression_prediction"}
+{"source_id": "w788", "intervention": "abstraction", "field": "lst", "negative": "How many times does each number appear in my list?", "tool_name": "count_occurrences"}
+{"source_id": "w8922", "intervention": "abstraction", "field": "is_id", "negative": "Fetch the details of one conversation turn by ID.", "tool_name": "get_a_conversation_turn"}
+{"source_id": "w920", "intervention": "abstraction", "field": "city", "negative": "Geocode the city I'm visiting to find its latitude and longitude.", "tool_name": "geocode_city"}
+{"source_id": "g1694", "intervention": "abstraction", "field": "grades", "negative": "Hi, I need help calculating my GPA. I have five grades.", "tool_name": "calculate_gpa"}
+{"source_id": "g377", "intervention": "removal", "field": "text_to_translate", "negative": "Hi, I need to translate a sentence to French.", "tool_name": "translate_text"}
+{"source_id": "g4416", "intervention": "abstraction", "field": "number_of_people", "negative": "Hey, I need some help with calculating the tip for my dinner bill and splitting it evenly. The total bill was $100 and the tip percentage is 15%.", "tool_name": "calculate_tip_split"}
+{"source_id": "g3796", "intervention": "removal", "field": "purchase_price", "negative": "Hi, I need some help with calculating my profit. I sold an item for $250.", "tool_name": "calculate_profit"}
+{"source_id": "w8836", "intervention": "abstraction", "field": "text", "negative": "Could you make a voice say something for me in the default speaker?", "tool_name": "get_voice"}
+{"source_id": "w2407", "intervention": "abstraction", "field": "word2", "negative": "Check if the word 'Listen' and my second word are anagrams.", "tool_name": "is_anagram"}
+{"source_id": "g3370", "intervention": "abstraction", "field": "location", "negative": "What's the current time in the city I'm flying to?", "tool_name": "get_current_time"}
+{"source_id": "g2287", "intervention": "abstraction", "field": "food_item", "negative": "Can you tell me the nutritional information for a food item?", "tool_name": "get_nutrition_info"}
+{"source_id": "g1515", "intervention": "abstraction", "field": "product_id", "negative": "Hi, I need a barcode based on the product ID and name. The product name is \"Super Soap\".", "tool_name": "generate_barcode"}
+{"source_id": "g239", "intervention": "abstraction", "field": "tax_rate", "negative": "Hi, I just bought a new laptop for $1500. Can you help me calculate how much sales tax I would have to pay at my local rate?", "tool_name": "calculate_sales_tax"}
+{"source_id": "g1703", "intervention": "abstraction", "field": "tracking_number", "negative": "Hi, I need to track my package. It's being shipped by FedEx.", "tool_name": "track_package"}
+{"source_id": "g150", "intervention": "clarification", "field": "text", "negative": "Hi, I need a QR code for my website.", "tool_name": "generate_qr_code", "positive": "Hi, I need a QR code for my website. It's www.mywebsite.com."}
+{"source_id": "w530", "intervention": "abstraction", "field": "orig", "negative": "Fetch real-time information for the next train from my station in San Francisco.", "tool_name": "real_time_information"}
+{"source_id": "w3576", "intervention": "abstraction", "field": "evt", "negative": "Fetch the result of a specific sports event in English.", "tool_name": "result"}
+{"source_id": "g2407", "intervention": "removal", "field": "domain", "negative": "Hi, I need a new email address. My first name is John and my last name is Doe.", "tool_name": "generate_email"}
+{"source_id": "g832", "intervention": "removal", "field": "text", "negative": "Hey, can you check if a word is a palindrome?", "tool_name": "check_palindrome"}
+{"source_id": "w2628", "intervention": "abstraction", "field": "sentence", "negative": "Reverse the order of words in a short sentence for me.", "tool_name": "reverse_words"}
+{"source_id": "g310", "intervention": "removal", "field": "platform", "negative": "Hey, can you get me the recent posts from the account @john_doe?", "tool_name": "get_social_media_posts"}
+{"source_id": "g2386", "intervention": "removal", "field": "start_location", "negative": "Hi, I need to get to Los Angeles. Can you help me find the shortest path?", "tool_name": "find_shortest_path"}
+{"source_id": "g2021", "intervention": "abstraction", "field": "customer_name", "negative": "I need to generate an invoice for a customer. He bought 2 apples for $1 each and 3 oranges for $2 each.", "tool_name": "generate_invoice"}
+{"source_id": "g2449", "intervention": "abstraction", "field": "word", "negative": "Hi, can you check the spelling of a word for me?", "tool_name": "check_spelling"}
+{"source_id": "g4501", "intervention": "clarification", "field": "grades", "negative": "Hi, I need help calculating my GPA. I have the grades for my subjects.", "tool_name": "calculate_gpa", "positive": "Hi, I need help calculating my GPA. I have the grades for my subjects. Here they are: 85, 90, 78, 92, 88."}
+{"source_id": "g213", "intervention": "abstraction", "field": "origin", "negative": "Hi, I need to know the distance from my starting point to Los Angeles. Can you help me with that?", "tool_name": "calculate_distance"}
+{"source_id": "g5962", "intervention": "removal", "field": "revenue", "negative": "Hi, I need help with calculating my profit margin. My total cost was $30000.", "tool_name": "calculate_profit_margin"}
+{"source_id": "g1033", "intervention": "clarification", "field": "limit", "negative": "Hi, I need help with generating a Fibonacci sequence.", "tool_name": "generate_fibonacci_sequence"}
+{"source_id": "g9", "intervention": "abstraction", "field": "email", "negative": "I need to create a new contact for my friend John Doe with his email address.", "tool_name": "create_contact"}
+{"source_id": "w699", "intervention": "abstraction", "field": "nums", "negative": "What is the maximum sum of a subarray in my list of integers?", "tool_name": "find_max_subarray_sum"}
+{"source_id": "g6475", "intervention": "abstraction", "field": "location", "negative": "What's the time zone of the city I'm visiting?", "tool_name": "get_time_zone"}
+{"source_id": "g886", "intervention": "removal", "field": "base", "negative": "I need to calculate the area of a triangle with a height of 10.", "tool_name": "calculate_triangle_area"}
+{"source_id": "g366", "intervention": "clarification", "field": "url", "negative": "Hi, I need to analyze a website. Can you help me with that?", "tool_name": "analyze_website", "positive": "Hi, I need to analyze a website. Can you help me with that? The website URL is www.example.com."}
+{"source_id": "w1985", "intervention": "source_pair", "field": "is_id", "negative": "Retrieve the user information from the Instagram API.", "tool_name": "user_by_id"}
+{"source_id": "w4051", "intervention": "source_pair", "field": "phone_id", "negative": "I need to reboot the Docker instance of the phone. Can you please redeploy it for me?", "tool_name": "redeploy"}
+{"source_id": "w5920", "intervention": "source_pair", "field": "is_id", "negative": "Can you fetch the order details for the order from the Toolbench RapidAPI?", "tool_name": "get_order"}
+{"source_id": "w156", "intervention": "source_pair", "field": "numbers", "negative": "What's the standard deviation of the given values?", "tool_name": "calculate_standard_deviation"}
+{"source_id": "w3323", "intervention": "abstraction", "field": "arr", "negative": "Find the index of the number 60 in a sorted list using binary search.", "tool_name": "binary_search"}
+{"source_id": "g2854", "intervention": "clarification", "field": "text", "negative": "Hi, can you help me translate a sentence from English to French?", "tool_name": "translate_text"}
+{"source_id": "w766", "intervention": "source_pair", "field": "lst", "negative": "Split a list of strings into chunks of size 2.", "tool_name": "split_list"}
+{"source_id": "g243", "intervention": "abstraction", "field": "income", "negative": "Hi, I need to calculate the tax I owe this year. My income is taxed at a rate of 20%.", "tool_name": "calculate_tax"}
+{"source_id": "g55", "intervention": "abstraction", "field": "search_query", "negative": "Can you find me some movies with my favorite actor?", "tool_name": "search_movies"}
+{"source_id": "g2609", "intervention": "abstraction", "field": "n", "negative": "Hi, I need to know the number at a specific position in the Fibonacci sequence.", "tool_name": "calculate_fibonacci"}
+{"source_id": "g1795", "intervention": "abstraction", "field": "terms", "negative": "Can you calculate a Fibonacci sequence of a specified length?", "tool_name": "calculate_fibonacci_sequence"}
+{"source_id": "w455", "intervention": "abstraction", "field": "n", "negative": "What is the probability of getting exactly 3 successes with a success rate of 0.4 per trial?", "tool_name": "binomial_probability"}
+{"source_id": "w6237", "intervention": "source_pair", "field": "s", "negative": "Determine if the given string is a valid palindrome, ignoring case and non-alphanumeric characters.", "tool_name": "is_valid_palindrome"}
+{"source_id": "w1322", "intervention": "source_pair", "field": "user_id", "negative": "Could you find out if the user is ready for item 890?", "tool_name": "memre_api_v1_readiness"}
+{"source_id": "w8361", "intervention": "abstraction", "field": "domain", "negative": "What is the engagement rate and keyword ranking for a site I manage?", "tool_name": "get_analysis"}
+{"source_id": "g1572", "intervention": "abstraction", "field": "num2", "negative": "Hi, I need to add two numbers. The first is 5. Can you help me with that?", "tool_name": "calculate_sum"}
+{"source_id": "g3724", "intervention": "removal", "field": "selling_price", "negative": "Hi, I need help with calculating my profit. I sold a product which I had bought for $100.", "tool_name": "calculate_profit"}
+{"source_id": "w6493", "intervention": "abstraction", "field": "location", "negative": "What is the predicted change in forest area in my region over the next 15 years, without considering human activities?", "tool_name": "predict_forest_area"}
+{"source_id": "g2455", "intervention": "removal", "field": "selling_price", "negative": "Hi, I need help with calculating profit percentage. I bought a product for $100 and sold it. Can you help me calculate the profit percentage?", "tool_name": "calculate_profit"}
+{"source_id": "g6312", "intervention": "removal", "field": "flight_number", "negative": "Hi, can you check the status of my flight? It's departing on 2022-05-15.", "tool_name": "check_flight_status"}
+{"source_id": "w398", "intervention": "abstraction", "field": "is_id", "negative": "Retrieve the details of a specific concept from the MEMRE API.", "tool_name": "memre_api_v1_concepts_id"}
+{"source_id": "w7259", "intervention": "abstraction", "field": "matrix_a", "negative": "Perform matrix multiplication on my first matrix and the matrix [[1, 1], [2, 2], [3, 3]].", "tool_name": "matrix_multiply"}
+{"source_id": "g559", "intervention": "removal", "field": "price", "negative": "I need to generate an invoice for a customer named John Doe. He bought 5 units of the product \"Super Widget\".", "tool_name": "generate_invoice"}
+{"source_id": "w5", "intervention": "removal", "field": "item_id", "negative": "What's the status of user 33333's readiness for the item?", "tool_name": "memre_api_v1_readiness"}
+{"source_id": "g6318", "intervention": "abstraction", "field": "user_id", "negative": "Hi, I need some information about a user by ID.", "tool_name": "get_user_profile"}
+{"source_id": "g639", "intervention": "abstraction", "field": "fuel_consumed", "negative": "Hi, I need to calculate the fuel efficiency of my car. I traveled 500 miles on the trip.", "tool_name": "calculate_fuel_efficiency"}
+{"source_id": "w3769", "intervention": "source_pair", "field": "arr", "negative": "Perform a binary search on the sorted list to find the index of the target value 14.", "tool_name": "binary_search"}
+{"source_id": "g1849", "intervention": "removal", "field": "hourly_rate", "negative": "Hi, I need help calculating my monthly salary. I worked 160 hours this month.", "tool_name": "calculate_salary"}
+{"source_id": "w1874", "intervention": "abstraction", "field": "terms", "negative": "Search for companies related to my areas of interest in the Market Intelligence by Automata API.", "tool_name": "search"}
