@@ -68,11 +68,7 @@ A_i=Z_G(D_i)+0.25\,Z_G(D_i F_i).
 <details>
 <summary>策略优化与等预算对照</summary>
 
-组内标准化使用同一请求下所有轨迹的均值与总体标准差。
-
-```math
-Z_G(r_i)=\frac{r_i-\mu_G(r)}{\sigma_G(r)+10^{-6}}.
-```
+组内标准化采用 $Z_G(r_i)=(r_i-\mu_G(r))/(\sigma_G(r)+10^{-6})$。均值与总体标准差均在同一请求的全部采样轨迹上计算。
 
 应调用工具或根据工具返回作答时，两种执行策略均沿用 $A_i=Z_G(F_i+C_i)$，其中 $C_i$ 是[调用正确性奖励](mindtheargs/grpo/reward.py)。优势广播到生成位置，输入位置不参与优化。令 $\rho_{it}$ 为当前位置的策略概率与采样概率之比，[PPO 更新](mindtheargs/grpo/train.py)最大化逐 Token 目标 $\min(\rho_{it} A_i, \mathrm{clip}(\rho_{it},0.8,1.2)A_i)$。
 
