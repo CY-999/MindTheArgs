@@ -36,3 +36,7 @@ select = ["E4", "E7", "E9", "F", "I", "B023"]
 dev = [
     "fonttools==4.69.1",
 ]
+png = [
+    "pyoxipng==9.1.1",
+    "resvg-py==0.6.0",
+]

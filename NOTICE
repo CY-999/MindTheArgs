@@ -65,3 +65,10 @@ It retains Latin characters and mathematical symbols without hinting or
 layout tables. It is distributed under the SIL Open Font License 1.1 in
 assets/fonts/STIX-OFL.txt.
 https://github.com/google/fonts/tree/main/ofl/stixtwomath
+
+Figure 2 uses outlined labels from Source Sans 3 Semibold 3.052, copyright
+2010-2024 Adobe, with Reserved Font Name 'Source'. The Latin subset in
+assets/fonts/FigureSans.ttf is renamed MindTheArgs Figure Sans. Hinting
+and layout tables have been removed. The SIL Open Font License 1.1 and
+copyright notice are included in assets/fonts/SourceSans-OFL.txt.
+https://github.com/adobe-fonts/source-sans/tree/release

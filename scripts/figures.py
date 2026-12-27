@@ -1,13 +1,21 @@
-"""Rebuild the three paper figures with `uv run python -m scripts.figures`."""
+"""Rebuild SVGs with `uv run python -m scripts.figures`.
+
+To also export the README previews, run `uv run --group png python -m scripts.figures --png`.
+"""
+
+import argparse
 
 from mindtheargs.config import THRESHOLD
 from mindtheargs.evaluation.report import METHODS, paired, rows
+from mindtheargs.grpo.advantages import decision_signals
 from scripts.drawing import (
     AMBER,
+    ASSETS,
     BLUE,
     GRAY,
     ICE,
     INK,
+    LILAC,
     MINT,
     PEACH,
     PURPLE,
@@ -86,80 +94,128 @@ def motivation():
 
 
 def _inference(f):
-    # The selected tool identifies a schema. The proposed argument values stay with the executor.
-    user(f, 90, 125, 1.24)
-    f.label(90, 203, "User + tools", 27)
-    f.arrow(147, 123, 258, 123, BLUE)
-    executor(f, 333, 132, 1.24)
-    f.label(333, 203, "DA-GRPO proposes a call", 27, BLUE)
-    f.arrow(402, 123, 546, 123, PURPLE)
-    f.label(474, 105, "Tool schema", 27, PURPLE)
-    discriminator(f, 608, 123, 1.29)
-    f.label(608, 203, "Calibrated CAD", 28, PURPLE)
+    """Both the direct request path and the schema path reach CAD, without generated arguments."""
+    user(f, 83, 121, 0.84)
+    f.arrow(127, 121, 174, 121, BLUE)
+    executor(f, 232, 130, 0.84)
+    f.sans(83, 187, "User request", 22.5)
+    f.label(83, 214, "+ tools", 22, GRAY)
+    f.sans(232, 187, "DA-GRPO", 24.5, BLUE)
+    f.label(232, 214, "Proposes a call", 22.5)
+    f.arrow(287, 120, 428, 120, PURPLE)
+    f.sans(357, 104, "Tool schema", 21.5, PURPLE)
+    f.sans(357, 151, "+ action menu", 21.5, PURPLE)
+    discriminator(f, 482, 122, 0.96)
+    f.sans(482, 187, "CAD", 24.5, PURPLE)
+    f.label(482, 214, "Ranks fields", 22.5)
+    f.path("M83 78 V57 Q83 34 106 34 H181 M378 34 H454 Q478 34 478 58 V76", PURPLE, 2.2)
+    f.head(478, 76, 90, PURPLE)
+    f.sans(279, 42, "Original request", 23, PURPLE)
 
-    f.path("M90 72 V59 Q90 32 117 32 H232 M460 32 H576 Q603 32 603 59 V70", PURPLE, 2.6)
-    f.head(603, 70, 90, PURPLE)
-    f.label(346, 41, "Original request", 28, PURPLE)
 
-    for y, label, color, fill, icon in [
-        (70, "KEEP call", TEAL, MINT, tool),
-        (176, "ASK(field)", AMBER, PEACH, chat),
-    ]:
-        f.path(f"M664 123 C703 123 718 {y} 753 {y}", color, 3)
-        f.begin(753, y, 1.2)
-        f.head(0, 0, 0, color)
-        f.end()
-        icon(f, 796, y, 1.1, color, fill)
-        f.label(840, y + 11, label, 32, color, "left")
+def _boundary(f):
+    """Map the two observed maximum ASK margins to a common vertical scale."""
+    pair = _park_pair(cad="1")
+    complete, missing = float(pair["positive_margin"]), float(pair["negative_margin"])
+    assert complete <= THRESHOLD < missing and pair["hit"] == "1"
+    field = pair["field"]
+    cut = 120
+    f.arrow(539, 120, 692, 120, PURPLE)
+    f.sans(620, 103, "Max ASK margin", 21.5, PURPLE)
+    f.label(620, 151, f"Top field · {field}", 21.5)
+    f.line(729, 23, 729, cut, AMBER, 3.3)
+    f.line(729, cut, 729, 224, TEAL, 3.3)
+    f.head(729, 23, -90, AMBER)
+    f.line(710, cut, 783, cut, PURPLE, 2.25, "5 6")
+    f.sans(797, cut + 7, "Calibrated threshold", 20.5, PURPLE, "left")
+    for margin, state in [(complete, "New York given"), (missing, "Location missing")]:
+        y = cut - (margin - THRESHOLD) * 8.55
+        color, action = (AMBER, f"ASK({field})") if margin > THRESHOLD else (TEAL, "KEEP call")
+        f.dot(729, y, 9.5, WHITE, color, 2.4)
+        f.dot(729, y, 5.4, color)
+        f.arrow(754, y, 788, y, color)
+        f.label(799, y - 7, state, 22, INK, "left")
+        f.sans(799, y + 23, action, 26, color, "left")
 
 
 def _policy_learning(f):
-    # The signs summarize two behaviors in the same four-rollout group (2341).
-    f.label(250, 288, "Decision-aware advantages", 32, BLUE)
-    mail(f, 52, 336, 0.8)
-    f.label(87, 346, "No email list", 27, INK, "left")
-    f.label(292, 346, "GRPO", 27, GRAY)
-    f.label(419, 346, "DA-GRPO", 27, BLUE)
-    for y, action, sign in [(392, "Verify([])", -1), (450, "Ask for addresses", 1)]:
-        f.label(30, y + 9, action, 27, INK, "left")
-        f.label(292, y + 10, "0", 29, GRAY)
-        f.arrow(317, y, 382, y, BLUE)
-        f.dot(419, y, 18, ICE)
-        f.line(410, y, 428, y, BLUE, 3.8)
-        if sign > 0:
-            f.line(419, y - 9, 419, y + 9, BLUE, 3.8)
+    """Replay both credit rules on one group of four pre-call rollouts."""
+    (group,) = [row for row in rows("training/credit") if row["id"] == "2341"]
+    decisions = [float(d) for d in group["decision_rewards"].split()]
+    formats = [float(r) for r in group["format_rewards"].split()]
+    # Correctness is zero for this no-call task. Tied formats give zero GRPO advantages.
+    assert not any(formats)
+    signals = decision_signals(decisions, formats)
+    responses = group["responses"].split()
+    assert responses == ["call", "call", "valid", "call"]
+    grpo, decoupled = 431, 524
+
+    f.sans(236, 284, "Group-relative advantages", 27.5, BLUE)
+    mail(f, 98, 322, 0.64)
+    f.label(260, 329, "Missing email addresses", 23)
+    f.sans(25, 400, "4 rollouts", 21.5, INK, "left")
+    for y, name, col in [(grpo, "GRPO", GRAY), (decoupled, "DA-GRPO", BLUE)]:
+        f.sans(25, y + 7, name, 22.5, col, "left")
+        f.sans(139, y + 7, "0", 20.5, GRAY)
+        f.line(151, y, 451, y, "#94a8bf", 1.75)
+    for i, (response, signal) in enumerate(zip(responses, signals, strict=True)):
+        x = 177 + 79 * i
+        if response == "valid":
+            chat(f, x, 364, 0.60, AMBER, PEACH)
+            f.sans(x, 400, "Clarify", 22, AMBER)
+        else:
+            tool(f, x, 364, 0.58, GRAY, ICE)
+            f.sans(x, 400, "Call", 22, GRAY)
+        f.line(x, grpo, x, decoupled, RULE, 1.6, "3 5")
+        f.dot(x, grpo, 6.3, WHITE, GRAY, 2.3)
+        advantage = signal.decision_advantage + 0.25 * signal.format_advantage
+        end = decoupled - 36 * advantage
+        color = BLUE if advantage > 0 else "#749cca"
+        f.rect(x - 15, min(decoupled, end), 30, abs(decoupled - end), color, 2)
 
 
 def _action_learning(f):
-    f.label(750, 288, "Single-token supervision", 32, PURPLE)
-    calendar(f, 555, 335, 0.8)
-    f.label(597, 346, "Book a visit", 27, INK, "left")
-    # Pair g2802. Show the actions encoded by the two target digits, independent of menu order.
-    f.path("M656 378 Q690 377 755 375 L757 407 L656 409Z", "none", 0, MINT)
-    f.label(706, 401, "at 3 pm", 27, TEAL)
-    f.line(661, 455, 747, 455, AMBER, 2.5, "6 7")
-    for y, action, color, fill in [
-        (392, "KEEP", TEAL, MINT),
-        (450, "ASK(time)", AMBER, PEACH),
-    ]:
-        f.label(529, y + 9, "Tomorrow", 27, INK, "left")
-        f.arrow(770, y, 813, y, PURPLE)
-        f.rect(824, y - 21, width(action, 29) + 24, 42, fill, 7)
-        f.label(836, y + 10, action, 29, color, "left")
+    """Pair g2802 uses the shared menu date, time in its first training epoch."""
+    menu = ("date", "time")
+
+    f.sans(738, 284, "Counterfactual supervision", 27.5, PURPLE)
+    calendar(f, 563, 320, 0.66)
+    f.label(597, 329, "Book a visit", 23, INK, "left")
+    f.dot(731, 322, 2.5, GRAY)
+    f.sans(750, 329, "Two required fields", 21.5, GRAY, "left")
+    for i, field in enumerate(menu):
+        x = 539 + 105 * i
+        f.rect(x - 14, 371, 28, 28, LILAC, 4)
+        f.sans(x, 392, str(i + 1), 22, PURPLE)
+        f.sans(x + 21, 392, field, 22, PURPLE, "left")
+    f.sans(799, 392, "Token", 22.5, GRAY)
+    f.sans(898, 392, "Action", 22.5, GRAY)
+    f.path("M616 424 L708 422 L709 453 L617 455Z", "none", 0, MINT)
+    f.label(662, 446, "at 3 pm", 23.5, TEAL)
+    f.line(624, 525, 703, 525, AMBER, 2.5, "6 6")
+    for y, token, col, tint in [(438, 0, TEAL, MINT), (518, menu.index("time") + 1, AMBER, PEACH)]:
+        action = "KEEP" if token == 0 else f"ASK({menu[token - 1]})"
+        f.label(505, y + 8, "Tomorrow", 23.5, INK, "left")
+        f.arrow(725, y, 757, y, PURPLE)
+        f.rect(780, y - 19, 38, 38, tint, 6, col, 1.7)
+        f.sans(799, y + 8, str(token), 24, col)
+        f.sans(898, y + 8, action, 24, col)
 
 
 def method():
     f = Figure(
-        "How MindTheArgs chooses between calling a tool and asking for clarification",
-        "DA-GRPO proposes a call. Calibrated CAD uses the original request and selected tool schema "
-        "to keep the call or ask for a missing field. Without email addresses, GRPO gives both "
-        "behaviors zero advantage. DA-GRPO penalizes the empty call and favors asking for addresses. "
-        "Removing the visit time changes the supervised action from KEEP to ASK(time).",
-        492,
+        "MindTheArgs: credit assignment, field supervision and calibrated decisions",
+        "DA-GRPO proposes a call. CAD ranks fields from the original request, selected schema and "
+        "action menu. Removing New York takes the maximum ASK margin above the threshold. "
+        "On the same four email rollouts, zero GRPO advantages become negative for the three calls "
+        "and positive for the clarification. With date first and time second, removing 3 pm "
+        "changes the target digit from 0 (KEEP) to 2 (ASK time).",
+        576,
     )
     _inference(f)
-    f.line(25, 236, 975, 236, RULE, 1.8)
-    f.line(500, 263, 500, 470, RULE, 1.7, "4 7")
+    _boundary(f)
+    f.line(24, 241, 976, 241, RULE, 1.75)
+    f.line(475, 263, 475, 550, RULE, 1.65, "4 7")
     _policy_learning(f)
     _action_learning(f)
     f.save("method")
@@ -270,7 +326,23 @@ def results():
     f.save("results")
 
 
+def _export_png():
+    """Rasterize the finished outlines at 2× and compress without changing pixels."""
+    from oxipng import optimize_from_memory
+    from resvg_py import svg_to_bytes
+
+    for name in ("motivation", "method", "results"):
+        svg = ASSETS / f"{name}.svg"
+        png = svg_to_bytes(svg_path=str(svg), zoom=2.0, skip_system_fonts=True)
+        svg.with_suffix(".png").write_bytes(optimize_from_memory(png, level=3))
+
+
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Regenerate MindTheArgs figures.")
+    parser.add_argument("--png", action="store_true", help="Also export 2× PNG previews (uv group png).")
+    args = parser.parse_args()
     motivation()
     method()
     results()
+    if args.png:
+        _export_png()

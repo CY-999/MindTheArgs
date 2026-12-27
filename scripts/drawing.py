@@ -1,6 +1,6 @@
 """Vector lettering and drawing primitives shared by the paper figures.
 
-Outline Comic Neue Bold and STIX math symbols once per glyph. The figures render
+Outline Comic Neue, Source Sans and STIX math symbols once per glyph. The figures render
 without a system font, a web font request or a browser-specific text layout.
 """
 
@@ -15,6 +15,8 @@ from fontTools.ttLib import TTFont
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 FONT = TTFont(ASSETS / "fonts/ComicNeue-Bold.ttf")
 MATH = TTFont(ASSETS / "fonts/FigureMath.ttf")
+SANS = TTFont(ASSETS / "fonts/FigureSans.ttf")
+PREFIX = {FONT: "g", MATH: "m", SANS: "s"}
 ANCHOR = {"left": 0, "middle": 0.5, "right": 1}
 
 INK, GRAY, RULE = "#243346", "#495d73", "#bac9d6"
@@ -66,7 +68,7 @@ class Figure:
         )
         cursor = 0
         for ch in s:
-            key = ("m" if font is MATH else "g") + str(ord(ch))
+            key = PREFIX[font] + str(ord(ch))
             if ch != " ":
                 if key not in self.defs:
                     glyphs = font.getGlyphSet()
@@ -76,6 +78,9 @@ class Figure:
                 self.items.append(f'<use x="{cursor}" xlink:href="#{key}"/>')
             cursor += advance(ch, font)
         self.items.append("</g>")
+
+    def sans(self, x, y, text, size=22, color=INK, align="middle"):
+        self.label(x, y, text, size, color, align, font=SANS)
 
     def math(self, x, y, expr, size=26, color=INK, align="middle"):
         """Set inline math with one level of subscripts and superscripts."""

@@ -130,12 +130,15 @@ def executor(f, x, y, scale=1):
 
 
 def discriminator(f, x, y, scale=1):
+    """Inspect the field scores for the selected tool."""
     f.begin(x, y, scale)
-    f.line(12, 14, 30, 33, PURPLE, 13)
-    f.line(12, 14, 30, 33, "#cbaef2", 7)
-    f.dot(-4, -4, 29, LILAC, PURPLE, 3)
-    f.dot(-4, -4, 22, WHITE)
-    f.line(-15, -17, -1, -17, PURPLE, 2.65)
-    f.path("M-15 -7 L-9 -1 L5 -13", TEAL, 3)
-    f.rect(-16, 5, 24, 8, PEACH, 1.5, AMBER, 1.6)
+    f.rect(-30, -30, 45, 57, WHITE, 5, PURPLE, 2.3)
+    for v in (-17, -4, 9):
+        f.line(-20, v, 4, v, PURPLE, 2.5)
+    f.line(17, 13, 33, 30, PURPLE, 8)
+    f.line(17, 13, 33, 30, "#d4c4ef", 3.5)
+    f.dot(10, 5, 18, WHITE, PURPLE, 2.7)
+    f.line(1, -2, 19, -2, PURPLE, 3.2)
+    f.line(1, 5, 13, 5, "#a590c1", 3.2)
+    f.line(1, 12, 8, 12, "#a590c1", 3.2)
     f.end()
