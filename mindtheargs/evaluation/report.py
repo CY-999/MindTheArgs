@@ -119,6 +119,7 @@ def paired(split: str) -> dict:
     )
     same = [x[3] for x in by_id.values() if int(x[1]["same_call"])]
     split_calls = [r for r in same if int(r["trigger"]) and not int(r["blocked"])]
+    switched_successes = {r["id"] for r in split_calls if int(r["aware_pda"])}
     # Trace a correct replacement question through the independent execution check.
     repaired = [x for x in by_id.values() if int(x[1]["false_call"]) and int(x[3]["clarify"])]
     # Holding CAD fixed can still change which incomplete requests reach it.
@@ -135,7 +136,7 @@ def paired(split: str) -> dict:
         paired=transitions,
         identical_calls=len(same),
         selective_ask=len(split_calls),
-        selective_success=total(split_calls, "aware_pda"),
+        selective_success=len(switched_successes),
         sensitivity=sensitivity(same),
         repairs=dict(
             correct_questions=len(repaired),
@@ -144,6 +145,7 @@ def paired(split: str) -> dict:
             joint_success=sum(int(x[3]["aware_pda"]) for x in repaired),
         ),
         only_combination=len(exclusive),
+        exclusive_overlap=sum(x[3]["id"] in switched_successes for x in exclusive),
         newly_routable_among_exclusive=sum(
             x[2]["neg_route"] == "0" and x[3]["neg_route"] == "1" for x in exclusive
         ),
@@ -320,12 +322,17 @@ def print_tables(result: dict) -> None:
 
     h = result["holdout"]
     s = h["sensitivity"]
-    print(f"Identical calls · {s['n']} held-out pairs")
+    print(f"Counterfactual sensitivity · {s['n']} identical-call pairs")
     print(
-        f"Max ASK margin rose in {s['increased']}, crossed the threshold in {s['crossed']}, "
-        f"median paired change {s['delta_median']:+.2f}"
+        f"Max ASK margin increased in {s['increased']} pairs "
+        f"(median paired change {s['delta_median']:+.2f})."
     )
-    print(f"Only DA-GRPO + CAD succeeded on {h['only_combination']} pairs (DA-PDA).\n")
+    print(
+        f"{s['crossed']} switched from KEEP to ASK. {h['selective_success']} achieved paired success (DA-PDA).\n"
+    )
+    print(f"Complementarity · {h['methods'][METHODS[0]]['n']} held-out pairs")
+    print(f"{h['only_combination']} pairs were solved exclusively by DA-GRPO + CAD (DA-PDA).")
+    print(f"{h['exclusive_overlap']} of these also appear among the identical-call successes above.\n")
     print("CAD ablations · diagnostic DA-PDA (successes at zero -> calibrated threshold)")
     runs = result["ablations"]
     for key, raw in runs.items():

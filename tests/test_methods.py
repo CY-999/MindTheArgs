@@ -1,7 +1,9 @@
 """Small offline checks for the algorithm boundaries and the released evidence."""
 
+import io
 import json
 import unittest
+from contextlib import redirect_stdout
 
 import numpy as np
 
@@ -10,7 +12,7 @@ from mindtheargs.cad.train import batches
 from mindtheargs.config import THRESHOLD
 from mindtheargs.data.toolrl import ToolExample
 from mindtheargs.evaluation.metrics import default_aware, em
-from mindtheargs.evaluation.report import observations, paired, rows
+from mindtheargs.evaluation.report import observations, paired, print_tables, report, rows
 from mindtheargs.grpo.advantages import decision_reward, decision_signals
 from mindtheargs.grpo.reward import RewardConfig, score_response
 from mindtheargs.grpo.train import (
@@ -150,4 +152,17 @@ class Discrimination(unittest.TestCase):
         # Median of paired differences, not the difference between marginal medians.
         self.assertAlmostEqual(margins["delta_median"], 10.37949, places=5)
         self.assertEqual(data["only_combination"], 16)
+        self.assertEqual(data["exclusive_overlap"], 4)
         self.assertEqual(data["newly_routable_among_exclusive"], 10)
+
+    def test_report_separates_cohorts(self):
+        result = report()
+        # The two counts happen to be 16 on the holdout. Use distinct values to catch a swap.
+        result["holdout"].update(selective_success=15, only_combination=12)
+        output = io.StringIO()
+        with redirect_stdout(output):
+            print_tables(result)
+        before, after = output.getvalue().split("Complementarity · 309 held-out pairs")
+        self.assertIn("Counterfactual sensitivity · 22 identical-call pairs", before)
+        self.assertIn("15 achieved paired success", before)
+        self.assertIn("12 pairs were solved exclusively", after)
