@@ -145,3 +145,9 @@ class Discrimination(unittest.TestCase):
         self.assertEqual(
             (data["identical_calls"], data["selective_ask"], data["selective_success"]), (22, 17, 16)
         )
+        margins = data["sensitivity"]
+        self.assertEqual((margins["n"], margins["increased"], margins["crossed"]), (22, 21, 17))
+        # Median of paired differences, not the difference between marginal medians.
+        self.assertAlmostEqual(margins["delta_median"], 10.37949, places=5)
+        self.assertEqual(data["only_combination"], 16)
+        self.assertEqual(data["newly_routable_among_exclusive"], 10)

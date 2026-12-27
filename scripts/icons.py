@@ -82,40 +82,50 @@ def schema(f, x, y, scale=1):
     f.end()
 
 
-def frozen(f, x, y, scale=1):
-    f.begin(x, y, scale)
-    for angle in range(0, 360, 60):
-        f.begin(0, 0, 1, angle)
-        f.path("M0 0 V-13 M-4 -11 L0 -7 L4 -11", BLUE, 2.1)
-        f.end()
+def mail(f, x, y, scale=1):
+    f.begin(x, y, scale, -7)
+    f.rect(-28, -19, 56, 38, "#e0efff", 5, BLUE, 2.8)
+    f.path("M-26 16 L-7 0 M26 16 L7 0", BLUE, 2.1)
+    f.path("M-27 -16 L-4 3 Q0 6 4 3 L27 -16", BLUE, 2.6, "#bddcff")
     f.end()
 
 
-def trainable(f, x, y, scale=1):
+def calendar(f, x, y, scale=1):
+    f.begin(x, y, scale, 3)
+    f.rect(-24, -22, 48, 46, WHITE, 5, PURPLE, 2.7)
+    f.path("M-24 -8H24V-17Q24 -22 19 -22H-19Q-24 -22 -24 -17Z", PURPLE, 2.3, "#cebdf0")
+    for i in (-13, 12):
+        f.line(i, -27, i, -16, PURPLE, 4.0)
+    for j in (-1, 8, 17):
+        for i in (-15, -5, 5, 15):
+            f.dot(i, j, 2.4, PURPLE)
+    f.dot(15, 13, 15, WHITE, PURPLE, 2.4)
+    f.path("M15 4 V13 L22 18", PURPLE, 2.8)
+    f.end()
+
+
+def executor(f, x, y, scale=1):
     f.begin(x, y, scale)
+    f.line(0, -32, 0, -45, BLUE, 2.8)
+    f.dot(0, -46, 5, "#afd5ff", BLUE, 2.5)
+    f.rect(-43, -12, 86, 23, ICE, 6, BLUE, 2.5)
     f.path(
-        "M-6 11 Q-14 7 -9 -6 L-5 -2 Q0 -6 -1 -15 C11 -7 16 7 5 12 Q-1 15 -6 11Z", AMBER, 1.9, "#ffb96f"
+        "M-36 8 Q-40 -30 -19 -31 H20 Q39 -31 36 7 Q36 25 20 25 H-20 Q-36 25 -36 8 Z", BLUE, 3, "#cbe4ff"
     )
-    f.path("M-3 9 Q-5 5 1 0 Q7 6 3 10 Q0 13 -3 9Z", "none", 0, WHITE)
+    f.rect(-27, -19, 54, 34, WHITE, 13, BLUE, 2.4)
+    for i in [-12, 12]:
+        f.rect(i - 2.8, -9, 5.6, 11, INK, 3)
+    f.path("M-5 5 Q0 10 5 5", INK, 2.3)
     f.end()
 
 
-def model(f, x, y, role, *, training=False, scale=1):
-    """The color of the upper slab identifies the adapter across all panels."""
+def discriminator(f, x, y, scale=1):
     f.begin(x, y, scale)
-    color, face = (BLUE, "#a4cef9") if role == "executor" else (PURPLE, "#d2bbf4")
-    for i in range(3):
-        f.begin(0, 22 - 23 * i)
-        base, fill = (color, face) if i == 2 else (GRAY, "#e7eef5")
-        f.path("M-53 -5 L-34 -17 H52 L34 -5Z", base, 2, fill)
-        f.path("M34 -5 L52 -17 V1 L34 14Z", base, 2, fill)
-        f.rect(-53, -5, 87, 19, fill, 2, base, 2)
-        for u in (-43, -35, -27):
-            f.dot(u, 4.5, 2.2, base)
-        f.line(-13, 4.5, 19, 4.5, base, 2)
-        f.end()
-    f.dot(44, 22, 15, WHITE)
-    frozen(f, 44, 22, 0.95)
-    f.dot(44, -27, 15, WHITE)
-    (trainable if training else frozen)(f, 44, -27, 1)
+    f.line(12, 14, 30, 33, PURPLE, 13)
+    f.line(12, 14, 30, 33, "#cbaef2", 7)
+    f.dot(-4, -4, 29, LILAC, PURPLE, 3)
+    f.dot(-4, -4, 22, WHITE)
+    f.line(-15, -17, -1, -17, PURPLE, 2.65)
+    f.path("M-15 -7 L-9 -1 L5 -13", TEAL, 3)
+    f.rect(-16, 5, 24, 8, PEACH, 1.5, AMBER, 1.6)
     f.end()

@@ -5,7 +5,7 @@ import csv
 import json
 import math
 from collections import Counter, defaultdict
-from statistics import mean
+from statistics import mean, median
 
 from mindtheargs.config import RESULTS, THRESHOLD
 
@@ -47,6 +47,31 @@ def changes(data, a, b, k):
         net=gain - loss,
         pp=100 * (gain - loss) / len(data),
         exact_p=p,
+    )
+
+
+def sensitivity(same: list[dict]) -> dict:
+    """Compare the two maximum ASK margins for each unchanged, routable call.
+
+    Each side takes its own maximum over the menu. The winning field can change.
+    This differs from tracking one annotated field during calibration.
+    """
+    points = [
+        (float(r["positive_margin"]), float(r["negative_margin"]))
+        for r in same
+        if r["positive_margin"] and r["negative_margin"]
+    ]
+    if not points:
+        return dict(n=0, margins=[])
+    delta = [b - a for a, b in points]
+    return dict(
+        n=len(points),
+        complete_median=median(a for a, _ in points),
+        missing_median=median(b for _, b in points),
+        delta_median=median(delta),
+        increased=sum(d > 0 for d in delta),
+        crossed=sum(a <= THRESHOLD < b for a, b in points),
+        margins=points,
     )
 
 
@@ -94,6 +119,15 @@ def paired(split: str) -> dict:
     )
     same = [x[3] for x in by_id.values() if int(x[1]["same_call"])]
     split_calls = [r for r in same if int(r["trigger"]) and not int(r["blocked"])]
+    # Trace a correct replacement question through the independent execution check.
+    repaired = [x for x in by_id.values() if int(x[1]["false_call"]) and int(x[3]["clarify"])]
+    # Holding CAD fixed can still change which incomplete requests reach it.
+    exclusive = [
+        x
+        for x in by_id.values()
+        if int(x[3]["aware_pda"]) and not any(int(x[i]["aware_pda"]) for i in (0, 1, 2))
+    ]
+    unseen = [x[3] for x in by_id.values() if "G3" in x[3]["groups"].split()]
     return dict(
         methods=results,
         tools=len(tools),
@@ -102,6 +136,23 @@ def paired(split: str) -> dict:
         identical_calls=len(same),
         selective_ask=len(split_calls),
         selective_success=total(split_calls, "aware_pda"),
+        sensitivity=sensitivity(same),
+        repairs=dict(
+            correct_questions=len(repaired),
+            execution_failed=sum(not int(x[1]["aware"]) for x in repaired),
+            execution_blocked=sum(int(x[3]["lost_aware"]) for x in repaired),
+            joint_success=sum(int(x[3]["aware_pda"]) for x in repaired),
+        ),
+        only_combination=len(exclusive),
+        newly_routable_among_exclusive=sum(
+            x[2]["neg_route"] == "0" and x[3]["neg_route"] == "1" for x in exclusive
+        ),
+        unseen_tools_by_field={
+            key: metrics(data)
+            for key, data in group(
+                unseen, lambda r: "unseen" if "G4" in r["groups"].split() else "seen"
+            ).items()
+        },
     )
 
 
@@ -172,6 +223,15 @@ def ablations() -> dict:
     return report
 
 
+def calibration_changes() -> dict:
+    """Hold the trained policy and diagnostic requests fixed, changing only the threshold."""
+    data = defaultdict(dict)
+    for r in rows("ablations/diagnostic"):
+        if r["model"] == "cad":
+            data[r["id"]][r["mode"]] = r
+    return {k: changes(data, "raw", "cal", k) for k in ("blocked", "aware", "clarify", "aware_pda")}
+
+
 def training() -> dict:
     groups = [r for r in rows("training/groups") if r["task"] == "pre_call_abstention"]
     stats = {}
@@ -230,6 +290,7 @@ def report() -> dict:
         holdout=paired("holdout"),
         diagnostic=paired("diagnostic"),
         ablations=ablations(),
+        calibration=calibration_changes(),
         **transfer(),
         training=training(),
         observations=observations(),
@@ -257,6 +318,14 @@ def print_tables(result: dict) -> None:
             print(f"{name:<18}" + "".join(f"{scores[k]:9.2f}" for k in columns))
         print()
 
+    h = result["holdout"]
+    s = h["sensitivity"]
+    print(f"Identical calls · {s['n']} held-out pairs")
+    print(
+        f"Max ASK margin rose in {s['increased']}, crossed the threshold in {s['crossed']}, "
+        f"median paired change {s['delta_median']:+.2f}"
+    )
+    print(f"Only DA-GRPO + CAD succeeded on {h['only_combination']} pairs (DA-PDA).\n")
     print("CAD ablations · diagnostic DA-PDA (successes at zero -> calibrated threshold)")
     runs = result["ablations"]
     for key, raw in runs.items():
