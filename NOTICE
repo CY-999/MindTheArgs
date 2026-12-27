@@ -57,3 +57,11 @@ The unmodified font in assets/fonts is distributed under the SIL Open Font
 License 1.1, included in assets/fonts/OFL.txt.
 https://github.com/crozynski/comicneue
 https://github.com/google/fonts/tree/main/ofl/comicneue
+
+The mathematical notation uses an outlined subset of STIX Two Math 2.12
+(build b168a), copyright 2001-2021 The STIX Fonts Project Authors. The
+subset in assets/fonts/FigureMath.ttf is renamed MindTheArgs Figure Math.
+It retains Latin characters and mathematical symbols without hinting or
+layout tables. It is distributed under the SIL Open Font License 1.1 in
+assets/fonts/STIX-OFL.txt.
+https://github.com/google/fonts/tree/main/ofl/stixtwomath

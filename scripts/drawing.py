@@ -1,9 +1,10 @@
 """Vector lettering and drawing primitives shared by the paper figures.
 
-Outline Comic Neue Bold once per glyph. SVG images then render identically
+Outline Comic Neue Bold and STIX math symbols once per glyph. The figures render
 without a system font, a web font request or a browser-specific text layout.
 """
 
+import re
 from html import escape
 from math import atan2, degrees
 from pathlib import Path
@@ -13,9 +14,8 @@ from fontTools.ttLib import TTFont
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 FONT = TTFont(ASSETS / "fonts/ComicNeue-Bold.ttf")
-CMAP = FONT.getBestCmap()
-GLYPHS = FONT.getGlyphSet()
-EM = FONT["head"].unitsPerEm
+MATH = TTFont(ASSETS / "fonts/FigureMath.ttf")
+ANCHOR = {"left": 0, "middle": 0.5, "right": 1}
 
 INK, GRAY, RULE = "#243346", "#495d73", "#bac9d6"
 BLUE, ICE = "#255a9b", "#e4f0fe"
@@ -25,12 +25,12 @@ PURPLE, LILAC = "#664794", "#f0e9fc"
 WHITE = "#ffffff"
 
 
-def advance(ch):
-    return FONT["hmtx"][CMAP[ord(ch)]][0]
+def advance(ch, font=FONT):
+    return font["hmtx"][font.getBestCmap()[ord(ch)]][0]
 
 
-def width(s, size):
-    return sum(advance(c) for c in s) * size / EM
+def width(s, size, font=FONT):
+    return sum(advance(c, font) for c in s) * size / font["head"].unitsPerEm
 
 
 class Figure:
@@ -55,26 +55,41 @@ class Figure:
         ]
         (ASSETS / f"{name}.svg").write_text("\n".join(markup), encoding="utf-8")
 
-    def label(self, x, y, s, size=22, color=INK, align="middle"):
+    def label(self, x, y, s, size=22, color=INK, align="middle", *, font=FONT):
         """Horizontally anchor the string at x, with baseline y in the figure."""
         s = str(s)
-        x -= width(s, size) * {"left": 0, "middle": 0.5, "right": 1}[align]
-        scale = size / EM
+        x -= width(s, size, font) * ANCHOR[align]
+        scale = size / font["head"].unitsPerEm
         self.items.append(
             f'<g aria-label="{escape(s)}" fill="{color}" '
             f'transform="translate({x:.2f} {y:.2f}) scale({scale:g} -{scale:g})">'
         )
         cursor = 0
         for ch in s:
-            key = f"g{ord(ch)}"
+            key = ("m" if font is MATH else "g") + str(ord(ch))
             if ch != " ":
                 if key not in self.defs:
-                    pen = SVGPathPen(GLYPHS)
-                    GLYPHS[CMAP[ord(ch)]].draw(pen)
+                    glyphs = font.getGlyphSet()
+                    pen = SVGPathPen(glyphs)
+                    glyphs[font.getBestCmap()[ord(ch)]].draw(pen)
                     self.defs[key] = f'<path id="{key}" d="{pen.getCommands()}"/>'
                 self.items.append(f'<use x="{cursor}" xlink:href="#{key}"/>')
-            cursor += advance(ch)
+            cursor += advance(ch, font)
         self.items.append("</g>")
+
+    def math(self, x, y, expr, size=26, color=INK, align="middle"):
+        """Set inline math with one level of subscripts and superscripts."""
+        runs = []
+        for part in re.findall(r"[_^](?:\{[^}]+\}|.)|[^_^]+", expr):
+            script = part[0] in "_^"
+            text = part[1:].strip("{}") if script else part
+            dy = {"^": -0.4, "_": 0.21}.get(part[0], 0) * size
+            pt = size * 0.7 if script else size
+            runs.append((text, dy, pt, width(text, pt, MATH)))
+        x -= sum(run[-1] for run in runs) * ANCHOR[align]
+        for text, dy, pt, span in runs:
+            self.label(x, y + dy, text, pt, color, "left", font=MATH)
+            x += span
 
     def path(self, d, stroke=INK, sw=2, fill="none", dash="none"):
         self.items.append(

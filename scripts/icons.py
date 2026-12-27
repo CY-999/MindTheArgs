@@ -104,6 +104,16 @@ def calendar(f, x, y, scale=1):
     f.end()
 
 
+def shuffle(f, x, y, scale=1):
+    """Cross the two field indices, leaving KEEP fixed."""
+    f.begin(x, y, scale)
+    for a in (9, -9):
+        route = f"M-16 {a} C-1 {a} -4 {-a} 14 {-a}"
+        f.path(route, WHITE, 6)
+        f.path(route + f" l-5 -5 M14 {-a} l-5 5", PURPLE, 2.4)
+    f.end()
+
+
 def executor(f, x, y, scale=1):
     f.begin(x, y, scale)
     f.line(0, -32, 0, -45, BLUE, 2.8)
