@@ -57,10 +57,9 @@ MindTheArgs 通过两种互补的对照学习这条决策边界。
 
 **调用前的信用分配。** 当参考答案无需调用且上下文中尚无工具返回时，DA-GRPO 显式奖励暂缓执行。对同组第 $i$ 条轨迹，若生成正常结束、未尝试调用工具且最终回复通过[自然语言结构检查](mindtheargs/grpo/advantages.py)，则决策奖励 $D_i=1$，否则为零。该信号只区分行为，追问的语义准确性另行评测。
 
-**决策门控与分量优势。** 令 $F_i$ 为原始格式奖励。仅当决策通过时才保留格式得分。将决策奖励与门控后的格式奖励分别在组 $G$ 内标准化，再组合为序列优势。
+**决策门控与分量优势。** 令 $F_i$ 为原始格式奖励，用 $Z_G$ 表示组内标准化。只有通过决策检查的轨迹才能获得格式分。我们分别标准化决策奖励与门控后的格式奖励，再组合为序列优势。
 
 ```math
-Z_G(r_i)=\frac{r_i-\mu_G(r)}{\sigma_G(r)+10^{-6}},\qquad
 A_i=Z_G(D_i)+0.25\,Z_G(D_i F_i).
 ```
 
@@ -69,7 +68,13 @@ A_i=Z_G(D_i)+0.25\,Z_G(D_i F_i).
 <details>
 <summary>策略优化与等预算对照</summary>
 
-组内使用总体标准差。应调用工具或根据工具返回作答时，两种执行策略均沿用 $A_i=Z_G(F_i+C_i)$，其中 $C_i$ 是[调用正确性奖励](mindtheargs/grpo/reward.py)。优势广播到生成位置，输入位置不参与优化。令 $\rho_{it}$ 为当前位置的策略概率与采样概率之比，[PPO 更新](mindtheargs/grpo/train.py)最大化逐 Token 目标 $\min(\rho_{it} A_i, \mathrm{clip}(\rho_{it},0.8,1.2)A_i)$。
+组内标准化使用同一请求下所有轨迹的均值与总体标准差。
+
+```math
+Z_G(r_i)=\frac{r_i-\mu_G(r)}{\sigma_G(r)+10^{-6}}.
+```
+
+应调用工具或根据工具返回作答时，两种执行策略均沿用 $A_i=Z_G(F_i+C_i)$，其中 $C_i$ 是[调用正确性奖励](mindtheargs/grpo/reward.py)。优势广播到生成位置，输入位置不参与优化。令 $\rho_{it}$ 为当前位置的策略概率与采样概率之比，[PPO 更新](mindtheargs/grpo/train.py)最大化逐 Token 目标 $\min(\rho_{it} A_i, \mathrm{clip}(\rho_{it},0.8,1.2)A_i)$。
 
 Vanilla GRPO 与 DA-GRPO 均从 [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) 出发，按[相同顺序](splits/toolrl.json)训练 320 条请求。每步 32 条，每条采样 4 次，温度 1，生成上限 1,024 Token。两组均使用 LoRA rank 32、Adam、学习率 $4\times10^{-5}$、种子 42，比较[第 10 步检查点](results/training/grpo.csv)。零优势轨迹跳过反向计算，仍计入原批次分母。
 
@@ -82,16 +87,16 @@ Vanilla GRPO 与 DA-GRPO 均从 [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5
 CAD 是从 DA-GRPO 权重初始化、独立训练的 LoRA 策略。对工具的 $m$ 个必填字段，数字 `0` 表示 `KEEP`，数字 $j$ 表示追问菜单中的第 $j$ 个字段。训练时随机排列字段，同一对请求共享动作菜单。若缺失字段位于 $j$，则两侧各监督一个动作 Token，对下一 Token 的预测分布 $p_\phi$ 等权计算[交叉熵](mindtheargs/cad/train.py)。
 
 ```math
-\mathcal{L}_{\mathrm{CAD}}=-\tfrac{1}{2}\left[
-\log p_\phi(0\mid x^+,T)+\log p_\phi(j\mid x^-,T)
-\right].
+\begin{aligned}
+\mathcal{L}_{\mathrm{CAD}} ={}& -\tfrac{1}{2}\log p_\phi(0\mid x^+,T)\\
+& -\tfrac{1}{2}\log p_\phi(j\mid x^-,T).
+\end{aligned}
 ```
 
-**基于分差的选择性干预。** 执行策略生成单个可解析调用、工具定义可唯一匹配且有 1 至 9 个必填字段时，CAD 才参与决策。它只读取原始请求和所选工具的名称、描述、Schema 及据此构造的动作菜单。**CAD 看不到执行策略填入的参数值或推理文本。** 推理时按原字段顺序，对每个追问动作计算相对于保留调用的对数概率差。
+**基于分差的选择性干预。** 执行策略生成单个可解析调用、工具定义可唯一匹配且有 1 至 9 个必填字段时，CAD 才参与决策。它只读取原始请求和所选工具的名称、描述、Schema 及据此构造的动作菜单。**CAD 看不到执行策略填入的参数值或推理文本。** 推理时按原字段顺序计算各追问动作与保留调用的对数概率差，取其中最大值作为干预分数。
 
 ```math
-s_j(x,T)=\log p_\phi(j\mid x,T)-\log p_\phi(0\mid x,T),\qquad
-s(x,T)=\max_{1\le j\le m}s_j(x,T).
+s(x,T)=\max_{1\le j\le m}\log\frac{p_\phi(j\mid x,T)}{p_\phi(0\mid x,T)}.
 ```
 
 仅当 $s(x,T)>\tau$ 时，CAD 才根据最高分字段的名称与描述，用[固定规则](mindtheargs/cad/decision.py)生成定向追问。其余情况原样保留执行策略的输出。主实验使用独立校准集选定的冻结阈值 $\tau\approx2.86$。
